@@ -1,0 +1,680 @@
+{
+  "version": "R0.10A8T.source-bound-scchip-isolated.v1",
+  "source_root": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign",
+  "original_source_hashes": {
+    "assets/Model/Play/Master/SCChip.lua": "4B6FF12DB7E5C7500008DA094A7652ABE627931C2788B4278993F1E3F41F5121",
+    "assets/Model/Play/Master/SCMaster.lua": "41ADCEBF3BD90C563EBFEDB5DC36CEE7115C5E0AA9F298F2231A88459CFD8D0E",
+    "assets/Model/Config/SoulCombinations.lua": "A0A4F125FEEC3A99B455B466622DC2955FE36FED926C5CEFBC5C88552F7452C1"
+  },
+  "A8S_item_contract_sha256": "9B4F43A11EFB19869DDAB8C22BC5EAB5EAA77CF6DE5046EB1E4BA40856EA2416",
+  "soul_combination_count": 75,
+  "soul_combination_definitions": {
+    "655101001": {
+      "soul_item_id": 655101001,
+      "target_item_id": 155101001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651102002": {
+      "soul_item_id": 651102002,
+      "target_item_id": 151102002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501001": {
+      "soul_item_id": 656501001,
+      "target_item_id": 156501001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "655102001": {
+      "soul_item_id": 655102001,
+      "target_item_id": 155102001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "654401001": {
+      "soul_item_id": 654401001,
+      "target_item_id": 154401001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651101001": {
+      "soul_item_id": 651101001,
+      "target_item_id": 151101001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "653302001": {
+      "soul_item_id": 653302001,
+      "target_item_id": 153302001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501002": {
+      "soul_item_id": 656501002,
+      "target_item_id": 156501002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "655102002": {
+      "soul_item_id": 655102002,
+      "target_item_id": 155102002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651102003": {
+      "soul_item_id": 651102003,
+      "target_item_id": 151102003,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "652201001": {
+      "soul_item_id": 652201001,
+      "target_item_id": 152201001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651101005": {
+      "soul_item_id": 651101005,
+      "target_item_id": 151101005,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651102006": {
+      "soul_item_id": 651102006,
+      "target_item_id": 151102006,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501003": {
+      "soul_item_id": 656501003,
+      "target_item_id": 156501003,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501004": {
+      "soul_item_id": 656501004,
+      "target_item_id": 156501004,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501005": {
+      "soul_item_id": 656501005,
+      "target_item_id": 156501005,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501006": {
+      "soul_item_id": 656501006,
+      "target_item_id": 156501006,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656502001": {
+      "soul_item_id": 656502001,
+      "target_item_id": 156502001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656502002": {
+      "soul_item_id": 656502002,
+      "target_item_id": 156502002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656502003": {
+      "soul_item_id": 656502003,
+      "target_item_id": 156502003,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651102001": {
+      "soul_item_id": 651102001,
+      "target_item_id": 151102001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "654401002": {
+      "soul_item_id": 654401002,
+      "target_item_id": 154401002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501007": {
+      "soul_item_id": 656501007,
+      "target_item_id": 156501007,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651101002": {
+      "soul_item_id": 651101002,
+      "target_item_id": 151101002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651101003": {
+      "soul_item_id": 651101003,
+      "target_item_id": 151101003,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651101004": {
+      "soul_item_id": 651101004,
+      "target_item_id": 151101004,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501008": {
+      "soul_item_id": 656501008,
+      "target_item_id": 156501008,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651101006": {
+      "soul_item_id": 651101006,
+      "target_item_id": 151101006,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651102004": {
+      "soul_item_id": 651102004,
+      "target_item_id": 151102004,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651102005": {
+      "soul_item_id": 651102005,
+      "target_item_id": 151102005,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656501009": {
+      "soul_item_id": 656501009,
+      "target_item_id": 156501009,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "654401003": {
+      "soul_item_id": 654401003,
+      "target_item_id": 154401003,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651102007": {
+      "soul_item_id": 651102007,
+      "target_item_id": 151102007,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "655101002": {
+      "soul_item_id": 655101002,
+      "target_item_id": 155101002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656502004": {
+      "soul_item_id": 656502004,
+      "target_item_id": 156502004,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656502005": {
+      "soul_item_id": 656502005,
+      "target_item_id": 156502005,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "653301001": {
+      "soul_item_id": 653301001,
+      "target_item_id": 153301001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "652202002": {
+      "soul_item_id": 652202002,
+      "target_item_id": 152202002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "654402001": {
+      "soul_item_id": 654402001,
+      "target_item_id": 154402001,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "655102003": {
+      "soul_item_id": 655102003,
+      "target_item_id": 155102003,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656502006": {
+      "soul_item_id": 656502006,
+      "target_item_id": 156502006,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656502007": {
+      "soul_item_id": 656502007,
+      "target_item_id": 156502007,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "653301002": {
+      "soul_item_id": 653301002,
+      "target_item_id": 153301002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "651102008": {
+      "soul_item_id": 651102008,
+      "target_item_id": 151102008,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "654402002": {
+      "soul_item_id": 654402002,
+      "target_item_id": 154402002,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "656502008": {
+      "soul_item_id": 656502008,
+      "target_item_id": 156502008,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "654402003": {
+      "soul_item_id": 654402003,
+      "target_item_id": 154402003,
+      "substitute_item_id": 7003,
+      "min_require": 75,
+      "money": 100000,
+      "quantity": 90
+    },
+    "646502001": {
+      "soul_item_id": 646502001,
+      "target_item_id": 146502001,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646502002": {
+      "soul_item_id": 646502002,
+      "target_item_id": 146502002,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646502003": {
+      "soul_item_id": 646502003,
+      "target_item_id": 146502003,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646502004": {
+      "soul_item_id": 646502004,
+      "target_item_id": 146502004,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646501001": {
+      "soul_item_id": 646501001,
+      "target_item_id": 146501001,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "641101001": {
+      "soul_item_id": 641101001,
+      "target_item_id": 141101001,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "641102001": {
+      "soul_item_id": 641102001,
+      "target_item_id": 141102001,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646501002": {
+      "soul_item_id": 646501002,
+      "target_item_id": 146501002,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646501003": {
+      "soul_item_id": 646501003,
+      "target_item_id": 146501003,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646501004": {
+      "soul_item_id": 646501004,
+      "target_item_id": 146501004,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646501005": {
+      "soul_item_id": 646501005,
+      "target_item_id": 146501005,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "641101002": {
+      "soul_item_id": 641101002,
+      "target_item_id": 141101002,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "643301001": {
+      "soul_item_id": 643301001,
+      "target_item_id": 143301001,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "641101003": {
+      "soul_item_id": 641101003,
+      "target_item_id": 141101003,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "645102001": {
+      "soul_item_id": 645102001,
+      "target_item_id": 145102001,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "646501006": {
+      "soul_item_id": 646501006,
+      "target_item_id": 146501006,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "641101004": {
+      "soul_item_id": 641101004,
+      "target_item_id": 141101004,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "641101005": {
+      "soul_item_id": 641101005,
+      "target_item_id": 141101005,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 20000,
+      "quantity": 60
+    },
+    "617101001": {
+      "soul_item_id": 617101001,
+      "target_item_id": 117101001,
+      "substitute_item_id": 7003,
+      "min_require": 5,
+      "money": 1000,
+      "quantity": 5
+    },
+    "627101001": {
+      "soul_item_id": 627101001,
+      "target_item_id": 127101001,
+      "substitute_item_id": 7003,
+      "min_require": 10,
+      "money": 2000,
+      "quantity": 10
+    },
+    "637101001": {
+      "soul_item_id": 637101001,
+      "target_item_id": 137101001,
+      "substitute_item_id": 7003,
+      "min_require": 20,
+      "money": 5000,
+      "quantity": 20
+    },
+    "647101001": {
+      "soul_item_id": 647101001,
+      "target_item_id": 147101001,
+      "substitute_item_id": 7003,
+      "min_require": 30,
+      "money": 10000,
+      "quantity": 30
+    },
+    "648101001": {
+      "soul_item_id": 648101001,
+      "target_item_id": 148101001,
+      "substitute_item_id": 7003,
+      "min_require": 3,
+      "money": 0,
+      "quantity": 3
+    },
+    "648201001": {
+      "soul_item_id": 648201001,
+      "target_item_id": 148201001,
+      "substitute_item_id": 7003,
+      "min_require": 3,
+      "money": 0,
+      "quantity": 3
+    },
+    "648301001": {
+      "soul_item_id": 648301001,
+      "target_item_id": 148301001,
+      "substitute_item_id": 7003,
+      "min_require": 3,
+      "money": 0,
+      "quantity": 3
+    },
+    "648101002": {
+      "soul_item_id": 648101002,
+      "target_item_id": 148101002,
+      "substitute_item_id": 7003,
+      "min_require": 3,
+      "money": 0,
+      "quantity": 3
+    },
+    "648201002": {
+      "soul_item_id": 648201002,
+      "target_item_id": 148201002,
+      "substitute_item_id": 7003,
+      "min_require": 3,
+      "money": 0,
+      "quantity": 3
+    },
+    "648301002": {
+      "soul_item_id": 648301002,
+      "target_item_id": 148301002,
+      "substitute_item_id": 7003,
+      "min_require": 3,
+      "money": 0,
+      "quantity": 3
+    }
+  },
+  "item_count": 569,
+  "soul_without_item_metadata_ids": [
+    654402003
+  ],
+  "soul_non_chip_item_types": [
+    {
+      "id": 648101001,
+      "item_type": 3
+    },
+    {
+      "id": 648201001,
+      "item_type": 3
+    },
+    {
+      "id": 648301001,
+      "item_type": 3
+    },
+    {
+      "id": 648101002,
+      "item_type": 3
+    },
+    {
+      "id": 648201002,
+      "item_type": 3
+    },
+    {
+      "id": 648301002,
+      "item_type": 3
+    }
+  ],
+  "chip_item_types_without_soul_combination": [
+    642201001,
+    644401001,
+    644401002,
+    645101001
+  ],
+  "source_semantics": {
+    "master_chip_categories": [
+      4,
+      17
+    ],
+    "initial_loaded_event": "Event_ChipList_Changed",
+    "initial_event_emissions_per_soul": 1,
+    "final_event_emissions": 1,
+    "expected_emission_count_for_normal_initialization": 76,
+    "lua_pairs_order_unspecified": true,
+    "create_chip_info_extra_third_arg_ignored_by_Lua": true,
+    "lua_zero_truthy_preserves_zero_quantity": true,
+    "missing_item_info_does_not_synthesize_metadata": true,
+    "missing_combination_fallback_for_existing_chip": {
+      "target_item_id": 1,
+      "substitute_item_id": 1,
+      "min_require": 1,
+      "money": 1,
+      "quantity": 1
+    },
+    "del_chip_removal_commented_out": true,
+    "del_chip_can_leave_zero_or_negative_quantity": true,
+    "model_global_activation_allowed": false
+  },
+  "master_onloaded_total": 14,
+  "ported_isolated": [
+    "SCItem",
+    "SCRecipe",
+    "SCChip"
+  ],
+  "master_activation_allowed": false
+}

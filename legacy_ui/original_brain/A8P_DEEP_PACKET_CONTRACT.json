@@ -1,0 +1,1189 @@
+{
+  "version": "R0.10A8P.original-packet-deep-element-contract.v1",
+  "source_lua_sha256": "B68F7DA9ACB8F41720396A3360C8C0EC9266BBF77ABBE53E3E9C7093696AFFDE",
+  "a8m_root_count": 112,
+  "a8n_root_primitive_count": 85,
+  "a8o_nested_root_count": 27,
+  "root_field_order": [
+    "m_server_guide_step",
+    "m_client_guide_step",
+    "m_client_guide_data",
+    "m_disable_say",
+    "m_name",
+    "m_icon",
+    "m_camp",
+    "m_card_id_creation",
+    "m_level",
+    "m_exp",
+    "m_activity",
+    "m_money",
+    "m_gold",
+    "m_energy",
+    "m_speed",
+    "m_prestige",
+    "m_priesthood",
+    "m_exploit",
+    "m_reputation",
+    "m_total_gold_charged",
+    "m_first_time_charge",
+    "m_rp",
+    "m_ongoing_copy_map_id",
+    "m_ongoing_fight_idx",
+    "m_level2_ongoing_copy_map_id",
+    "m_level2_ongoing_fight_idx",
+    "m_num_card_slots",
+    "m_num_fabao_slots",
+    "m_buy_card_slot_times",
+    "m_buy_fabao_slot_times",
+    "m_energy_restore_seconds_left",
+    "m_energy_buy_times",
+    "m_copy_map_reset_times",
+    "m_copy_map_reset_cost",
+    "m_camp_war_pve_points",
+    "m_camp_war_pvp_points",
+    "m_camp_war_pve_restore_seconds_left",
+    "m_camp_war_pvp_restore_seconds_left",
+    "m_continue_login_days",
+    "m_level3_roll_burst_left",
+    "m_level2_roll_card_cd",
+    "m_level3_roll_card_cd",
+    "m_first_time_level2_roll_card",
+    "m_first_time_level3_roll_card",
+    "m_order_num",
+    "m_month_card_used",
+    "m_month_card_times_left",
+    "m_priesthood_rewards_received",
+    "m_energy_sent_times",
+    "m_energy_recv_times",
+    "m_jing_ji_times",
+    "m_dynamic_shop_queried",
+    "m_free_dynamic_shop_refresh_times",
+    "m_dynamic_shop_refresh_times",
+    "m_sign_in_step",
+    "m_signed_in",
+    "m_batch_fight_times",
+    "m_money_buy_times",
+    "m_money_buy_cost",
+    "m_has_daily_or_weekly_rewards",
+    "m_timed_shop_seconds_left",
+    "m_ju_bao_pen_seconds_left",
+    "m_ju_bao_pen_step",
+    "m_energy_taken",
+    "m_charge_ranking_list_seconds_left",
+    "m_card_set",
+    "m_fabao_set",
+    "m_form_set",
+    "m_fight_counter_set",
+    "m_other_item_set",
+    "m_offline_item_set",
+    "m_task_set",
+    "m_first_card_id",
+    "m_card_book",
+    "m_first_fabao_id",
+    "m_fabao_book",
+    "m_mail_box",
+    "m_copy_map_stars",
+    "m_copy_map_rewards_taken_flags",
+    "m_level2_copy_map_stars",
+    "m_level2_copy_map_rewards_taken_flags",
+    "m_recipe_set",
+    "m_activity_set",
+    "m_vip_gift_taken_set",
+    "m_maintain_data",
+    "m_waitmaintain_data",
+    "m_cardbook_damagestatus",
+    "m_search_times",
+    "m_search_times_restore_left",
+    "m_reset_search_times",
+    "m_GetGoldMask",
+    "m_rob_times",
+    "m_rob_times_restore_left",
+    "m_continuecharge_num",
+    "m_continuecharge_info",
+    "m_get_vip_card",
+    "m_is_get_today_gold",
+    "m_continue_charge_begin_time",
+    "m_continue_charge_end_time",
+    "m_explition_rob_times",
+    "m_next_explition_card_type",
+    "m_MyExplitionInfo",
+    "m_yuanzhengbi",
+    "m_country_fight_times",
+    "m_country_fight_map_stars",
+    "m_trade_infos",
+    "m_MyId",
+    "m_hatch_info",
+    "m_icon_list",
+    "m_christmas_begin_time",
+    "m_christmas_end_time",
+    "m_christmas_mask"
+  ],
+  "root_schema": {
+    "kind": "object",
+    "members": {
+      "m_server_guide_step": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_client_guide_step": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_client_guide_data": {
+        "kind": "primitive",
+        "wire": "EMGNDT_STRING"
+      },
+      "m_disable_say": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_name": {
+        "kind": "primitive",
+        "wire": "EMGNDT_STRING"
+      },
+      "m_icon": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_camp": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_card_id_creation": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_level": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_exp": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_activity": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_money": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_gold": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_energy": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_speed": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_prestige": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_priesthood": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_exploit": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_reputation": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_total_gold_charged": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_first_time_charge": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_rp": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_ongoing_copy_map_id": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_ongoing_fight_idx": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_level2_ongoing_copy_map_id": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_level2_ongoing_fight_idx": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_num_card_slots": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_num_fabao_slots": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_buy_card_slot_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_buy_fabao_slot_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_energy_restore_seconds_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_energy_buy_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_copy_map_reset_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_copy_map_reset_cost": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_camp_war_pve_points": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_camp_war_pvp_points": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_camp_war_pve_restore_seconds_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_camp_war_pvp_restore_seconds_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_continue_login_days": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_level3_roll_burst_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_level2_roll_card_cd": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_level3_roll_card_cd": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_first_time_level2_roll_card": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_first_time_level3_roll_card": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_order_num": {
+        "kind": "primitive",
+        "wire": "EMGNDT_STRING"
+      },
+      "m_month_card_used": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_month_card_times_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_priesthood_rewards_received": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_energy_sent_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_energy_recv_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_jing_ji_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_dynamic_shop_queried": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_free_dynamic_shop_refresh_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_dynamic_shop_refresh_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_sign_in_step": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_signed_in": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_batch_fight_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_money_buy_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_money_buy_cost": {
+        "kind": "primitive",
+        "wire": "EMGNDT_USHORT"
+      },
+      "m_has_daily_or_weekly_rewards": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_timed_shop_seconds_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_ju_bao_pen_seconds_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_ju_bao_pen_step": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UCHAR"
+      },
+      "m_energy_taken": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_charge_ranking_list_seconds_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_card_set": {
+        "kind": "object",
+        "members": {
+          "m_cards": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_card_inst_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_card_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_level": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                },
+                "m_bt_level": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                },
+                "m_exp": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_protected": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_BOOL"
+                },
+                "m_NowHp": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_NowDamagedState": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_NowMaxHp": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_slots": {
+                  "kind": "array",
+                  "item": {
+                    "kind": "object",
+                    "members": {
+                      "m_slot_idx": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UCHAR"
+                      },
+                      "m_fabao": {
+                        "kind": "object",
+                        "members": {
+                          "m_fabao_inst_id": {
+                            "kind": "primitive",
+                            "wire": "EMGNDT_UINT"
+                          },
+                          "m_fabao_id": {
+                            "kind": "primitive",
+                            "wire": "EMGNDT_UINT"
+                          },
+                          "m_level": {
+                            "kind": "primitive",
+                            "wire": "EMGNDT_UCHAR"
+                          },
+                          "m_enchant_exp": {
+                            "kind": "primitive",
+                            "wire": "EMGNDT_UINT"
+                          },
+                          "m_enchant_level": {
+                            "kind": "primitive",
+                            "wire": "EMGNDT_UCHAR"
+                          },
+                          "m_enchant_prop_id1": {
+                            "kind": "primitive",
+                            "wire": "EMGNDT_USHORT"
+                          },
+                          "m_enchant_prop_id2": {
+                            "kind": "primitive",
+                            "wire": "EMGNDT_USHORT"
+                          },
+                          "m_enchant_prop_id3": {
+                            "kind": "primitive",
+                            "wire": "EMGNDT_USHORT"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_fabao_set": {
+        "kind": "object",
+        "members": {
+          "m_fabaos": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_fabao_inst_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_fabao_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_level": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                },
+                "m_enchant_exp": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_enchant_level": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                },
+                "m_enchant_prop_id1": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_USHORT"
+                },
+                "m_enchant_prop_id2": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_USHORT"
+                },
+                "m_enchant_prop_id3": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_USHORT"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_form_set": {
+        "kind": "object",
+        "members": {
+          "m_forms": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_form_idx": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                },
+                "m_slots": {
+                  "kind": "array",
+                  "item": {
+                    "kind": "object",
+                    "members": {
+                      "m_pos": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UCHAR"
+                      },
+                      "m_card_inst_id": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UINT"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_fight_counter_set": {
+        "kind": "object",
+        "members": {
+          "m_fight_counters": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_scene_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_SHORT"
+                },
+                "m_fight_idx": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                },
+                "m_fight_times": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                },
+                "m_reset_times": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_other_item_set": {
+        "kind": "object",
+        "members": {
+          "m_items": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_item_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_quantity": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_offline_item_set": {
+        "kind": "object",
+        "members": {
+          "m_items": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_item_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_quantity": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_task_set": {
+        "kind": "object",
+        "members": {
+          "m_tasks": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_task_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                },
+                "m_ongoing_step": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_first_card_id": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_card_book": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UCHAR"
+        }
+      },
+      "m_first_fabao_id": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_fabao_book": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UCHAR"
+        }
+      },
+      "m_mail_box": {
+        "kind": "object",
+        "members": {
+          "m_mails": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_msg_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_STRING"
+                },
+                "m_sender_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_sender_icon": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_quantity": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_content": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_STRING"
+                },
+                "m_send_time": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_STRING"
+                },
+                "m_read_time": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_STRING"
+                },
+                "m_taken": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_BOOL"
+                },
+                "m_item_list": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_STRING"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_copy_map_stars": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UCHAR"
+        }
+      },
+      "m_copy_map_rewards_taken_flags": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UCHAR"
+        }
+      },
+      "m_level2_copy_map_stars": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UCHAR"
+        }
+      },
+      "m_level2_copy_map_rewards_taken_flags": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UCHAR"
+        }
+      },
+      "m_recipe_set": {
+        "kind": "object",
+        "members": {
+          "m_recipe_ids": {
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "wire": "EMGNDT_UINT"
+            }
+          }
+        }
+      },
+      "m_activity_set": {
+        "kind": "object",
+        "members": {
+          "m_activities": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_activity_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_activity_data": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_STRING"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_vip_gift_taken_set": {
+        "kind": "object",
+        "members": {
+          "m_gift_ids": {
+            "kind": "array",
+            "item": {
+              "kind": "primitive",
+              "wire": "EMGNDT_UINT"
+            }
+          }
+        }
+      },
+      "m_maintain_data": {
+        "kind": "object",
+        "members": {
+          "m_cards": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_card_inst_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_remain_second": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_Hp_Init_": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_slot": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_waitmaintain_data": {
+        "kind": "object",
+        "members": {
+          "m_cards": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_card_inst_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_slot_opened": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_BOOL"
+                },
+                "m_idx": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UCHAR"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_cardbook_damagestatus": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UCHAR"
+        }
+      },
+      "m_search_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_search_times_restore_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_reset_search_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_GetGoldMask": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_rob_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_rob_times_restore_left": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_continuecharge_num": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_continuecharge_info": {
+        "kind": "object",
+        "members": {
+          "m_continuecharge_num": {
+            "kind": "primitive",
+            "wire": "EMGNDT_UINT"
+          },
+          "m_chargeinfo": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_charged_num": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "misCanGet": {
+                  "kind": "array",
+                  "item": {
+                    "kind": "primitive",
+                    "wire": "EMGNDT_BOOL"
+                  }
+                }
+              }
+            }
+          },
+          "m_cur_day": {
+            "kind": "primitive",
+            "wire": "EMGNDT_UINT"
+          }
+        }
+      },
+      "m_get_vip_card": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_is_get_today_gold": {
+        "kind": "primitive",
+        "wire": "EMGNDT_BOOL"
+      },
+      "m_continue_charge_begin_time": {
+        "kind": "primitive",
+        "wire": "EMGNDT_STRING"
+      },
+      "m_continue_charge_end_time": {
+        "kind": "primitive",
+        "wire": "EMGNDT_STRING"
+      },
+      "m_explition_rob_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_next_explition_card_type": {
+        "kind": "primitive",
+        "wire": "EMGNDT_STRING"
+      },
+      "m_MyExplitionInfo": {
+        "kind": "object",
+        "members": {
+          "m_info": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_explition_left_time": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_robed_times": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_card_type": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_STRING"
+                },
+                "m_form_idx": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_fight_cap": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_target_cards": {
+                  "kind": "array",
+                  "item": {
+                    "kind": "object",
+                    "members": {
+                      "m_pos": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UCHAR"
+                      },
+                      "m_inst_id": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UINT"
+                      },
+                      "m_id": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UINT"
+                      },
+                      "m_level": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UCHAR"
+                      },
+                      "m_bt_level": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UCHAR"
+                      },
+                      "m_target_fabaos": {
+                        "kind": "array",
+                        "item": {
+                          "kind": "object",
+                          "members": {
+                            "m_pos": {
+                              "kind": "primitive",
+                              "wire": "EMGNDT_UCHAR"
+                            },
+                            "m_id": {
+                              "kind": "primitive",
+                              "wire": "EMGNDT_UINT"
+                            },
+                            "m_level": {
+                              "kind": "primitive",
+                              "wire": "EMGNDT_UCHAR"
+                            },
+                            "m_enchant_level": {
+                              "kind": "primitive",
+                              "wire": "EMGNDT_UCHAR"
+                            },
+                            "m_enchant_prop_id1": {
+                              "kind": "primitive",
+                              "wire": "EMGNDT_USHORT"
+                            },
+                            "m_enchant_prop_id2": {
+                              "kind": "primitive",
+                              "wire": "EMGNDT_USHORT"
+                            },
+                            "m_enchant_prop_id3": {
+                              "kind": "primitive",
+                              "wire": "EMGNDT_USHORT"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "m_add_gold": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_add_money": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_add_yuanzhengbi": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_sea_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_yuanzhengbi": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_country_fight_times": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_country_fight_map_stars": {
+        "kind": "object",
+        "members": {
+          "m_country_map_stars": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_scene_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_country_one_map_stars": {
+                  "kind": "array",
+                  "item": {
+                    "kind": "primitive",
+                    "wire": "EMGNDT_UCHAR"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_trade_infos": {
+        "kind": "object",
+        "members": {
+          "m_trade_info": {
+            "kind": "array",
+            "item": {
+              "kind": "object",
+              "members": {
+                "m_trade_id": {
+                  "kind": "primitive",
+                  "wire": "EMGNDT_UINT"
+                },
+                "m_info": {
+                  "kind": "array",
+                  "item": {
+                    "kind": "object",
+                    "members": {
+                      "m_idx": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UINT"
+                      },
+                      "m_times": {
+                        "kind": "primitive",
+                        "wire": "EMGNDT_UINT"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "m_MyId": {
+        "kind": "primitive",
+        "wire": "EMGNDT_UINT"
+      },
+      "m_hatch_info": {
+        "kind": "object",
+        "members": {
+          "m_target_item_id": {
+            "kind": "primitive",
+            "wire": "EMGNDT_UINT"
+          },
+          "m_quantity": {
+            "kind": "primitive",
+            "wire": "EMGNDT_USHORT"
+          },
+          "m_begin_time": {
+            "kind": "primitive",
+            "wire": "EMGNDT_UINT"
+          }
+        }
+      },
+      "m_icon_list": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UINT"
+        }
+      },
+      "m_christmas_begin_time": {
+        "kind": "primitive",
+        "wire": "EMGNDT_STRING"
+      },
+      "m_christmas_end_time": {
+        "kind": "primitive",
+        "wire": "EMGNDT_STRING"
+      },
+      "m_christmas_mask": {
+        "kind": "array",
+        "item": {
+          "kind": "primitive",
+          "wire": "EMGNDT_UINT"
+        }
+      }
+    }
+  },
+  "schema_counters": {
+    "primitive_leaves": 186,
+    "structured_object_nodes": 40,
+    "array_nodes": 33,
+    "structured_array_nodes": 20,
+    "max_depth": 8
+  },
+  "source_object_initializers": 40,
+  "source_table_inserts": 20,
+  "source_member_writes": 225,
+  "boundaries": {
+    "schema": "SSGetMyPlayer.OnScriptMyPlayerInfo decoded data shape only",
+    "validations": "all array element structures and EMGNDT wire primitive types/ranges",
+    "not_implemented": [
+      "wire stream decoding",
+      "cross-record referential integrity",
+      "database/config dependent constraints",
+      "all 14 model OnLoaded lifecycles",
+      "server authentication",
+      "GM/save/UI integration"
+    ],
+    "extra_dictionary_keys": "rejected",
+    "no_default_values": true,
+    "stage_only": true
+  }
+}

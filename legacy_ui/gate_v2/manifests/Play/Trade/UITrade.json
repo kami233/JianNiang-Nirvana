@@ -1,0 +1,290 @@
+{
+  "file": "assets/Model/Play/Trade/UITrade.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 110.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 798.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 230.0,
+        "w": 640.0,
+        "h": 798.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -110.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": "Res/UIPlay/Active/tradeBG.jpg",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idCardCon",
+      "id": "idCardCon",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -320.0,
+        "y": -444.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 798.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 275.0,
+        "w": 640.0,
+        "h": 798.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idCardCon/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 870.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 239.0,
+        "w": 640.0,
+        "h": 870.0
+      },
+      "asset": "Res/UIPlay/Active/tradeShopBG.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idCardCon/Sprite/LuaTableView#idChildView",
+      "id": "idChildView",
+      "tag": "LuaTableView",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 60.0,
+        "y": -260.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 60.0,
+        "y": 1369.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idCardCon/Sprite/Sprite#idGril",
+      "id": "idGril",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -332.8,
+        "y": 174.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 224.0,
+        "h": 230.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -12.8,
+        "y": 270.0,
+        "w": 224.0,
+        "h": 230.0
+      },
+      "asset": "Res/UIPlay/Trade/miniGril01.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idCardCon/Sprite/Button#idLeftBtn",
+      "id": "idLeftBtn",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 42.0,
+        "y": -530.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 85.0,
+        "h": 120.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -0.5,
+        "y": 709.0,
+        "w": 85.0,
+        "h": 120.0
+      },
+      "asset": "Res/UIPlay/Active/left_nor.png",
+      "visible": "true",
+      "touchHandler": "idLeftBtn_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idCardCon/Sprite/Button#idRightBtn",
+      "id": "idRightBtn",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 595.0,
+        "y": -408.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 91.0,
+        "h": 106.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 549.5,
+        "y": 594.0,
+        "w": 91.0,
+        "h": 106.0
+      },
+      "asset": "Res/UIPlay/Active/trade_nor.png",
+      "visible": "true",
+      "touchHandler": "idRightBtn_OnTouch"
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 9,
+    "inferred_anchor_count": 5,
+    "unknown_size_count": 2,
+    "visual_node_count": 5,
+    "visual_unknown_size_count": 0,
+    "visual_unknown_size_ratio": 0.0
+  }
+}

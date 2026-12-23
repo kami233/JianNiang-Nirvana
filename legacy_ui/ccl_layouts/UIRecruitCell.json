@@ -1,0 +1,228 @@
+{
+  "source": "Model/Play/Recruit/UIRecruitCell.xml",
+  "root": {
+    "tag": "Button",
+    "attrs": {
+      "bind": "UIRecruitCell",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "touchHandler": "UIRecruitCell_OnTouch",
+      "zoomEnabled": "false"
+    },
+    "props": {
+      "PreSize": {
+        "w": "600",
+        "h": "206"
+      },
+      "Anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idIcon"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-96",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idIconBack",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-96",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idFirst",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-181",
+            "y": "8"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "mianfeiBg",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-200",
+            "y": "-64"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Market/text_mianfei.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idTime",
+          "fntFile": "Res/UIFont/20haowei.fnt",
+          "text": ""
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-176",
+            "y": "-64"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idUseGold",
+          "fontSize": "25",
+          "color": "493e77"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-100",
+            "y": "46"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Left",
+                "x": "160",
+                "y": "-70"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/gold.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idCost",
+              "fontSize": "25",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "182",
+                "y": "-70"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idUseItem"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-100",
+            "y": "46"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Left",
+                "x": "160",
+                "y": "-70"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/prop-money.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idItemNum",
+              "fontSize": "25",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "182",
+                "y": "-70"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idZheKou",
+          "visible": "true",
+          "zOrder": "10"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "-90",
+            "y": "-2"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Market/zk_left_90.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

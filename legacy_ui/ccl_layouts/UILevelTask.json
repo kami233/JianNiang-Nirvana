@@ -1,0 +1,302 @@
+{
+  "source": "Model/Play/LevelTask/UILevelTask.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UILevelTask",
+      "passThrough": "false"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "110"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-340"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/bk2.jpg"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/titleBg.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "90%"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "5%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "3",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "Content": {
+            "w": "568",
+            "h": "80"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/k-scale.png"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "fontSize": "24",
+              "text": "达到等级可领取奖励",
+              "color": "FE8A01"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "6",
+                "y": "-12"
+              },
+              "Dim": {
+                "w": "550",
+                "h": "60"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LuaTableView",
+        "attrs": {
+          "id": "idItemView",
+          "direction": "1",
+          "fillOrder": "0",
+          "cellNum": "0",
+          "cellTemplate": "UILevelTaskItemCell",
+          "updateHandler": "Item_Update",
+          "cellTouchHandler": "Item_Touch",
+          "highlightHandler": "Item_HighLight",
+          "bounces": "true",
+          "scrollHandler": "Item_Scroll"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "8%"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "83%"
+          },
+          "CellSize": {
+            "w": "640",
+            "h": "164"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-6"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/dengjilibao.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

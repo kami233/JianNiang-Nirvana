@@ -1,0 +1,91 @@
+{
+  "source": "Model/Play/BattleMenu/UIBattleMenuCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UIBattleMenuCell"
+    },
+    "props": {
+      "Content": {
+        "w": "120",
+        "h": "46"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idBack",
+          "visible": "true"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/btn-2-nor.png"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Scale": {
+            "x": "0.7",
+            "y": "1"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idBtn",
+          "touchEnabled": "true",
+          "swallowsTouches": "false",
+          "touchHandler": "idBtn_OnTouch",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "6"
+          },
+          "PreSize": {
+            "w": "120",
+            "h": "64"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-2-nor.png",
+            "fontSize": "26"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-2-sel.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/btn-2-dis.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idName",
+          "fontSize": "22",
+          "text": ""
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

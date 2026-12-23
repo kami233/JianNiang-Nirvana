@@ -1,0 +1,141 @@
+{
+  "version": "A8X_STAGE12",
+  "source_root": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign",
+  "source_path": "assets/Model/Play/Master/SCBaseInfo.lua",
+  "source_file_sha256": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+  "source_methods": {
+    "UpdateTimer": {
+      "name": "UpdateTimer",
+      "start": 113,
+      "end": 204,
+      "text": "function UpdateTimer(self)\n\tif self.m_info then\n\t\tif self.m_info.m_level2_roll_card_cd and self.m_info.m_level2_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level2_roll_card_cd = self.m_info.m_level2_roll_card_cd - 1\n\t\t\tif self.m_info.m_level2_roll_card_cd == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_level3_roll_card_cd and self.m_info.m_level3_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level3_roll_card_cd = self.m_info.m_level3_roll_card_cd - 1\n\t\t\tif self.m_info.m_level3_roll_card_cd == 0 then\t\t\t\t\t\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_timed_shop_seconds_left and self.m_info.m_timed_shop_seconds_left > 0 then\n\t\t\tself.m_info.m_timed_shop_seconds_left = self.m_info.m_timed_shop_seconds_left - 1\n\t\t\tif self.m_info.m_timed_shop_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_TimedShop_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_ju_bao_pen_seconds_left and self.m_info.m_ju_bao_pen_seconds_left > 0 then\n\t\t\tself.m_info.m_ju_bao_pen_seconds_left = self.m_info.m_ju_bao_pen_seconds_left - 1\n\t\t\tif self.m_info.m_ju_bao_pen_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_JuBaoPen_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_charge_ranking_list_seconds_left and self.m_info.m_charge_ranking_list_seconds_left > 0 then\n\t\t\tself.m_info.m_charge_ranking_list_seconds_left = self.m_info.m_charge_ranking_list_seconds_left - 1\n\t\t\tif self.m_info.m_charge_ranking_list_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_RankingCharge_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pve_restore_seconds_left and self.m_info.m_camp_war_pve_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = self.m_info.m_camp_war_pve_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pve_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVEPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVEPoints() < GBaseInfo:GetCampWarMaxPVEPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = GBaseInfo:GetCampWarMaxPVERestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left and self.m_info.m_camp_war_pvp_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = self.m_info.m_camp_war_pvp_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVPPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVPPoints() < GBaseInfo:GetCampWarMaxPVPPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = GBaseInfo:GetCampWarMaxPVPRestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\n\t\tif self.m_rob_times_restore_left ~= nil then\n\n\t\t\tif self.m_rob_times_restore_left > 0  then\n\t\t\t\tself.m_rob_times_restore_left = self.m_rob_times_restore_left - 1;\n\t\t\telse\n\t\t\t\tself.m_rob_times_restore_left = LUEDUO_LEFTTIME;\t--恢复\n\t\t\t\tself.m_rob_times = self.m_rob_times + 1;\n\t\t\tend\n\n\t\t\tif self.m_rob_times >= LUEDUO_COUNT then\n\t\t\t\tself.m_rob_times = LUEDUO_COUNT;\n\t\t\t\tself.m_rob_times_restore_left = 0;\n\t\t\tend\n\n\t\t\tself:DispatchEvent(\"Event_PlunderTimes_Changed\")\n\t\tend\n\t\t\n\t\t\n\t\tif self.m_info.m_onlineTime then\n\t\t\tself.m_info.m_onlineTime = self.m_info.m_onlineTime + 1\n\t\t\tlocal flag = math.mod(self.m_info.m_onlineTime,15*60)\n\t\t\tif flag == 0 then\n\t\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\t\tShowAntiAddiction()\n\t\t\t\tend\n\t\t\tend\n\t\telse\n\t\t\tself.m_info.m_onlineTime = 0\n\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\tlocal str = \"由于你是未成年人，将被纳入防沉迷系统，请合理安排游戏时间。\"\n\t\t\t\tModel.Play.Chat.UIChat.AddMessage(str,\"world\",\"系统\",GBaseInfo:GetServerOsTime())\n\t\t\tend\n\t\tend\n\tend\nend",
+      "sha256": "F470912D1FD3216EA35B90876453D53D8A1395A1F854504B2C9ED9EB74083DAB"
+    },
+    "GetCampWarPVEPoints": {
+      "name": "GetCampWarPVEPoints",
+      "start": 1109,
+      "end": 1111,
+      "text": "function GetCampWarPVEPoints(self)\n\treturn self.m_info.m_camp_war_pve_points\nend",
+      "sha256": "782080678ACF0D7B380D3C2C57E063DCD26A1FFE4D6CD5FD2FBCD2DE7E826178"
+    },
+    "AddCampWarPVEPoints": {
+      "name": "AddCampWarPVEPoints",
+      "start": 1112,
+      "end": 1121,
+      "text": "function AddCampWarPVEPoints(self,n)\n\tif self.m_info.m_camp_war_pve_points >= 10 and n>0  then\n\t\treturn\n\tend\n\tself.m_info.m_camp_war_pve_points = self.m_info.m_camp_war_pve_points + n\n\tif n == -1 and self.m_info.m_camp_war_pve_points == self:GetCampWarMaxPVEPoints()-1 then \n\t\tself.m_info.m_camp_war_pve_restore_seconds_left = self:GetCampWarMaxPVERestoreTime()\n\tend\n\tself:DispatchEvent(\"Event_PVEPoints_Changed\")\nend",
+      "sha256": "F54268414F53858837F5AC2E952E2D34BD71E4DF5DF5D0DA2FEF7E051EBA8361"
+    },
+    "GetCampWarMaxPVEPoints": {
+      "name": "GetCampWarMaxPVEPoints",
+      "start": 1132,
+      "end": 1134,
+      "text": "function GetCampWarMaxPVEPoints(self)\n\treturn 5\nend",
+      "sha256": "D2B9F26191CDD9E2462FEEDE2096A7D42E0C9BBB888C7317DEFAE4267F99009A"
+    },
+    "GetCampWarMaxPVERestoreTime": {
+      "name": "GetCampWarMaxPVERestoreTime",
+      "start": 1135,
+      "end": 1139,
+      "text": "function GetCampWarMaxPVERestoreTime(self)\n\treturn 30*60\nend\n\n",
+      "sha256": "89A8B03E3F7C9F129304A5CCCB83FF4BF993C986A48C0F709CDB4C4AE8FCA08D"
+    },
+    "GetCampWarPVPPoints": {
+      "name": "GetCampWarPVPPoints",
+      "start": 1140,
+      "end": 1142,
+      "text": "function GetCampWarPVPPoints(self)\n\treturn self.m_info.m_camp_war_pvp_points\nend",
+      "sha256": "EE613D7FA6AF29C70136BE725F770A20A795474D2170D0DC567D586EA7B6613E"
+    },
+    "AddCampWarPVPPoints": {
+      "name": "AddCampWarPVPPoints",
+      "start": 1143,
+      "end": 1152,
+      "text": "function AddCampWarPVPPoints(self,n)\n\tif self.m_info.m_camp_war_pvp_points >= 10 and n>0 then\n\t\treturn\n\tend\n\tself.m_info.m_camp_war_pvp_points = self.m_info.m_camp_war_pvp_points + n\n\tif n == -1 and self.m_info.m_camp_war_pvp_points == self:GetCampWarMaxPVPPoints()-1 then \n\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = self:GetCampWarMaxPVPRestoreTime()\n\tend\n\tself:DispatchEvent(\"Event_PVPPoints_Changed\")\nend",
+      "sha256": "0AB928AE76746E495B8F0C5513EAFDD0CF78A7A0995AD2C8D82AB99465874E29"
+    },
+    "GetCampWarMaxPVPPoints": {
+      "name": "GetCampWarMaxPVPPoints",
+      "start": 1163,
+      "end": 1165,
+      "text": "function GetCampWarMaxPVPPoints(self)\n\treturn 10\nend",
+      "sha256": "D061A8758F84B3D42A34C72CCA37ED8C28B76DEC94EC30AFE2189EFCE45A9B77"
+    },
+    "GetCampWarMaxPVPRestoreTime": {
+      "name": "GetCampWarMaxPVPRestoreTime",
+      "start": 1166,
+      "end": 1169,
+      "text": "function GetCampWarMaxPVPRestoreTime(self)\n\treturn 30*60\nend\n------------------保存一些玩家本地变量",
+      "sha256": "F91502EFA5727F496995DDAD8F4F84937E25E68579A55C46734A149AF8BFBA1B"
+    },
+    "GetAntAddiction": {
+      "name": "GetAntAddiction",
+      "start": 308,
+      "end": 314,
+      "text": "function GetAntAddiction(self)\n\tif self.m_info then\n\t\treturn self.m_info.m_antAddiction or 2\n\telse\n\t\treturn 2\n\tend\nend",
+      "sha256": "9FFCE077D6FB8B036D3779CC4C1E72F1D18938DDBEA7B1F74CD6E9F2BBCD3C73"
+    }
+  },
+  "plunder_source_paths": [
+    "assets/Model/GameValues.lua",
+    "assets/Model/Fight/SCFight.lua",
+    "assets/Model/Play/Master/SCMaster.lua",
+    "assets/Model/Play/Master/SSGetMyPlayer.lua"
+  ],
+  "source_constant_values": {
+    "LUEDUO_COUNT": 25,
+    "LUEDUO_LEFTTIME": 600,
+    "CAMP_PVE_MAX_DISPLAY": 5,
+    "CAMP_PVP_MAX_DISPLAY": 10,
+    "CAMP_SETTER_POSITIVE_CAP": 10,
+    "CAMP_RESTORE_SECONDS": 1800
+  },
+  "source_ledger": {
+    "PVE": {
+      "points_field": "m_camp_war_pve_points",
+      "seconds_field": "m_camp_war_pve_restore_seconds_left",
+      "event": "Event_PVEPoints_Changed",
+      "positive_add_guard": 10,
+      "restore_if_points_below": 5
+    },
+    "PVP": {
+      "points_field": "m_camp_war_pvp_points",
+      "seconds_field": "m_camp_war_pvp_restore_seconds_left",
+      "event": "Event_PVPPoints_Changed",
+      "positive_add_guard": 10,
+      "restore_if_points_below": 10
+    },
+    "PLUNDER": {
+      "private_fields": [
+        "m_rob_times",
+        "m_rob_times_restore_left"
+      ],
+      "source": "SCBaseInfo private state assigned from SSGetMyPlayer by SCMaster",
+      "event": "Event_PlunderTimes_Changed",
+      "capacity": 25,
+      "restore_seconds": 600,
+      "event_per_active_second": true
+    },
+    "ONLINE": {
+      "status": "SOURCE_BRANCH_REVIEW_ONLY",
+      "online_nil_requires": "OptionManager and potentially UIChat",
+      "every_900_seconds_requires": "OptionManager and potentially ShowAntiAddiction",
+      "no_automatic_option_fallback": true
+    }
+  },
+  "boundaries": {
+    "standalone_only": true,
+    "no_full_timer_combination": true,
+    "no_A8V_Timer_connection": true,
+    "no_master_onloaded": true,
+    "master_gate_remains_14": true,
+    "no_GM_save_main_UI_changes": true,
+    "no_live_antiaddiction": true,
+    "no_real_player_instantation": true
+  },
+  "proofs": {
+    "SCMaster_plunder_initial_data": "GBaseInfo.m_rob_times = ss.m_packetMyPlayerInfo.m_rob_times",
+    "SCMaster_plunder_sync_data": "GBaseInfo.m_rob_times = ss.m_packetSyncData.m_rob_times",
+    "SCFight_plunder_consume": "GBaseInfo.m_rob_times = GBaseInfo.m_rob_times - 1",
+    "source_pve_cap_vs_max": "AddCampWarPVEPoints guard >=10; GetCampWarMaxPVEPoints returns 5; keep both unchanged"
+  }
+}

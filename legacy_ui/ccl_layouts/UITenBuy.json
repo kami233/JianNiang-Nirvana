@@ -1,0 +1,394 @@
+{
+  "source": "Model/Play/TenBuy/UITenBuy.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UITenBuy",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "Content": {
+        "w": "100%",
+        "h": "100%"
+      }
+    },
+    "children": [
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/screencover.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Content": {
+            "w": "640",
+            "h": "429"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/kb-scale.png"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idBottomBack"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-16"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/biaotidikuang.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "fntFile": "Res/UIFont/30haohan.fnt",
+                  "text": "舰娘建造"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBuyOne",
+              "touchHandler": "idBuyOne_OnTouch",
+              "zoomEnabled": "false"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "-125",
+                "y": "0%"
+              },
+              "PreSize": {
+                "w": "206",
+                "h": "294"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/Market/one.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Node",
+            "attrs": {
+              "id": "idUseGold",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "-150",
+                "y": "-170"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/gold.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idCost",
+                  "fontSize": "26",
+                  "color": "FFCD93"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "30",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBuyTen",
+              "touchHandler": "idBuyTen_OnTouch",
+              "zoomEnabled": "false"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "125",
+                "y": "0%"
+              },
+              "PreSize": {
+                "w": "206",
+                "h": "294"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/Market/ten.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Node",
+            "attrs": {
+              "id": "idUseGoldTen",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "80",
+                "y": "-170"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/gold.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idCostTen",
+                  "fontSize": "26",
+                  "color": "FFCD93"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "30",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Node",
+            "attrs": {
+              "id": "idLeftTime"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-50"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idBurstLeftTime",
+                  "color": "FFCD93",
+                  "fontSize": "24"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "1",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "100",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idFiveStarCard"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "166",
+                    "y": "2"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/Market/text-fivestar.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idBurstLeftTimeNum",
+                  "fntFile": "Res/UIFont/qiang45.fnt"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "0.8",
+                    "y": "0.8"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "-128",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idFirstOne",
+              "visible": "false"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "-110",
+                "y": "-60"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Market/level3-first.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTextNotice",
+              "color": "00FF00",
+              "fontSize": "26"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "190",
+                "y": "46"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBack",
+              "touchHandler": "idBack_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "RightTop",
+                "x": "-56",
+                "y": "-10"
+              },
+              "PreSize": {
+                "w": "75",
+                "h": "77"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-closedlg.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "source": "Model/Play/TradeExchange/UITradeExchangeCell2.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UITradeExchangeCell2"
+    },
+    "props": {
+      "Content": {
+        "w": "120",
+        "h": "110"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idBack",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/110x110card.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idSelect",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "17"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Trade/selCover.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idHeadImage"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "10"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "nameDi"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "14"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Trade/namedi.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idColor",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idName",
+          "fontSize": "20",
+          "color": "ffffff"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "12"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

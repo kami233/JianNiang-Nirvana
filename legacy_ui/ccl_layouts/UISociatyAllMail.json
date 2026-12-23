@@ -1,0 +1,572 @@
+{
+  "source": "Model/Play/SociatyAllMail/UISociatyAllMail.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyAllMail",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "120"
+      },
+      "Content": {
+        "w": "100%",
+        "h": "100%-240"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "59"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idMainTitle",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "全员邮件"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "5",
+            "y": "27"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "passThrough": "false",
+          "touchEnabled": "true",
+          "zOrder": "10"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "30",
+            "y": "20"
+          },
+          "Content": {
+            "w": "580",
+            "h": "100%-40"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di2.png"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idName",
+              "fontSize": "26",
+              "color": "FFFFFF",
+              "text": "发送至：     全体成员"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "50",
+                "y": "-50"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/line1.png"
+              },
+              "Content": {
+                "w": "539",
+                "h": "2"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-60"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTitleDesc",
+              "fontSize": "26",
+              "color": "FFFFFF",
+              "text": "邮件标题："
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "50",
+                "y": "-110"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/line1.png"
+              },
+              "Content": {
+                "w": "539",
+                "h": "2"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-130"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "EditBox",
+            "attrs": {
+              "id": "idEditTitle",
+              "placeHolder": "在此输入标题",
+              "fontName": "Res/UIFont/fzzy.ttf",
+              "fontSize": "25",
+              "returnType": "1",
+              "maxLen": "100",
+              "inputMode": "0"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "180",
+                "y": "-72"
+              },
+              "Content": {
+                "w": "400",
+                "h": "50"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "EditSize",
+                "attrs": {
+                  "w": "400",
+                  "h": "50"
+                },
+                "props": {},
+                "children": []
+              },
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {},
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/Sociaty/kuang_1.png"
+                  },
+                  "Content": {
+                    "w": "320",
+                    "h": "37"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "150",
+                    "y": "26"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idContentDesc",
+              "fontSize": "26",
+              "color": "FFFFFF",
+              "text": "邮件内容："
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "50",
+                "y": "-172"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "EditBox",
+            "attrs": {
+              "id": "idEditContent",
+              "placeHolder": "请输入公告内容",
+              "fontName": "Res/UIFont/fzzy.ttf",
+              "fontSize": "25",
+              "returnType": "1",
+              "maxLen": "432",
+              "inputMode": "0"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "50",
+                "y": "-150"
+              },
+              "Content": {
+                "w": "500",
+                "h": "340"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "EditSize",
+                "attrs": {
+                  "w": "500",
+                  "h": "340"
+                },
+                "props": {},
+                "children": []
+              },
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {},
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/Sociaty/kuang_1.png"
+                  },
+                  "Content": {
+                    "w": "500",
+                    "h": "340"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "242",
+                    "y": "146"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/line2.png"
+              },
+              "Content": {
+                "w": "539",
+                "h": "2"
+              },
+              "Pos": {
+                "relative": "Bottom",
+                "x": "0",
+                "y": "18%"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idSend",
+              "touchEnabled": "true",
+              "swallowsTouches": "true",
+              "touchHandler": "idSend_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Bottom",
+                "x": "-23%",
+                "y": "12%"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/30haohan.fnt",
+                "text": "确 定",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idCancel",
+              "enabled": "true",
+              "priority": "-1",
+              "touchHandler": "idCancel_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Bottom",
+                "x": "23%",
+                "y": "12%"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/30haohan.fnt",
+                "text": "取 消",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-nor.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

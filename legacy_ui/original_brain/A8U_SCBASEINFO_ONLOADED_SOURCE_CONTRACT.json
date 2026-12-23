@@ -1,0 +1,65 @@
+{
+  "stage": "R0.10A8U",
+  "mode": "ISOLATED_ONLOADED_ADAPTER_ORDER_PROBE_ONLY",
+  "original_source_path": "assets/Model/Play/Master/SCBaseInfo.lua",
+  "original_source_sha256": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+  "original_onloaded_lines": [
+    96,
+    112
+  ],
+  "original_onloaded_exact_source": "function OnLoaded(self)\n\tself:DispatchEvent(\"Event_BaseInfo_Changed\")\n\tif Model.Login.AccLogin.SDKLogin.OnEnterGame then\n\t\tModel.Login.AccLogin.SDKLogin.OnEnterGame()\n\tend\n\t\n--\tif Model.Login.AccLogin.SDKLogin.QueryAntAddiction and Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\") then\n--\t\tModel.Login.AccLogin.SDKLogin.QueryAntAddiction(self)\n--\tend\n\tif Model.Play.Pay.SCPay.OnEnterGame then\n\t\tModel.Play.Pay.SCPay.OnEnterGame()\n\tend\n\t\n\tlocal tdAccount = TDCCAccount:setAccount(m_data.m_acc_name)\n\ttdAccount:setLevel(self.m_info.m_level)\n\ttdAccount:setAccountName(self.m_info.m_name)\nend",
+  "execution_steps": [
+    {
+      "order": 1,
+      "source": "Event_BaseInfo_Changed",
+      "availability": "required"
+    },
+    {
+      "order": 2,
+      "source": "SDKLogin.OnEnterGame()",
+      "availability": "conditional"
+    },
+    {
+      "order": 3,
+      "source": "SCPay.OnEnterGame()",
+      "availability": "conditional"
+    },
+    {
+      "order": 4,
+      "source": "TDCCAccount:setAccount",
+      "availability": "required"
+    },
+    {
+      "order": 5,
+      "source": "tdAccount:setLevel",
+      "availability": "required"
+    },
+    {
+      "order": 6,
+      "source": "tdAccount:setAccountName",
+      "availability": "required"
+    }
+  ],
+  "onactivate_prerequisites": [
+    "ReceiveEnterResetPointNotify(self) registers reset-point notification",
+    "_G.GBaseInfo = self before player m_info is assigned",
+    "m_data = Model.DBLogin.s_instance",
+    "CCDirector shared scheduler starts UpdateTimer every 1 second"
+  ],
+  "original_deactivate": [
+    "Remove Event_ResetPoint_Enter listener",
+    "unschedule m_timerEntry",
+    "original _G.GBaseInfo=nil is commented"
+  ],
+  "original_sdk_module_loader": "assets/Model/Login/AccLogin/SDKLogin.lua",
+  "boundary": {
+    "no_real_SDK_or_pay_or_TDCC_calls": true,
+    "no_OnActivate_or_OnDeactivate_port_yet": true,
+    "no_live_m_info_binding": true,
+    "no_global_GBaseInfo": true,
+    "no_master_activation": true,
+    "no_gm_or_save_or_ui_modification": true,
+    "A8R_original_14_model_activation_fence_remains_closed": true,
+    "synthetic_callbacks_used_only_in_isolated_godot_smoke": true
+  }
+}

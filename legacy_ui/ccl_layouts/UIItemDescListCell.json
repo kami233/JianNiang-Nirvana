@@ -1,0 +1,119 @@
+{
+  "source": "Model/Play/ItemDesc/UIItemDescListCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UIItemDescListCell"
+    },
+    "props": {
+      "Content": {
+        "w": "470",
+        "h": "80"
+      }
+    },
+    "children": [
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idHeadDesc",
+          "visible": "true",
+          "fontSize": "25",
+          "text": "材料名字"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "30",
+            "y": "-25"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "470",
+            "h": "80"
+          },
+          "Dim": {
+            "w": "470",
+            "h": "80"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idGo",
+          "touchEnabled": "true",
+          "swallowsTouches": "true",
+          "touchHandler": "idGo_OnTouch",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "300",
+            "y": "22"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "PreSize": {
+            "w": "114",
+            "h": "38"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-2-nor.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/btn-2-dis.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idSpriteRed",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "397",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/num-tip.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/line2.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "2"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "-15",
+            "y": "0"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

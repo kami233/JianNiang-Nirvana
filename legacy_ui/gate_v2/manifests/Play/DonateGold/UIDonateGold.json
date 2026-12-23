@@ -1,0 +1,440 @@
+{
+  "file": "assets/Model/Play/DonateGold/UIDonateGold.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 798.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 340.0,
+        "w": 640.0,
+        "h": 798.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/LabelBMFont",
+      "id": "",
+      "tag": "LabelBMFont",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/LabelTTF#idDescPageDesc",
+      "id": "idDescPageDesc",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 80.0,
+        "y": 500.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 80.0,
+        "y": 638.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/ScrollView#idView",
+      "id": "idView",
+      "tag": "ScrollView",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 798.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 340.0,
+        "w": 640.0,
+        "h": 798.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/ScrollView#idView/LuaTableView#idItemView",
+      "id": "idItemView",
+      "tag": "LuaTableView",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Button#idDonateGold1",
+      "id": "idDonateGold1",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 718.2
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 220.0,
+        "h": 64.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 210.0,
+        "y": 387.8,
+        "w": 220.0,
+        "h": 64.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "false",
+      "touchHandler": "idDonateGold1_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Button#idDonateGold2",
+      "id": "idDonateGold2",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 478.8
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 220.0,
+        "h": 64.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 210.0,
+        "y": 627.2,
+        "w": 220.0,
+        "h": 64.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "false",
+      "touchHandler": "idDonateGold2_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Button#idDonateGold3",
+      "id": "idDonateGold3",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 239.4
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 220.0,
+        "h": 64.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 210.0,
+        "y": 866.6,
+        "w": 220.0,
+        "h": 64.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "false",
+      "touchHandler": "idDonateGold3_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idBottom",
+      "id": "idBottom",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -120.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 100.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1158.0,
+        "w": 640.0,
+        "h": 100.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idBottom/Sprite#idBottomBack",
+      "id": "idBottomBack",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 631.0,
+        "h": 113.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 4.5,
+        "y": 1145.0,
+        "w": 631.0,
+        "h": 113.0
+      },
+      "asset": "Res/UIPlay/Battle/bottom.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idBottom/Node#idDonate",
+      "id": "idDonate",
+      "tag": "Node",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1208.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idBottom/Node#idDonate/LabelTTF#idDonateLb",
+      "id": "idDonateLb",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 160.0,
+        "y": 20.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 160.0,
+        "y": 1188.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 14,
+    "inferred_anchor_count": 10,
+    "unknown_size_count": 7,
+    "visual_node_count": 7,
+    "visual_unknown_size_count": 3,
+    "visual_unknown_size_ratio": 0.428571
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "file": "assets/Model/Play/RankingChargeList/UIRankingChargeListCell.xml",
+  "encoding": "utf-8-sig",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "runtime_offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "root_coordinate_space"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "root_fixed"
+    },
+    {
+      "path": "UI/TableViewCell",
+      "id": "",
+      "tag": "TableViewCell",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 60.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1078.0,
+        "w": 640.0,
+        "h": 60.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer",
+      "id": "idLayer",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": true,
+        "reason": "CCLayer_ignoreAnchorPointForPosition"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 60.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1078.0,
+        "w": 640.0,
+        "h": 60.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idBack",
+      "id": "idBack",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -30.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 535.0,
+        "h": 57.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 22.5,
+        "y": 1.5
+      },
+      "cocos_world_anchor": {
+        "x": 290.0,
+        "y": 30.0
+      },
+      "godot_rect": {
+        "x": 22.5,
+        "y": 1079.5,
+        "w": 535.0,
+        "h": 57.0
+      },
+      "godot_anchor": {
+        "x": 290.0,
+        "y": 1108.0
+      },
+      "asset": "Res/UIPlay/Battle/ranking-di.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 330.0,
+        "y": 27.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 420.0,
+        "h": 38.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 120.0,
+        "y": 8.0
+      },
+      "cocos_world_anchor": {
+        "x": 330.0,
+        "y": 27.0
+      },
+      "godot_rect": {
+        "x": 120.0,
+        "y": 1092.0,
+        "w": 420.0,
+        "h": 38.0
+      },
+      "godot_anchor": {
+        "x": 330.0,
+        "y": 1111.0
+      },
+      "asset": "Res/UIPlay/CardList/name.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idServerName",
+      "id": "idServerName",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 130.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 130.0,
+        "y": 27.0
+      },
+      "cocos_world_anchor": {
+        "x": 130.0,
+        "y": 27.0
+      },
+      "godot_rect": {
+        "x": 130.0,
+        "y": 1111.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 130.0,
+        "y": 1111.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idServerName/Stroke",
+      "id": "",
+      "tag": "Stroke",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 130.0,
+        "y": 27.0
+      },
+      "cocos_world_anchor": {
+        "x": 130.0,
+        "y": 27.0
+      },
+      "godot_rect": {
+        "x": 130.0,
+        "y": 1111.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 130.0,
+        "y": 1111.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idName",
+      "id": "idName",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 350.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 350.0,
+        "y": 27.0
+      },
+      "cocos_world_anchor": {
+        "x": 350.0,
+        "y": 27.0
+      },
+      "godot_rect": {
+        "x": 350.0,
+        "y": 1111.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 350.0,
+        "y": 1111.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idHurt",
+      "id": "idHurt",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 371.2,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 371.2,
+        "y": 27.0
+      },
+      "cocos_world_anchor": {
+        "x": 371.2,
+        "y": 27.0
+      },
+      "godot_rect": {
+        "x": 371.2,
+        "y": 1111.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 371.2,
+        "y": 1111.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idSorId",
+      "id": "idSorId",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 70.0,
+        "y": -4.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 70.0,
+        "y": 26.0
+      },
+      "cocos_world_anchor": {
+        "x": 70.0,
+        "y": 26.0
+      },
+      "godot_rect": {
+        "x": 70.0,
+        "y": 1112.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 70.0,
+        "y": 1112.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelBMFont#idSortLB",
+      "id": "idSortLB",
+      "tag": "LabelBMFont",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 80.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 80.0,
+        "y": 30.0
+      },
+      "cocos_world_anchor": {
+        "x": 80.0,
+        "y": 30.0
+      },
+      "godot_rect": {
+        "x": 80.0,
+        "y": 1108.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 80.0,
+        "y": 1108.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idGold",
+      "id": "idGold",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 470.0,
+        "y": -4.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 470.0,
+        "y": 26.0
+      },
+      "cocos_world_anchor": {
+        "x": 470.0,
+        "y": 26.0
+      },
+      "godot_rect": {
+        "x": 470.0,
+        "y": 1112.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 470.0,
+        "y": 1112.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Button#idChallengeBtn",
+      "id": "idChallengeBtn",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 210.0,
+        "y": -18.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 132.0,
+        "h": 64.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 464.0,
+        "y": -20.0
+      },
+      "cocos_world_anchor": {
+        "x": 530.0,
+        "y": 12.0
+      },
+      "godot_rect": {
+        "x": 464.0,
+        "y": 1094.0,
+        "w": 132.0,
+        "h": 64.0
+      },
+      "godot_anchor": {
+        "x": 530.0,
+        "y": 1126.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "false",
+      "touchHandler": "idChallengeBtn_OnTouch",
+      "confidence": "anchor_inferred"
+    }
+  ],
+  "meta": {
+    "source_xml": "assets/Model/Play/RankingChargeList/UIRankingChargeListCell.xml",
+    "source_lua": "assets/Model/Play/RankingChargeList/UIRankingChargeListCell.lua",
+    "kind": "cell",
+    "node_count": 13,
+    "inferred_anchor_count": 6,
+    "unknown_size_count": 8,
+    "inherits": [],
+    "timeline_refs": [],
+    "lua_mutation_hits": 11,
+    "translation_status": "PASS"
+  }
+}

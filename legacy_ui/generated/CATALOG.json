@@ -1,0 +1,5452 @@
+{
+  "ui_blueprints": 363,
+  "failed": 1,
+  "pages": 172,
+  "cells": 110,
+  "subpanels": 53,
+  "bases": 29,
+  "records": [
+    {
+      "manifest": "UICardBase.json",
+      "source_xml": "assets/Model/Play/UICardBase.xml",
+      "source_lua": "assets/Model/Play/UICardBase.lua",
+      "kind": "base",
+      "node_count": 16,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 29,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UICardLargeBase.json",
+      "source_xml": "assets/Model/Play/UICardLargeBase.xml",
+      "source_lua": "assets/Model/Play/UICardLargeBase.lua",
+      "kind": "base",
+      "node_count": 26,
+      "inferred_anchor_count": 21,
+      "unknown_size_count": 13,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 39,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIExploitBase.json",
+      "source_xml": "assets/Model/Play/UIExploitBase.xml",
+      "source_lua": "assets/Model/Play/UIExploitBase.lua",
+      "kind": "base",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIFabaoBase.json",
+      "source_xml": "assets/Model/Play/UIFabaoBase.xml",
+      "source_lua": "assets/Model/Play/UIFabaoBase.lua",
+      "kind": "base",
+      "node_count": 27,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 13,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKakuang_bianyuanguang_A",
+        "Model/Play/Effect/TLKuangTouxiangkuangAEx"
+      ],
+      "lua_mutation_hits": 45,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIFabaoLargeBase.json",
+      "source_xml": "assets/Model/Play/UIFabaoLargeBase.xml",
+      "source_lua": "assets/Model/Play/UIFabaoLargeBase.lua",
+      "kind": "base",
+      "node_count": 8,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIFullWinBackBase.json",
+      "source_xml": "assets/Model/Play/UIFullWinBackBase.xml",
+      "source_lua": null,
+      "kind": "base",
+      "node_count": 7,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIHeadBase.json",
+      "source_xml": "assets/Model/Play/UIHeadBase.xml",
+      "source_lua": "assets/Model/Play/UIHeadBase.lua",
+      "kind": "base",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIItemBase.json",
+      "source_xml": "assets/Model/Play/UIItemBase.xml",
+      "source_lua": "assets/Model/Play/UIItemBase.lua",
+      "kind": "base",
+      "node_count": 10,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 22,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UILinkTextBase.json",
+      "source_xml": "assets/Model/Play/UILinkTextBase.xml",
+      "source_lua": "assets/Model/Play/UILinkTextBase.lua",
+      "kind": "base",
+      "node_count": 5,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIMaterialItemBase.json",
+      "source_xml": "assets/Model/Play/UIMaterialItemBase.xml",
+      "source_lua": "assets/Model/Play/UIMaterialItemBase.lua",
+      "kind": "base",
+      "node_count": 10,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 9,
+      "inherits": [
+        "UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UINormalIconBase.json",
+      "source_xml": "assets/Model/Play/UINormalIconBase.xml",
+      "source_lua": "assets/Model/Play/UINormalIconBase.lua",
+      "kind": "base",
+      "node_count": 7,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UINoticeBase.json",
+      "source_xml": "assets/Model/Play/UINoticeBase.xml",
+      "source_lua": "assets/Model/Play/UINoticeBase.lua",
+      "kind": "base",
+      "node_count": 5,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLTb_huodongtubiao"
+      ],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIPlay.json",
+      "source_xml": "assets/Model/Play/UIPlay.xml",
+      "source_lua": "assets/Model/Play/UIPlay.lua",
+      "kind": "page",
+      "node_count": 4,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UISimpleItemBase.json",
+      "source_xml": "assets/Model/Play/UISimpleItemBase.xml",
+      "source_lua": "assets/Model/Play/UISimpleItemBase.lua",
+      "kind": "base",
+      "node_count": 14,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 11,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 39,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UISociatyBase.json",
+      "source_xml": "assets/Model/Play/UISociatyBase.xml",
+      "source_lua": null,
+      "kind": "base",
+      "node_count": 7,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UISociatyIconBase.json",
+      "source_xml": "assets/Model/Play/UISociatyIconBase.xml",
+      "source_lua": "assets/Model/Play/UISociatyIconBase.lua",
+      "kind": "base",
+      "node_count": 7,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIStarBase.json",
+      "source_xml": "assets/Model/Play/UIStarBase.xml",
+      "source_lua": "assets/Model/Play/UIStarBase.lua",
+      "kind": "base",
+      "node_count": 7,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIWinBackBase.json",
+      "source_xml": "assets/Model/Play/UIWinBackBase.xml",
+      "source_lua": null,
+      "kind": "base",
+      "node_count": 10,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 1,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIWinBase.json",
+      "source_xml": "assets/Model/Play/UIWinBase.xml",
+      "source_lua": null,
+      "kind": "base",
+      "node_count": 2,
+      "inferred_anchor_count": 1,
+      "unknown_size_count": 1,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIWinCountBase.json",
+      "source_xml": "assets/Model/Play/UIWinCountBase.xml",
+      "source_lua": null,
+      "kind": "base",
+      "node_count": 2,
+      "inferred_anchor_count": 1,
+      "unknown_size_count": 1,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIWinPageBase.json",
+      "source_xml": "assets/Model/Play/UIWinPageBase.xml",
+      "source_lua": null,
+      "kind": "base",
+      "node_count": 10,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "UIWinTitleBase.json",
+      "source_xml": "assets/Model/Play/UIWinTitleBase.xml",
+      "source_lua": null,
+      "kind": "base",
+      "node_count": 2,
+      "inferred_anchor_count": 1,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Active/UIActive.json",
+      "source_xml": "assets/Model/Play/Active/UIActive.xml",
+      "source_lua": "assets/Model/Play/Active/UIActive.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Active/UIActiveCell.json",
+      "source_xml": "assets/Model/Play/Active/UIActiveCell.xml",
+      "source_lua": "assets/Model/Play/Active/UIActiveCell.lua",
+      "kind": "cell",
+      "node_count": 5,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UINoticeBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ActiveGetCard/UIActiveGetCard.json",
+      "source_xml": "assets/Model/Play/ActiveGetCard/UIActiveGetCard.xml",
+      "source_lua": "assets/Model/Play/ActiveGetCard/UIActiveGetCard.lua",
+      "kind": "page",
+      "node_count": 29,
+      "inferred_anchor_count": 18,
+      "unknown_size_count": 20,
+      "inherits": [
+        "/Model/Play/ActiveTree/UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ActiveGetEnergy/UIActiveGetEnergy.json",
+      "source_xml": "assets/Model/Play/ActiveGetEnergy/UIActiveGetEnergy.xml",
+      "source_lua": "assets/Model/Play/ActiveGetEnergy/UIActiveGetEnergy.lua",
+      "kind": "page",
+      "node_count": 10,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ActiveGetGold/UIActiveGetGold.json",
+      "source_xml": "assets/Model/Play/ActiveGetGold/UIActiveGetGold.xml",
+      "source_lua": "assets/Model/Play/ActiveGetGold/UIActiveGetGold.lua",
+      "kind": "page",
+      "node_count": 21,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 13,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLGetGold"
+      ],
+      "lua_mutation_hits": 18,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ActiveGetMoney/UIActiveGetMoney.json",
+      "source_xml": "assets/Model/Play/ActiveGetMoney/UIActiveGetMoney.xml",
+      "source_lua": "assets/Model/Play/ActiveGetMoney/UIActiveGetMoney.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLYinbihuode"
+      ],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ActiveTree/UIActiveTree.json",
+      "source_xml": "assets/Model/Play/ActiveTree/UIActiveTree.xml",
+      "source_lua": "assets/Model/Play/ActiveTree/UIActiveTree.lua",
+      "kind": "page",
+      "node_count": 26,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 14,
+      "inherits": [
+        "/Model/Play/ActiveTree/UITreeMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ActiveTree/UIMaterialItemBase.json",
+      "source_xml": "assets/Model/Play/ActiveTree/UIMaterialItemBase.xml",
+      "source_lua": "assets/Model/Play/ActiveTree/UIMaterialItemBase.lua",
+      "kind": "base",
+      "node_count": 8,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ActiveTree/UITreeMaterialItemBase.json",
+      "source_xml": "assets/Model/Play/ActiveTree/UITreeMaterialItemBase.xml",
+      "source_lua": "assets/Model/Play/ActiveTree/UITreeMaterialItemBase.lua",
+      "kind": "base",
+      "node_count": 9,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "AntiAddiction/UIAntiAddiction.json",
+      "source_xml": "assets/Model/Play/AntiAddiction/UIAntiAddiction.xml",
+      "source_lua": "assets/Model/Play/AntiAddiction/UIAntiAddiction.lua",
+      "kind": "page",
+      "node_count": 9,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Assistant/UIAssistant.json",
+      "source_xml": "assets/Model/Play/Assistant/UIAssistant.xml",
+      "source_lua": "assets/Model/Play/Assistant/UIAssistant.lua",
+      "kind": "page",
+      "node_count": 33,
+      "inferred_anchor_count": 26,
+      "unknown_size_count": 25,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinPageBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKuangAnniuKuangAEx"
+      ],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Assistant/UIAssistantCell.json",
+      "source_xml": "assets/Model/Play/Assistant/UIAssistantCell.xml",
+      "source_lua": "assets/Model/Play/Assistant/UIAssistantCell.lua",
+      "kind": "cell",
+      "node_count": 29,
+      "inferred_anchor_count": 22,
+      "unknown_size_count": 19,
+      "inherits": [
+        "/Model/Play/UIFabaoBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 38,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "AssistantDesc/UIPropItem.json",
+      "source_xml": "assets/Model/Play/AssistantDesc/UIPropItem.xml",
+      "source_lua": "assets/Model/Play/AssistantDesc/UIPropItem.lua",
+      "kind": "subpanel",
+      "node_count": 6,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "AthleticsList/UIAthleticsList.json",
+      "source_xml": "assets/Model/Play/AthleticsList/UIAthleticsList.xml",
+      "source_lua": "assets/Model/Play/AthleticsList/UIAthleticsList.lua",
+      "kind": "page",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 11,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "AthleticsList/UIAthleticsListCell.json",
+      "source_xml": "assets/Model/Play/AthleticsList/UIAthleticsListCell.xml",
+      "source_lua": "assets/Model/Play/AthleticsList/UIAthleticsListCell.lua",
+      "kind": "cell",
+      "node_count": 19,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 17,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "AthleticsTabs/UIAthleticsTabs.json",
+      "source_xml": "assets/Model/Play/AthleticsTabs/UIAthleticsTabs.xml",
+      "source_lua": "assets/Model/Play/AthleticsTabs/UIAthleticsTabs.lua",
+      "kind": "page",
+      "node_count": 31,
+      "inferred_anchor_count": 18,
+      "unknown_size_count": 18,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 15,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BaiHuLing/UIBaiHuLing.json",
+      "source_xml": "assets/Model/Play/BaiHuLing/UIBaiHuLing.xml",
+      "source_lua": "assets/Model/Play/BaiHuLing/UIBaiHuLing.lua",
+      "kind": "page",
+      "node_count": 22,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 11,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Battle/UIBattle.json",
+      "source_xml": "assets/Model/Play/Battle/UIBattle.xml",
+      "source_lua": "assets/Model/Play/Battle/UIBattle.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 16,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleActivity/UIBattleActivity.json",
+      "source_xml": "assets/Model/Play/BattleActivity/UIBattleActivity.xml",
+      "source_lua": "assets/Model/Play/BattleActivity/UIBattleActivity.lua",
+      "kind": "page",
+      "node_count": 26,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleEnemyForm/UIBattleEnemyForm.json",
+      "source_xml": "assets/Model/Play/BattleEnemyForm/UIBattleEnemyForm.xml",
+      "source_lua": "assets/Model/Play/BattleEnemyForm/UIBattleEnemyForm.lua",
+      "kind": "page",
+      "node_count": 28,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 21,
+      "inherits": [
+        "/Model/Play/SelectForm/UISelectFormCard",
+        "/Model/Play/UIHeadBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleEnemyList/UIBattleEnemyList.json",
+      "source_xml": "assets/Model/Play/BattleEnemyList/UIBattleEnemyList.xml",
+      "source_lua": "assets/Model/Play/BattleEnemyList/UIBattleEnemyList.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleEnemyList/UIBattleEnemyListCell.json",
+      "source_xml": "assets/Model/Play/BattleEnemyList/UIBattleEnemyListCell.xml",
+      "source_lua": "assets/Model/Play/BattleEnemyList/UIBattleEnemyListCell.lua",
+      "kind": "cell",
+      "node_count": 17,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UIHeadBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleEnemyWin/UIBattleEnemyWin.json",
+      "source_xml": "assets/Model/Play/BattleEnemyWin/UIBattleEnemyWin.xml",
+      "source_lua": "assets/Model/Play/BattleEnemyWin/UIBattleEnemyWin.lua",
+      "kind": "page",
+      "node_count": 19,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/ActiveTree/UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleKill/UIBattleKill.json",
+      "source_xml": "assets/Model/Play/BattleKill/UIBattleKill.xml",
+      "source_lua": "assets/Model/Play/BattleKill/UIBattleKill.lua",
+      "kind": "page",
+      "node_count": 19,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 19,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleMenu/UIBattleMenu.json",
+      "source_xml": "assets/Model/Play/BattleMenu/UIBattleMenu.xml",
+      "source_lua": "assets/Model/Play/BattleMenu/UIBattleMenu.lua",
+      "kind": "page",
+      "node_count": 7,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleMenu/UIBattleMenuCell.json",
+      "source_xml": "assets/Model/Play/BattleMenu/UIBattleMenuCell.xml",
+      "source_lua": "assets/Model/Play/BattleMenu/UIBattleMenuCell.lua",
+      "kind": "cell",
+      "node_count": 5,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleRanking/UIBattleRanking.json",
+      "source_xml": "assets/Model/Play/BattleRanking/UIBattleRanking.xml",
+      "source_lua": "assets/Model/Play/BattleRanking/UIBattleRanking.lua",
+      "kind": "page",
+      "node_count": 21,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleRanking/UIBattleRankingCell.json",
+      "source_xml": "assets/Model/Play/BattleRanking/UIBattleRankingCell.xml",
+      "source_lua": "assets/Model/Play/BattleRanking/UIBattleRankingCell.lua",
+      "kind": "cell",
+      "node_count": 8,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleReport/UIBattleReport.json",
+      "source_xml": "assets/Model/Play/BattleReport/UIBattleReport.xml",
+      "source_lua": "assets/Model/Play/BattleReport/UIBattleReport.lua",
+      "kind": "page",
+      "node_count": 28,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleReport/UIBattleReportCell.json",
+      "source_xml": "assets/Model/Play/BattleReport/UIBattleReportCell.xml",
+      "source_lua": "assets/Model/Play/BattleReport/UIBattleReportCell.lua",
+      "kind": "cell",
+      "node_count": 8,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleShop/UIBattleShop.json",
+      "source_xml": "assets/Model/Play/BattleShop/UIBattleShop.xml",
+      "source_lua": "assets/Model/Play/BattleShop/UIBattleShop.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleShop/UIBattleShopCell.json",
+      "source_xml": "assets/Model/Play/BattleShop/UIBattleShopCell.xml",
+      "source_lua": "assets/Model/Play/BattleShop/UIBattleShopCell.lua",
+      "kind": "cell",
+      "node_count": 16,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleSituation/UIBattleSituation.json",
+      "source_xml": "assets/Model/Play/BattleSituation/UIBattleSituation.xml",
+      "source_lua": "assets/Model/Play/BattleSituation/UIBattleSituation.lua",
+      "kind": "page",
+      "node_count": 79,
+      "inferred_anchor_count": 53,
+      "unknown_size_count": 56,
+      "inherits": [
+        "/Model/Play/ActiveTree/UIMaterialItemBase",
+        "/Model/Play/UICardLargeBase",
+        "/Model/Play/UISimpleItemBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 7,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BattleTabs/UIBattleTabs.json",
+      "source_xml": "assets/Model/Play/BattleTabs/UIBattleTabs.xml",
+      "source_lua": "assets/Model/Play/BattleTabs/UIBattleTabs.lua",
+      "kind": "page",
+      "node_count": 25,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 15,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 24,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BottomMenu/UIBottomMenu.json",
+      "source_xml": "assets/Model/Play/BottomMenu/UIBottomMenu.xml",
+      "source_lua": "assets/Model/Play/BottomMenu/UIBottomMenu.lua",
+      "kind": "page",
+      "node_count": 60,
+      "inferred_anchor_count": 31,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UINoticeBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLZhuXiufu_zhong_AEx"
+      ],
+      "lua_mutation_hits": 36,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BottomMenu/UIBottomMenuCell.json",
+      "source_xml": "assets/Model/Play/BottomMenu/UIBottomMenuCell.xml",
+      "source_lua": "assets/Model/Play/BottomMenu/UIBottomMenuCell.lua",
+      "kind": "cell",
+      "node_count": 6,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Browser/UIBrowser.json",
+      "source_xml": "assets/Model/Play/Browser/UIBrowser.xml",
+      "source_lua": "assets/Model/Play/Browser/UIBrowser.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UIItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "BuyCount/UIBuyCount.json",
+      "source_xml": "assets/Model/Play/BuyCount/UIBuyCount.xml",
+      "source_lua": "assets/Model/Play/BuyCount/UIBuyCount.lua",
+      "kind": "page",
+      "node_count": 23,
+      "inferred_anchor_count": 17,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardBreak/UICardBreak.json",
+      "source_xml": "assets/Model/Play/CardBreak/UICardBreak.xml",
+      "source_lua": "assets/Model/Play/CardBreak/UICardBreak.lua",
+      "kind": "page",
+      "node_count": 36,
+      "inferred_anchor_count": 25,
+      "unknown_size_count": 25,
+      "inherits": [
+        "/Model/Play/EatCard/UIPreViewItem",
+        "/Model/Play/UICardLargeBase",
+        "/Model/Play/UIMaterialItemBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase",
+        "UIPreViewItem"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardBreak/UIPreViewItem.json",
+      "source_xml": "assets/Model/Play/CardBreak/UIPreViewItem.xml",
+      "source_lua": "assets/Model/Play/CardBreak/UIPreViewItem.lua",
+      "kind": "subpanel",
+      "node_count": 7,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 5,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardDesc/UIPropItem.json",
+      "source_xml": "assets/Model/Play/CardDesc/UIPropItem.xml",
+      "source_lua": "assets/Model/Play/CardDesc/UIPropItem.lua",
+      "kind": "subpanel",
+      "node_count": 6,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardDesc/UIRaceItem.json",
+      "source_xml": "assets/Model/Play/CardDesc/UIRaceItem.xml",
+      "source_lua": "assets/Model/Play/CardDesc/UIRaceItem.lua",
+      "kind": "subpanel",
+      "node_count": 6,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardList/UICardList.json",
+      "source_xml": "assets/Model/Play/CardList/UICardList.xml",
+      "source_lua": "assets/Model/Play/CardList/UICardList.lua",
+      "kind": "page",
+      "node_count": 64,
+      "inferred_anchor_count": 36,
+      "unknown_size_count": 45,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinPageBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 48,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardList/UICardListCell.json",
+      "source_xml": "assets/Model/Play/CardList/UICardListCell.xml",
+      "source_lua": "assets/Model/Play/CardList/UICardListCell.lua",
+      "kind": "cell",
+      "node_count": 56,
+      "inferred_anchor_count": 37,
+      "unknown_size_count": 29,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKapai_zhongpo",
+        "Model/Play/Effect/TLTouxiang_dapoEx",
+        "Model/Play/Effect/TLXiufu_dengdaiEx",
+        "Model/Play/Effect/TLXiufu_zhongEx"
+      ],
+      "lua_mutation_hits": 82,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardMarry/UICardMarry.json",
+      "source_xml": "assets/Model/Play/CardMarry/UICardMarry.xml",
+      "source_lua": "assets/Model/Play/CardMarry/UICardMarry.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardTabs/UICardTabs.json",
+      "source_xml": "assets/Model/Play/CardTabs/UICardTabs.xml",
+      "source_lua": "assets/Model/Play/CardTabs/UICardTabs.lua",
+      "kind": "page",
+      "node_count": 15,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 12,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardUpgrade/UICardUpgrade.json",
+      "source_xml": "assets/Model/Play/CardUpgrade/UICardUpgrade.xml",
+      "source_lua": "assets/Model/Play/CardUpgrade/UICardUpgrade.lua",
+      "kind": "page",
+      "node_count": 55,
+      "inferred_anchor_count": 47,
+      "unknown_size_count": 36,
+      "inherits": [
+        "/Model/Play/UICardLargeBase",
+        "/Model/Play/UIMaterialItemBase",
+        "/Model/Play/UIStarBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase",
+        "UIPropItem"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardUpgrade/UIPropItem.json",
+      "source_xml": "assets/Model/Play/CardUpgrade/UIPropItem.xml",
+      "source_lua": "assets/Model/Play/CardUpgrade/UIPropItem.lua",
+      "kind": "subpanel",
+      "node_count": 5,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 7,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardUpgradeResult/UICardUpgradeResult.json",
+      "source_xml": "assets/Model/Play/CardUpgradeResult/UICardUpgradeResult.xml",
+      "source_lua": "assets/Model/Play/CardUpgradeResult/UICardUpgradeResult.lua",
+      "kind": "subpanel",
+      "node_count": 25,
+      "inferred_anchor_count": 20,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "UIPropItem"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CardUpgradeResult/UIPropItem.json",
+      "source_xml": "assets/Model/Play/CardUpgradeResult/UIPropItem.xml",
+      "source_lua": "assets/Model/Play/CardUpgradeResult/UIPropItem.lua",
+      "kind": "subpanel",
+      "node_count": 9,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Catch/UICatch.json",
+      "source_xml": "assets/Model/Play/Catch/UICatch.xml",
+      "source_lua": "assets/Model/Play/Catch/UICatch.lua",
+      "kind": "page",
+      "node_count": 25,
+      "inferred_anchor_count": 17,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/ActiveTree/UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 12,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CatchOne/UICatchOne.json",
+      "source_xml": "assets/Model/Play/CatchOne/UICatchOne.xml",
+      "source_lua": "assets/Model/Play/CatchOne/UICatchOne.lua",
+      "kind": "page",
+      "node_count": 50,
+      "inferred_anchor_count": 35,
+      "unknown_size_count": 36,
+      "inherits": [
+        "/Model/Play/ActiveTree/UIMaterialItemBase",
+        "/Model/Play/UICardLargeBase"
+      ],
+      "timeline_refs": [
+        "Model/Fight/Effect/TLKapai_chouka_A_02",
+        "Model/Fight/Effect/TLKapai_chouka_A_03",
+        "Model/Play/Effect/TLChouka_A_01"
+      ],
+      "lua_mutation_hits": 63,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CDKey/UICDKey.json",
+      "source_xml": "assets/Model/Play/CDKey/UICDKey.xml",
+      "source_lua": "assets/Model/Play/CDKey/UICDKey.lua",
+      "kind": "page",
+      "node_count": 12,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChangeHeadIcon/UIChangeHeadIcon.json",
+      "source_xml": "assets/Model/Play/ChangeHeadIcon/UIChangeHeadIcon.xml",
+      "source_lua": "assets/Model/Play/ChangeHeadIcon/UIChangeHeadIcon.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 1,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 18,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChangeNickname/UIChangeNickname.json",
+      "source_xml": "assets/Model/Play/ChangeNickname/UIChangeNickname.xml",
+      "source_lua": "assets/Model/Play/ChangeNickname/UIChangeNickname.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChargeGift/UIChargeGift.json",
+      "source_xml": "assets/Model/Play/ChargeGift/UIChargeGift.xml",
+      "source_lua": "assets/Model/Play/ChargeGift/UIChargeGift.lua",
+      "kind": "page",
+      "node_count": 21,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChargeGift/UIChargeGiftCell.json",
+      "source_xml": "assets/Model/Play/ChargeGift/UIChargeGiftCell.xml",
+      "source_lua": "assets/Model/Play/ChargeGift/UIChargeGiftCell.lua",
+      "kind": "cell",
+      "node_count": 15,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Chat/UIChat.json",
+      "source_xml": "assets/Model/Play/Chat/UIChat.xml",
+      "source_lua": "assets/Model/Play/Chat/UIChat.lua",
+      "kind": "page",
+      "node_count": 19,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UILinkTextBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Chat/UIChatCell.json",
+      "source_xml": "assets/Model/Play/Chat/UIChatCell.xml",
+      "source_lua": "assets/Model/Play/Chat/UIChatCell.lua",
+      "kind": "cell",
+      "node_count": 7,
+      "inferred_anchor_count": 1,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChatAddFriend/UIChatAddFriend.json",
+      "source_xml": "assets/Model/Play/ChatAddFriend/UIChatAddFriend.xml",
+      "source_lua": "assets/Model/Play/ChatAddFriend/UIChatAddFriend.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChatBtn/UIChatBtn.json",
+      "source_xml": "assets/Model/Play/ChatBtn/UIChatBtn.xml",
+      "source_lua": "assets/Model/Play/ChatBtn/UIChatBtn.lua",
+      "kind": "page",
+      "node_count": 5,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 1,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChatTabs/UIChatTabs.json",
+      "source_xml": "assets/Model/Play/ChatTabs/UIChatTabs.xml",
+      "source_lua": "assets/Model/Play/ChatTabs/UIChatTabs.lua",
+      "kind": "page",
+      "node_count": 14,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 15,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChipList/UIChipList.json",
+      "source_xml": "assets/Model/Play/ChipList/UIChipList.xml",
+      "source_lua": "assets/Model/Play/ChipList/UIChipList.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinPageBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 15,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChipList/UIChipListCell.json",
+      "source_xml": "assets/Model/Play/ChipList/UIChipListCell.xml",
+      "source_lua": "assets/Model/Play/ChipList/UIChipListCell.lua",
+      "kind": "cell",
+      "node_count": 24,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UIItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChristmasActivity/UIChristmasActivity.json",
+      "source_xml": "assets/Model/Play/ChristmasActivity/UIChristmasActivity.xml",
+      "source_lua": "assets/Model/Play/ChristmasActivity/UIChristmasActivity.lua",
+      "kind": "page",
+      "node_count": 92,
+      "inferred_anchor_count": 24,
+      "unknown_size_count": 76,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLShengdan_A_dengliang01",
+        "Model/Play/Effect/TLShengdan_A_dengliang02Ex",
+        "Model/Play/Effect/TLShengdan_A_wazi01",
+        "Model/Play/Effect/TLShengdan_A_wazi02Ex",
+        "Model/Play/Effect/TLShengdan_A_wazi03",
+        "Model/Play/Effect/TLShengdan_A_xingxing01",
+        "Model/Play/Effect/TLShengdan_A_xingxing02Ex",
+        "Model/Play/Effect/TLShengdan_B_jiajingyan01",
+        "Model/Play/Effect/TLShengdan_B_jiajingyan02"
+      ],
+      "lua_mutation_hits": 17,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChristmasGift/UIChristmasGift.json",
+      "source_xml": "assets/Model/Play/ChristmasGift/UIChristmasGift.xml",
+      "source_lua": "assets/Model/Play/ChristmasGift/UIChristmasGift.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ChristmasGift/UIChristmasGiftCell.json",
+      "source_xml": "assets/Model/Play/ChristmasGift/UIChristmasGiftCell.xml",
+      "source_lua": "assets/Model/Play/ChristmasGift/UIChristmasGiftCell.lua",
+      "kind": "cell",
+      "node_count": 5,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 4,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Compose/UICompose.json",
+      "source_xml": "assets/Model/Play/Compose/UICompose.xml",
+      "source_lua": "assets/Model/Play/Compose/UICompose.lua",
+      "kind": "page",
+      "node_count": 26,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UICardLargeBase",
+        "/Model/Play/UIFabaoBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ConsortiaRank/UIConsortiaRank.json",
+      "source_xml": "assets/Model/Play/ConsortiaRank/UIConsortiaRank.xml",
+      "source_lua": "assets/Model/Play/ConsortiaRank/UIConsortiaRank.lua",
+      "kind": "page",
+      "node_count": 22,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase",
+        "/Model/Play/UISociatyIconBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 22,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ConsortiaRank/UIConsortiaRankCell.json",
+      "source_xml": "assets/Model/Play/ConsortiaRank/UIConsortiaRankCell.xml",
+      "source_lua": "assets/Model/Play/ConsortiaRank/UIConsortiaRankCell.lua",
+      "kind": "cell",
+      "node_count": 16,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UISociatyIconBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 18,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ConsortiaRankInfo/UIConsortiaRankInfo.json",
+      "source_xml": "assets/Model/Play/ConsortiaRankInfo/UIConsortiaRankInfo.xml",
+      "source_lua": "assets/Model/Play/ConsortiaRankInfo/UIConsortiaRankInfo.lua",
+      "kind": "subpanel",
+      "node_count": 27,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 15,
+      "inherits": [
+        "/Model/Play/UISociatyIconBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ConsumeGift/UIConsumeGift.json",
+      "source_xml": "assets/Model/Play/ConsumeGift/UIConsumeGift.xml",
+      "source_lua": "assets/Model/Play/ConsumeGift/UIConsumeGift.lua",
+      "kind": "page",
+      "node_count": 21,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ConsumeGift/UIConsumeGiftCell.json",
+      "source_xml": "assets/Model/Play/ConsumeGift/UIConsumeGiftCell.xml",
+      "source_lua": "assets/Model/Play/ConsumeGift/UIConsumeGiftCell.lua",
+      "kind": "cell",
+      "node_count": 15,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Conversation/UIConversation.json",
+      "source_xml": "assets/Model/Play/Conversation/UIConversation.xml",
+      "source_lua": "assets/Model/Play/Conversation/UIConversation.lua",
+      "kind": "page",
+      "node_count": 10,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CountryWarSelectGQ/UICountryWarSelectGQ.json",
+      "source_xml": "assets/Model/Play/CountryWarSelectGQ/UICountryWarSelectGQ.xml",
+      "source_lua": "assets/Model/Play/CountryWarSelectGQ/UICountryWarSelectGQ.lua",
+      "kind": "subpanel",
+      "node_count": 28,
+      "inferred_anchor_count": 20,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UIItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CountryWarSelectGQ/UICountryWarSelectGQCell.json",
+      "source_xml": "assets/Model/Play/CountryWarSelectGQ/UICountryWarSelectGQCell.xml",
+      "source_lua": "assets/Model/Play/CountryWarSelectGQ/UICountryWarSelectGQCell.lua",
+      "kind": "cell",
+      "node_count": 21,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CountryWarSelectRole/UICountryWarSelectRole.json",
+      "source_xml": "assets/Model/Play/CountryWarSelectRole/UICountryWarSelectRole.xml",
+      "source_lua": "assets/Model/Play/CountryWarSelectRole/UICountryWarSelectRole.lua",
+      "kind": "subpanel",
+      "node_count": 37,
+      "inferred_anchor_count": 27,
+      "unknown_size_count": 15,
+      "inherits": [
+        "/Model/Play/CountryWarSelectRole/UICountryWarSelectRoleCardCell",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CountryWarSelectRole/UICountryWarSelectRoleCardCell.json",
+      "source_xml": "assets/Model/Play/CountryWarSelectRole/UICountryWarSelectRoleCardCell.xml",
+      "source_lua": "assets/Model/Play/CountryWarSelectRole/UICountryWarSelectRoleCardCell.lua",
+      "kind": "cell",
+      "node_count": 15,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CountryWarSelectRole/UICountryWarSelectRoleCell.json",
+      "source_xml": "assets/Model/Play/CountryWarSelectRole/UICountryWarSelectRoleCell.xml",
+      "source_lua": "assets/Model/Play/CountryWarSelectRole/UICountryWarSelectRoleCell.lua",
+      "kind": "cell",
+      "node_count": 9,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/CountryWarSelectRole/UICountryWarSelectRoleCardCell"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CountryWarSelectRole/UIFabaoClassCell.json",
+      "source_xml": "assets/Model/Play/CountryWarSelectRole/UIFabaoClassCell.xml",
+      "source_lua": "assets/Model/Play/CountryWarSelectRole/UIFabaoClassCell.lua",
+      "kind": "cell",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "CountryWarTZ/UICountryWarTZ.json",
+      "source_xml": "assets/Model/Play/CountryWarTZ/UICountryWarTZ.xml",
+      "source_lua": "assets/Model/Play/CountryWarTZ/UICountryWarTZ.lua",
+      "kind": "page",
+      "node_count": 19,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 5,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "DailyTask/UIDailyTask.json",
+      "source_xml": "assets/Model/Play/DailyTask/UIDailyTask.xml",
+      "source_lua": "assets/Model/Play/DailyTask/UIDailyTask.lua",
+      "kind": "page",
+      "node_count": 48,
+      "inferred_anchor_count": 37,
+      "unknown_size_count": 26,
+      "inherits": [
+        "/Model/Play/ActiveTree/UIMaterialItemBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "DailyTask/UIDailyTaskCell.json",
+      "source_xml": "assets/Model/Play/DailyTask/UIDailyTaskCell.xml",
+      "source_lua": "assets/Model/Play/DailyTask/UIDailyTaskCell.lua",
+      "kind": "cell",
+      "node_count": 9,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "DanMuChat/UIDanMuChat.json",
+      "source_xml": "assets/Model/Play/DanMuChat/UIDanMuChat.xml",
+      "source_lua": "assets/Model/Play/DanMuChat/UIDanMuChat.lua",
+      "kind": "page",
+      "node_count": 3,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "DeskTop/UIDeskTop.json",
+      "source_xml": "assets/Model/Play/DeskTop/UIDeskTop.xml",
+      "source_lua": "assets/Model/Play/DeskTop/UIDeskTop.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 9,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLZhujiemianEx",
+        "Model/Play/Effect/TLZhujiemianTopEx",
+        "Model/Play/Effect/TLZhujiemian_shengdan01Ex",
+        "Model/Play/Effect/TLZhujiemian_shengdan02Ex"
+      ],
+      "lua_mutation_hits": 27,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "DonateGold/UIDonateGold.json",
+      "source_xml": "assets/Model/Play/DonateGold/UIDonateGold.xml",
+      "source_lua": "assets/Model/Play/DonateGold/UIDonateGold.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "DonateGold/UIDonateListCell.json",
+      "source_xml": "assets/Model/Play/DonateGold/UIDonateListCell.xml",
+      "source_lua": "assets/Model/Play/DonateGold/UIDonateListCell.lua",
+      "kind": "cell",
+      "node_count": 15,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "DonateTabs/UIDonateTabs.json",
+      "source_xml": "assets/Model/Play/DonateTabs/UIDonateTabs.xml",
+      "source_lua": "assets/Model/Play/DonateTabs/UIDonateTabs.lua",
+      "kind": "page",
+      "node_count": 12,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 7,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "DownSoundComfirm/UIDownSoundComfirm.json",
+      "source_xml": "assets/Model/Play/DownSoundComfirm/UIDownSoundComfirm.xml",
+      "source_lua": "assets/Model/Play/DownSoundComfirm/UIDownSoundComfirm.lua",
+      "kind": "subpanel",
+      "node_count": 15,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "EatCard/UICardCell.json",
+      "source_xml": "assets/Model/Play/EatCard/UICardCell.xml",
+      "source_lua": "assets/Model/Play/EatCard/UICardCell.lua",
+      "kind": "cell",
+      "node_count": 4,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "EatCard/UIEatCard.json",
+      "source_xml": "assets/Model/Play/EatCard/UIEatCard.xml",
+      "source_lua": "assets/Model/Play/EatCard/UIEatCard.lua",
+      "kind": "page",
+      "node_count": 46,
+      "inferred_anchor_count": 25,
+      "unknown_size_count": 29,
+      "inherits": [
+        "/Model/Play/UICardLargeBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase",
+        "UIPreViewItem"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "EatCard/UIPreViewItem.json",
+      "source_xml": "assets/Model/Play/EatCard/UIPreViewItem.xml",
+      "source_lua": "assets/Model/Play/EatCard/UIPreViewItem.lua",
+      "kind": "subpanel",
+      "node_count": 7,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "EnergyNotEnough/UIEnergyNotEnough.json",
+      "source_xml": "assets/Model/Play/EnergyNotEnough/UIEnergyNotEnough.xml",
+      "source_lua": "assets/Model/Play/EnergyNotEnough/UIEnergyNotEnough.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionSea/UIExpeditionCardCell.json",
+      "source_xml": "assets/Model/Play/ExpeditionSea/UIExpeditionCardCell.xml",
+      "source_lua": "assets/Model/Play/ExpeditionSea/UIExpeditionCardCell.lua",
+      "kind": "cell",
+      "node_count": 14,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionSea/UIExpeditionSea.json",
+      "source_xml": "assets/Model/Play/ExpeditionSea/UIExpeditionSea.xml",
+      "source_lua": "assets/Model/Play/ExpeditionSea/UIExpeditionSea.lua",
+      "kind": "page",
+      "node_count": 84,
+      "inferred_anchor_count": 50,
+      "unknown_size_count": 56,
+      "inherits": [
+        "/Model/Play/ExpeditionSea/UIExpeditionCardCell",
+        "/Model/Play/UIFullWinBackBase",
+        "UIShipBase"
+      ],
+      "timeline_refs": [
+        "Model/Fight/Effect/TLShifangfabao",
+        "Model/Play/Effect/TLTansuo_suduxian",
+        "Model/Play/Effect/TLYuanzheng_A_feiniaoEx",
+        "Model/Play/Effect/TLYuanzheng_A_jiemian_B",
+        "Model/Play/Effect/TLYuanzheng_A_jiemian_dakai",
+        "Model/Play/Effect/TLYuanzheng_A_jiemian_guanbi",
+        "Model/Play/Effect/TLYuanzheng_A_shuaxin_yun",
+        "Model/Play/Effect/TLYuanzheng_A_shuaxin_zuobiao00",
+        "Model/Play/Effect/TLYuanzheng_A_suduxian_AEx",
+        "Model/Play/Effect/TLYuanzheng_A_suduxian_BEx"
+      ],
+      "lua_mutation_hits": 84,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionSea/UIExpeditionSeaCell.json",
+      "source_xml": "assets/Model/Play/ExpeditionSea/UIExpeditionSeaCell.xml",
+      "source_lua": "assets/Model/Play/ExpeditionSea/UIExpeditionSeaCell.lua",
+      "kind": "cell",
+      "node_count": 9,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/ExpeditionSea/UIExpeditionCardCell"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionSea/UIFabaoClassCell.json",
+      "source_xml": "assets/Model/Play/ExpeditionSea/UIFabaoClassCell.xml",
+      "source_lua": "assets/Model/Play/ExpeditionSea/UIFabaoClassCell.lua",
+      "kind": "cell",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionSea/UIFabaoListCell.json",
+      "source_xml": "assets/Model/Play/ExpeditionSea/UIFabaoListCell.xml",
+      "source_lua": "assets/Model/Play/ExpeditionSea/UIFabaoListCell.lua",
+      "kind": "cell",
+      "node_count": 46,
+      "inferred_anchor_count": 35,
+      "unknown_size_count": 24,
+      "inherits": [
+        "/Model/Play/UIFabaoBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 45,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionSea/UIOtherPlayerInfo.json",
+      "source_xml": "assets/Model/Play/ExpeditionSea/UIOtherPlayerInfo.xml",
+      "source_lua": "assets/Model/Play/ExpeditionSea/UIOtherPlayerInfo.lua",
+      "kind": "subpanel",
+      "node_count": 37,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 23,
+      "inherits": [
+        "/Model/Play/ExpeditionSea/UIExpeditionCardCell"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 23,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionSea/UIShipBase.json",
+      "source_xml": "assets/Model/Play/ExpeditionSea/UIShipBase.xml",
+      "source_lua": "assets/Model/Play/ExpeditionSea/UIShipBase.lua",
+      "kind": "base",
+      "node_count": 4,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Fight/Effect/TLShifangfabao"
+      ],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionSeaProp/UIExpeditionSeaProp.json",
+      "source_xml": "assets/Model/Play/ExpeditionSeaProp/UIExpeditionSeaProp.xml",
+      "source_lua": "assets/Model/Play/ExpeditionSeaProp/UIExpeditionSeaProp.lua",
+      "kind": "page",
+      "node_count": 20,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 11,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionShop/UIExpeditionShop.json",
+      "source_xml": "assets/Model/Play/ExpeditionShop/UIExpeditionShop.xml",
+      "source_lua": "assets/Model/Play/ExpeditionShop/UIExpeditionShop.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionShop/UIExpeditionShopCell.json",
+      "source_xml": "assets/Model/Play/ExpeditionShop/UIExpeditionShopCell.xml",
+      "source_lua": "assets/Model/Play/ExpeditionShop/UIExpeditionShopCell.lua",
+      "kind": "cell",
+      "node_count": 16,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionTab/UIExpeditionTab.json",
+      "source_xml": "assets/Model/Play/ExpeditionTab/UIExpeditionTab.xml",
+      "source_lua": "assets/Model/Play/ExpeditionTab/UIExpeditionTab.lua",
+      "kind": "page",
+      "node_count": 8,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 4,
+      "inherits": [
+        "/Model/Play/UIWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ExpeditionTab/UIFabaoClassCell.json",
+      "source_xml": "assets/Model/Play/ExpeditionTab/UIFabaoClassCell.xml",
+      "source_lua": "assets/Model/Play/ExpeditionTab/UIFabaoClassCell.lua",
+      "kind": "cell",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Exploit/UIExploit.json",
+      "source_xml": "assets/Model/Play/Exploit/UIExploit.xml",
+      "source_lua": "assets/Model/Play/Exploit/UIExploit.lua",
+      "kind": "page",
+      "node_count": 51,
+      "inferred_anchor_count": 19,
+      "unknown_size_count": 37,
+      "inherits": [
+        "/Model/Play/UIExploitBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoCreate/UIFabaoCreate.json",
+      "source_xml": "assets/Model/Play/FabaoCreate/UIFabaoCreate.xml",
+      "source_lua": "assets/Model/Play/FabaoCreate/UIFabaoCreate.lua",
+      "kind": "page",
+      "node_count": 47,
+      "inferred_anchor_count": 26,
+      "unknown_size_count": 23,
+      "inherits": [
+        "/Model/Play/EatCard/UIPreViewItem",
+        "/Model/Play/UIFabaoBase",
+        "/Model/Play/UIFullWinBackBase",
+        "/Model/Play/UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 19,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoCreate/UIFabaoCreateCell.json",
+      "source_xml": "assets/Model/Play/FabaoCreate/UIFabaoCreateCell.xml",
+      "source_lua": "assets/Model/Play/FabaoCreate/UIFabaoCreateCell.lua",
+      "kind": "cell",
+      "node_count": 5,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UIFabaoBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoDesc/UIPropItem.json",
+      "source_xml": "assets/Model/Play/FabaoDesc/UIPropItem.xml",
+      "source_lua": "assets/Model/Play/FabaoDesc/UIPropItem.lua",
+      "kind": "subpanel",
+      "node_count": 6,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoEnchant/UIFabaoEnchant.json",
+      "source_xml": "assets/Model/Play/FabaoEnchant/UIFabaoEnchant.xml",
+      "source_lua": "assets/Model/Play/FabaoEnchant/UIFabaoEnchant.lua",
+      "kind": "page",
+      "node_count": 54,
+      "inferred_anchor_count": 31,
+      "unknown_size_count": 26,
+      "inherits": [
+        "/Model/Play/EatCard/UIPreViewItem",
+        "/Model/Play/UIFabaoBase",
+        "/Model/Play/UIFullWinBackBase",
+        "UIMaterialItemBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLFuMoWeiZhi"
+      ],
+      "lua_mutation_hits": 22,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoEnchant/UIMaterialItemBase.json",
+      "source_xml": "assets/Model/Play/FabaoEnchant/UIMaterialItemBase.xml",
+      "source_lua": "assets/Model/Play/FabaoEnchant/UIMaterialItemBase.lua",
+      "kind": "base",
+      "node_count": 3,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 2,
+      "inherits": [
+        "/Model/Play/UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoEnchantResult/UIFabaoEnchantResult.json",
+      "source_xml": "assets/Model/Play/FabaoEnchantResult/UIFabaoEnchantResult.xml",
+      "source_lua": "assets/Model/Play/FabaoEnchantResult/UIFabaoEnchantResult.lua",
+      "kind": "subpanel",
+      "node_count": 20,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UIFabaoBase",
+        "UIPropItem"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoEnchantResult/UIPropItem.json",
+      "source_xml": "assets/Model/Play/FabaoEnchantResult/UIPropItem.xml",
+      "source_lua": "assets/Model/Play/FabaoEnchantResult/UIPropItem.lua",
+      "kind": "subpanel",
+      "node_count": 6,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoEnhance/UIFabaoEnhance.json",
+      "source_xml": "assets/Model/Play/FabaoEnhance/UIFabaoEnhance.xml",
+      "source_lua": "assets/Model/Play/FabaoEnhance/UIFabaoEnhance.lua",
+      "kind": "page",
+      "node_count": 56,
+      "inferred_anchor_count": 26,
+      "unknown_size_count": 28,
+      "inherits": [
+        "/Model/Play/EatCard/UIPreViewItem",
+        "/Model/Play/UIFabaoBase",
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoEquip/UIFabaoEquip.json",
+      "source_xml": "assets/Model/Play/FabaoEquip/UIFabaoEquip.xml",
+      "source_lua": "assets/Model/Play/FabaoEquip/UIFabaoEquip.lua",
+      "kind": "page",
+      "node_count": 53,
+      "inferred_anchor_count": 32,
+      "unknown_size_count": 34,
+      "inherits": [
+        "/Model/Play/UICardLargeBase",
+        "/Model/Play/UIFabaoBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 52,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoList/UIFabaoClassCell.json",
+      "source_xml": "assets/Model/Play/FabaoList/UIFabaoClassCell.xml",
+      "source_lua": "assets/Model/Play/FabaoList/UIFabaoClassCell.lua",
+      "kind": "cell",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoList/UIFabaoClassCell2.json",
+      "source_xml": "assets/Model/Play/FabaoList/UIFabaoClassCell2.xml",
+      "source_lua": "assets/Model/Play/FabaoList/UIFabaoClassCell2.lua",
+      "kind": "cell",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoList/UIFabaoList.json",
+      "source_xml": "assets/Model/Play/FabaoList/UIFabaoList.xml",
+      "source_lua": "assets/Model/Play/FabaoList/UIFabaoList.lua",
+      "kind": "page",
+      "node_count": 103,
+      "inferred_anchor_count": 72,
+      "unknown_size_count": 62,
+      "inherits": [
+        "/Model/Play/UIFabaoBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinPageBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKuangAnniuKuangAEx"
+      ],
+      "lua_mutation_hits": 70,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoList/UIFabaoListCell.json",
+      "source_xml": "assets/Model/Play/FabaoList/UIFabaoListCell.xml",
+      "source_lua": "assets/Model/Play/FabaoList/UIFabaoListCell.lua",
+      "kind": "cell",
+      "node_count": 46,
+      "inferred_anchor_count": 35,
+      "unknown_size_count": 24,
+      "inherits": [
+        "/Model/Play/UIFabaoBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 45,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoList/UIFabaoListCell2.json",
+      "source_xml": "assets/Model/Play/FabaoList/UIFabaoListCell2.xml",
+      "source_lua": "assets/Model/Play/FabaoList/UIFabaoListCell2.lua",
+      "kind": "cell",
+      "node_count": 46,
+      "inferred_anchor_count": 33,
+      "unknown_size_count": 25,
+      "inherits": [
+        "/Model/Play/UIFabaoBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 37,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoTabs/UIFabaoTabs.json",
+      "source_xml": "assets/Model/Play/FabaoTabs/UIFabaoTabs.xml",
+      "source_lua": "assets/Model/Play/FabaoTabs/UIFabaoTabs.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UINoticeBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FabaoUpgrade/UIFabaoUpgrade.json",
+      "source_xml": "assets/Model/Play/FabaoUpgrade/UIFabaoUpgrade.xml",
+      "source_lua": "assets/Model/Play/FabaoUpgrade/UIFabaoUpgrade.lua",
+      "kind": "page",
+      "node_count": 61,
+      "inferred_anchor_count": 26,
+      "unknown_size_count": 38,
+      "inherits": [
+        "/Model/Play/UIFabaoBase",
+        "/Model/Play/UIFullWinBackBase",
+        "/Model/Play/UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 17,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FameList/UIFameList.json",
+      "source_xml": "assets/Model/Play/FameList/UIFameList.xml",
+      "source_lua": "assets/Model/Play/FameList/UIFameList.lua",
+      "kind": "page",
+      "node_count": 5,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FameList/UIFameListCell.json",
+      "source_xml": "assets/Model/Play/FameList/UIFameListCell.xml",
+      "source_lua": "assets/Model/Play/FameList/UIFameListCell.lua",
+      "kind": "cell",
+      "node_count": 18,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBActiveList/UIFBActiveList.json",
+      "source_xml": "assets/Model/Play/FBActiveList/UIFBActiveList.xml",
+      "source_lua": "assets/Model/Play/FBActiveList/UIFBActiveList.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBActiveList/UIFBActiveListCell.json",
+      "source_xml": "assets/Model/Play/FBActiveList/UIFBActiveListCell.xml",
+      "source_lua": "assets/Model/Play/FBActiveList/UIFBActiveListCell.lua",
+      "kind": "cell",
+      "node_count": 24,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UIStarBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBDesc/UIFBDesc.json",
+      "source_xml": "assets/Model/Play/FBDesc/UIFBDesc.xml",
+      "source_lua": "assets/Model/Play/FBDesc/UIFBDesc.lua",
+      "kind": "subpanel",
+      "node_count": 37,
+      "inferred_anchor_count": 23,
+      "unknown_size_count": 25,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBExItemList/UIFBExItemList.json",
+      "source_xml": "assets/Model/Play/FBExItemList/UIFBExItemList.xml",
+      "source_lua": "assets/Model/Play/FBExItemList/UIFBExItemList.lua",
+      "kind": "subpanel",
+      "node_count": 35,
+      "inferred_anchor_count": 32,
+      "unknown_size_count": 17,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKakuang_bianyuanguang_A"
+      ],
+      "lua_mutation_hits": 17,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBExItemList/UIFBExItemListCell.json",
+      "source_xml": "assets/Model/Play/FBExItemList/UIFBExItemListCell.xml",
+      "source_lua": "assets/Model/Play/FBExItemList/UIFBExItemListCell.lua",
+      "kind": "cell",
+      "node_count": 43,
+      "inferred_anchor_count": 34,
+      "unknown_size_count": 18,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UISimpleItemBase",
+        "/Model/Play/UIStarBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 23,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBExList/UIFBExList.json",
+      "source_xml": "assets/Model/Play/FBExList/UIFBExList.xml",
+      "source_lua": "assets/Model/Play/FBExList/UIFBExList.lua",
+      "kind": "page",
+      "node_count": 8,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBExList/UIFBExListCell.json",
+      "source_xml": "assets/Model/Play/FBExList/UIFBExListCell.xml",
+      "source_lua": "assets/Model/Play/FBExList/UIFBExListCell.lua",
+      "kind": "cell",
+      "node_count": 32,
+      "inferred_anchor_count": 23,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UIStarBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 19,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBGoldExp/UIFBGoldExp.json",
+      "source_xml": "assets/Model/Play/FBGoldExp/UIFBGoldExp.xml",
+      "source_lua": "assets/Model/Play/FBGoldExp/UIFBGoldExp.lua",
+      "kind": "page",
+      "node_count": 9,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBItemList/UIFBItemList.json",
+      "source_xml": "assets/Model/Play/FBItemList/UIFBItemList.xml",
+      "source_lua": "assets/Model/Play/FBItemList/UIFBItemList.lua",
+      "kind": "subpanel",
+      "node_count": 37,
+      "inferred_anchor_count": 35,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKakuang_bianyuanguang_A"
+      ],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBItemList/UIFBItemListCell.json",
+      "source_xml": "assets/Model/Play/FBItemList/UIFBItemListCell.xml",
+      "source_lua": "assets/Model/Play/FBItemList/UIFBItemListCell.lua",
+      "kind": "cell",
+      "node_count": 40,
+      "inferred_anchor_count": 31,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 24,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBLinkItemList/UIFBLinkItemList.json",
+      "source_xml": "assets/Model/Play/FBLinkItemList/UIFBLinkItemList.xml",
+      "source_lua": "assets/Model/Play/FBLinkItemList/UIFBLinkItemList.lua",
+      "kind": "subpanel",
+      "node_count": 18,
+      "inferred_anchor_count": 17,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBLinkItemList/UIFBLinkItemListCell.json",
+      "source_xml": "assets/Model/Play/FBLinkItemList/UIFBLinkItemListCell.xml",
+      "source_lua": "assets/Model/Play/FBLinkItemList/UIFBLinkItemListCell.lua",
+      "kind": "cell",
+      "node_count": 42,
+      "inferred_anchor_count": 28,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UISimpleItemBase",
+        "/Model/Play/UIStarBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 21,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBList/UIFBList.json",
+      "source_xml": "assets/Model/Play/FBList/UIFBList.xml",
+      "source_lua": "assets/Model/Play/FBList/UIFBList.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBList/UIFBListCell.json",
+      "source_xml": "assets/Model/Play/FBList/UIFBListCell.xml",
+      "source_lua": "assets/Model/Play/FBList/UIFBListCell.lua",
+      "kind": "cell",
+      "node_count": 31,
+      "inferred_anchor_count": 22,
+      "unknown_size_count": 15,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UIStarBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 19,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBRepair/UIFBRepair.json",
+      "source_xml": "assets/Model/Play/FBRepair/UIFBRepair.xml",
+      "source_lua": "assets/Model/Play/FBRepair/UIFBRepair.lua",
+      "kind": "page",
+      "node_count": 23,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 12,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBReset/UIFBReset.json",
+      "source_xml": "assets/Model/Play/FBReset/UIFBReset.xml",
+      "source_lua": "assets/Model/Play/FBReset/UIFBReset.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FBTabs/UIFBTabs.json",
+      "source_xml": "assets/Model/Play/FBTabs/UIFBTabs.xml",
+      "source_lua": "assets/Model/Play/FBTabs/UIFBTabs.lua",
+      "kind": "page",
+      "node_count": 12,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 12,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FormBattle/UIFormBattle.json",
+      "source_xml": "assets/Model/Play/FormBattle/UIFormBattle.xml",
+      "source_lua": "assets/Model/Play/FormBattle/UIFormBattle.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 1,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 12,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FormMain/UIFormMainCell.json",
+      "source_xml": "assets/Model/Play/FormMain/UIFormMainCell.xml",
+      "source_lua": "assets/Model/Play/FormMain/UIFormMainCell.lua",
+      "kind": "cell",
+      "node_count": 11,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 11,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FormTabs/UIFormTabs.json",
+      "source_xml": "assets/Model/Play/FormTabs/UIFormTabs.xml",
+      "source_lua": "assets/Model/Play/FormTabs/UIFormTabs.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 20,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FQNotEnough/UIFQNotEnough.json",
+      "source_xml": "assets/Model/Play/FQNotEnough/UIFQNotEnough.xml",
+      "source_lua": "assets/Model/Play/FQNotEnough/UIFQNotEnough.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FriendDesc/UIFriendDesc.json",
+      "source_xml": "assets/Model/Play/FriendDesc/UIFriendDesc.xml",
+      "source_lua": "assets/Model/Play/FriendDesc/UIFriendDesc.lua",
+      "kind": "subpanel",
+      "node_count": 13,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FriendList/UIFriendList.json",
+      "source_xml": "assets/Model/Play/FriendList/UIFriendList.xml",
+      "source_lua": "assets/Model/Play/FriendList/UIFriendList.lua",
+      "kind": "page",
+      "node_count": 17,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinPageBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 16,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FriendList/UIFriendListCell.json",
+      "source_xml": "assets/Model/Play/FriendList/UIFriendListCell.xml",
+      "source_lua": "assets/Model/Play/FriendList/UIFriendListCell.lua",
+      "kind": "cell",
+      "node_count": 25,
+      "inferred_anchor_count": 23,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FriendTabs/UIFriendTabs.json",
+      "source_xml": "assets/Model/Play/FriendTabs/UIFriendTabs.xml",
+      "source_lua": "assets/Model/Play/FriendTabs/UIFriendTabs.lua",
+      "kind": "page",
+      "node_count": 12,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FuHuaSelect/UIFuHuaSelect.json",
+      "source_xml": "assets/Model/Play/FuHuaSelect/UIFuHuaSelect.xml",
+      "source_lua": "assets/Model/Play/FuHuaSelect/UIFuHuaSelect.lua",
+      "kind": "subpanel",
+      "node_count": 10,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FuHuaSelect/UIFuHuaSelectCell.json",
+      "source_xml": "assets/Model/Play/FuHuaSelect/UIFuHuaSelectCell.xml",
+      "source_lua": "assets/Model/Play/FuHuaSelect/UIFuHuaSelectCell.lua",
+      "kind": "cell",
+      "node_count": 13,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FullComfirm/UIFullComfirm.json",
+      "source_xml": "assets/Model/Play/FullComfirm/UIFullComfirm.xml",
+      "source_lua": "assets/Model/Play/FullComfirm/UIFullComfirm.lua",
+      "kind": "subpanel",
+      "node_count": 53,
+      "inferred_anchor_count": 42,
+      "unknown_size_count": 24,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 20,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FuncMenu/UIFuncMenu.json",
+      "source_xml": "assets/Model/Play/FuncMenu/UIFuncMenu.xml",
+      "source_lua": "assets/Model/Play/FuncMenu/UIFuncMenu.lua",
+      "kind": "page",
+      "node_count": 24,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UINoticeBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 25,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "FutureCampaign/UIFutureCampaign.json",
+      "source_xml": "assets/Model/Play/FutureCampaign/UIFutureCampaign.xml",
+      "source_lua": "assets/Model/Play/FutureCampaign/UIFutureCampaign.lua",
+      "kind": "page",
+      "node_count": 95,
+      "inferred_anchor_count": 19,
+      "unknown_size_count": 80,
+      "inherits": [
+        "/Model/Play/UIItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 37,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GetChips/UIActiveCell.json",
+      "source_xml": "assets/Model/Play/GetChips/UIActiveCell.xml",
+      "source_lua": "assets/Model/Play/GetChips/UIActiveCell.lua",
+      "kind": "cell",
+      "node_count": 7,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GetChips/UIGetChips.json",
+      "source_xml": "assets/Model/Play/GetChips/UIGetChips.xml",
+      "source_lua": "assets/Model/Play/GetChips/UIGetChips.lua",
+      "kind": "page",
+      "node_count": 52,
+      "inferred_anchor_count": 37,
+      "unknown_size_count": 34,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase",
+        "UIMaterialItemBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKakuang_bianyuanguang_A"
+      ],
+      "lua_mutation_hits": 23,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GetChips/UIMaterialItemBase.json",
+      "source_xml": "assets/Model/Play/GetChips/UIMaterialItemBase.xml",
+      "source_lua": "assets/Model/Play/GetChips/UIMaterialItemBase.lua",
+      "kind": "base",
+      "node_count": 4,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 2,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GoldNotEnough/UIGoldNotEnough.json",
+      "source_xml": "assets/Model/Play/GoldNotEnough/UIGoldNotEnough.xml",
+      "source_lua": "assets/Model/Play/GoldNotEnough/UIGoldNotEnough.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Guide/UIGuide.json",
+      "source_xml": "assets/Model/Play/Guide/UIGuide.xml",
+      "source_lua": "assets/Model/Play/Guide/UIGuide.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 46,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildActivity/UIGuildActivity.json",
+      "source_xml": "assets/Model/Play/GuildActivity/UIGuildActivity.xml",
+      "source_lua": "assets/Model/Play/GuildActivity/UIGuildActivity.lua",
+      "kind": "page",
+      "node_count": 10,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 1,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildMemberInformation/UIGuildMemberInformation.json",
+      "source_xml": "assets/Model/Play/GuildMemberInformation/UIGuildMemberInformation.xml",
+      "source_lua": "assets/Model/Play/GuildMemberInformation/UIGuildMemberInformation.lua",
+      "kind": "subpanel",
+      "node_count": 21,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildMembers/UIGuildMembers.json",
+      "source_xml": "assets/Model/Play/GuildMembers/UIGuildMembers.xml",
+      "source_lua": "assets/Model/Play/GuildMembers/UIGuildMembers.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildMembers/UIGuildMembersCell.json",
+      "source_xml": "assets/Model/Play/GuildMembers/UIGuildMembersCell.xml",
+      "source_lua": "assets/Model/Play/GuildMembers/UIGuildMembersCell.lua",
+      "kind": "cell",
+      "node_count": 15,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 15,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildMemberWorship/UIGuildMemberWorship.json",
+      "source_xml": "assets/Model/Play/GuildMemberWorship/UIGuildMemberWorship.xml",
+      "source_lua": "assets/Model/Play/GuildMemberWorship/UIGuildMemberWorship.lua",
+      "kind": "page",
+      "node_count": 30,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 12,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildShop/UIGuildShop.json",
+      "source_xml": "assets/Model/Play/GuildShop/UIGuildShop.xml",
+      "source_lua": "assets/Model/Play/GuildShop/UIGuildShop.lua",
+      "kind": "page",
+      "node_count": 22,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 13,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildShop/UIGuildShopCell.json",
+      "source_xml": "assets/Model/Play/GuildShop/UIGuildShopCell.xml",
+      "source_lua": "assets/Model/Play/GuildShop/UIGuildShopCell.lua",
+      "kind": "cell",
+      "node_count": 12,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildSkill/UIGuildSkill.json",
+      "source_xml": "assets/Model/Play/GuildSkill/UIGuildSkill.xml",
+      "source_lua": "assets/Model/Play/GuildSkill/UIGuildSkill.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildSkill/UIGuildSkillCell.json",
+      "source_xml": "assets/Model/Play/GuildSkill/UIGuildSkillCell.xml",
+      "source_lua": "assets/Model/Play/GuildSkill/UIGuildSkillCell.lua",
+      "kind": "cell",
+      "node_count": 21,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "GuildWorshipGod/UIGuildWorshipGod.json",
+      "source_xml": "assets/Model/Play/GuildWorshipGod/UIGuildWorshipGod.xml",
+      "source_lua": "assets/Model/Play/GuildWorshipGod/UIGuildWorshipGod.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Help/UIHelp.json",
+      "source_xml": "assets/Model/Play/Help/UIHelp.xml",
+      "source_lua": "assets/Model/Play/Help/UIHelp.lua",
+      "kind": "page",
+      "node_count": 12,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "InviteAccept/UIInviteAccept.json",
+      "source_xml": "assets/Model/Play/InviteAccept/UIInviteAccept.xml",
+      "source_lua": "assets/Model/Play/InviteAccept/UIInviteAccept.lua",
+      "kind": "page",
+      "node_count": 17,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "InviteList/UIInviteList.json",
+      "source_xml": "assets/Model/Play/InviteList/UIInviteList.xml",
+      "source_lua": "assets/Model/Play/InviteList/UIInviteList.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "InviteList/UIInviteListItemCell.json",
+      "source_xml": "assets/Model/Play/InviteList/UIInviteListItemCell.xml",
+      "source_lua": "assets/Model/Play/InviteList/UIInviteListItemCell.lua",
+      "kind": "cell",
+      "node_count": 12,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "InviteTabs/UIInviteTabs.json",
+      "source_xml": "assets/Model/Play/InviteTabs/UIInviteTabs.xml",
+      "source_lua": "assets/Model/Play/InviteTabs/UIInviteTabs.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ItemDesc/UIItemDesc.json",
+      "source_xml": "assets/Model/Play/ItemDesc/UIItemDesc.xml",
+      "source_lua": "assets/Model/Play/ItemDesc/UIItemDesc.lua",
+      "kind": "subpanel",
+      "node_count": 21,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UIItemBase",
+        "/Model/Play/UIMaterialItemBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ItemDesc/UIItemDescListCell.json",
+      "source_xml": "assets/Model/Play/ItemDesc/UIItemDescListCell.xml",
+      "source_lua": "assets/Model/Play/ItemDesc/UIItemDescListCell.lua",
+      "kind": "cell",
+      "node_count": 7,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ItemList/UIItemList.json",
+      "source_xml": "assets/Model/Play/ItemList/UIItemList.xml",
+      "source_lua": "assets/Model/Play/ItemList/UIItemList.lua",
+      "kind": "subpanel",
+      "node_count": 25,
+      "inferred_anchor_count": 23,
+      "unknown_size_count": 19,
+      "inherits": [
+        "/Model/Play/UINoticeBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinPageBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKuangAnniuKuangAEx"
+      ],
+      "lua_mutation_hits": 18,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ItemList/UIItemListCell.json",
+      "source_xml": "assets/Model/Play/ItemList/UIItemListCell.xml",
+      "source_lua": "assets/Model/Play/ItemList/UIItemListCell.lua",
+      "kind": "cell",
+      "node_count": 19,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UIItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 12,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "LevelTask/UILevelTask.json",
+      "source_xml": "assets/Model/Play/LevelTask/UILevelTask.xml",
+      "source_lua": "assets/Model/Play/LevelTask/UILevelTask.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "LevelTask/UILevelTaskItemCell.json",
+      "source_xml": "assets/Model/Play/LevelTask/UILevelTaskItemCell.xml",
+      "source_lua": "assets/Model/Play/LevelTask/UILevelTaskItemCell.lua",
+      "kind": "cell",
+      "node_count": 14,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 12,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "LevelUp/UILevelUp.json",
+      "source_xml": "assets/Model/Play/LevelUp/UILevelUp.xml",
+      "source_lua": "assets/Model/Play/LevelUp/UILevelUp.lua",
+      "kind": "page",
+      "node_count": 17,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 12,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKapaishengji_A",
+        "Model/Play/Effect/TLZhandoushenji"
+      ],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "LianXuChongZhi/UILianXuChongZhi.json",
+      "source_xml": "assets/Model/Play/LianXuChongZhi/UILianXuChongZhi.xml",
+      "source_lua": "assets/Model/Play/LianXuChongZhi/UILianXuChongZhi.lua",
+      "kind": "page",
+      "node_count": 49,
+      "inferred_anchor_count": 30,
+      "unknown_size_count": 23,
+      "inherits": [
+        "/Model/Play/LianXuChongZhi/UILianXuChongZhiBtn",
+        "/Model/Play/SignIn/UIMaterialItemBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLLianchong_7tian01Ex",
+        "Model/Play/Effect/TLLianchong_7tian02",
+        "Model/Play/Effect/TLLianchong_jiantouEx",
+        "Model/Play/Effect/TLLianchong_renEx"
+      ],
+      "lua_mutation_hits": 40,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "LianXuChongZhi/UILianXuChongZhiBtn.json",
+      "source_xml": "assets/Model/Play/LianXuChongZhi/UILianXuChongZhiBtn.xml",
+      "source_lua": "assets/Model/Play/LianXuChongZhi/UILianXuChongZhiBtn.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/SignIn/UIMaterialItemBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKuangAnniuKuangAEx"
+      ],
+      "lua_mutation_hits": 17,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UIFaBaoClassCell.json",
+      "source_xml": "assets/Model/Play/Lib/UIFaBaoClassCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UIFaBaoClassCell.lua",
+      "kind": "cell",
+      "node_count": 5,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UIFJItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UIFJItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UIFJItemCell.lua",
+      "kind": "cell",
+      "node_count": 39,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 35,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UIGRDItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UIGRDItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UIGRDItemCell.lua",
+      "kind": "cell",
+      "node_count": 22,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 18,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UIHDItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UIHDItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UIHDItemCell.lua",
+      "kind": "cell",
+      "node_count": 31,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 27,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UIJPItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UIJPItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UIJPItemCell.lua",
+      "kind": "cell",
+      "node_count": 47,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 43,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILib.json",
+      "source_xml": "assets/Model/Play/Lib/UILib.xml",
+      "source_lua": "assets/Model/Play/Lib/UILib.lua",
+      "kind": "page",
+      "node_count": 62,
+      "inferred_anchor_count": 37,
+      "unknown_size_count": 35,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLTujian_B_men_A",
+        "Model/Play/Effect/TLTujian_B_qiehuanguang_A",
+        "Model/Play/Effect/TLTujian_B_tubiaoguang_A",
+        "Model/Play/Effect/TLTujian_B_tubiaoguang_BEx"
+      ],
+      "lua_mutation_hits": 25,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibBuJiJianItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibBuJiJianItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibBuJiJianItemCell.lua",
+      "kind": "cell",
+      "node_count": 11,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 7,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibCell.xml",
+      "source_lua": null,
+      "kind": "cell",
+      "node_count": 10,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 1,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibClassCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibClassCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibClassCell.lua",
+      "kind": "cell",
+      "node_count": 5,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibDiJunItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibDiJunItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibDiJunItemCell.lua",
+      "kind": "cell",
+      "node_count": 27,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 23,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibHMItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibHMItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibHMItemCell.lua",
+      "kind": "cell",
+      "node_count": 11,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 9,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibHWJItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibHWJItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibHWJItemCell.lua",
+      "kind": "cell",
+      "node_count": 8,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 6,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibItemCell.lua",
+      "kind": "cell",
+      "node_count": 111,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 106,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibItemCell_1.json",
+      "source_xml": "assets/Model/Play/Lib/UILibItemCell_1.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibItemCell_1.lua",
+      "kind": "cell",
+      "node_count": 9,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 5,
+      "inherits": [
+        "UILibItemWinNew"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibItemWin.json",
+      "source_xml": "assets/Model/Play/Lib/UILibItemWin.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibItemWin.lua",
+      "kind": "subpanel",
+      "node_count": 4,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 2,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibItemWinNew.json",
+      "source_xml": "assets/Model/Play/Lib/UILibItemWinNew.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibItemWinNew.lua",
+      "kind": "subpanel",
+      "node_count": 11,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 17,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibItemWinZBNew.json",
+      "source_xml": "assets/Model/Play/Lib/UILibItemWinZBNew.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibItemWinZBNew.lua",
+      "kind": "subpanel",
+      "node_count": 5,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibItemZBCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibItemZBCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibItemZBCell.lua",
+      "kind": "cell",
+      "node_count": 9,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 5,
+      "inherits": [
+        "UILibItemWinZBNew"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibQSTItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibQSTItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibQSTItemCell.lua",
+      "kind": "cell",
+      "node_count": 9,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 7,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibQuZhuJianItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibQuZhuJianItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibQuZhuJianItemCell.lua",
+      "kind": "cell",
+      "node_count": 21,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 18,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibXunYangJianItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibXunYangJianItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibXunYangJianItemCell.lua",
+      "kind": "cell",
+      "node_count": 38,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 34,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UILibZhanLieJianItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UILibZhanLieJianItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UILibZhanLieJianItemCell.lua",
+      "kind": "cell",
+      "node_count": 27,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 24,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Lib/UIYLItemCell.json",
+      "source_xml": "assets/Model/Play/Lib/UIYLItemCell.xml",
+      "source_lua": "assets/Model/Play/Lib/UIYLItemCell.lua",
+      "kind": "cell",
+      "node_count": 32,
+      "inferred_anchor_count": 0,
+      "unknown_size_count": 28,
+      "inherits": [
+        "UILibItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "LimitedBattle/UILimitedBattle.json",
+      "source_xml": "assets/Model/Play/LimitedBattle/UILimitedBattle.xml",
+      "source_lua": "assets/Model/Play/LimitedBattle/UILimitedBattle.lua",
+      "kind": "page",
+      "node_count": 15,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "LimitedBattle/UILimitedBattleCell.json",
+      "source_xml": "assets/Model/Play/LimitedBattle/UILimitedBattleCell.xml",
+      "source_lua": "assets/Model/Play/LimitedBattle/UILimitedBattleCell.lua",
+      "kind": "cell",
+      "node_count": 16,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "MailDesc/UIMailDesc.json",
+      "source_xml": "assets/Model/Play/MailDesc/UIMailDesc.xml",
+      "source_lua": "assets/Model/Play/MailDesc/UIMailDesc.lua",
+      "kind": "subpanel",
+      "node_count": 31,
+      "inferred_anchor_count": 22,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 50,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "MailList/UIMailList.json",
+      "source_xml": "assets/Model/Play/MailList/UIMailList.xml",
+      "source_lua": "assets/Model/Play/MailList/UIMailList.lua",
+      "kind": "page",
+      "node_count": 8,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinPageBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "MailList/UIMailListCell.json",
+      "source_xml": "assets/Model/Play/MailList/UIMailListCell.xml",
+      "source_lua": "assets/Model/Play/MailList/UIMailListCell.lua",
+      "kind": "cell",
+      "node_count": 13,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "MailSend/UIMailSend.json",
+      "source_xml": "assets/Model/Play/MailSend/UIMailSend.xml",
+      "source_lua": "assets/Model/Play/MailSend/UIMailSend.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "MainMenu/UIMainMenu.json",
+      "source_xml": "assets/Model/Play/MainMenu/UIMainMenu.xml",
+      "source_lua": "assets/Model/Play/MainMenu/UIMainMenu.lua",
+      "kind": "page",
+      "node_count": 42,
+      "inferred_anchor_count": 41,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UINoticeBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLCloud1",
+        "Model/Play/Effect/TLCloud2",
+        "Model/Play/Effect/TLUILianchongEx",
+        "Model/Play/Effect/TLZhujiemianEx"
+      ],
+      "lua_mutation_hits": 5,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Market/UIMarket.json",
+      "source_xml": "assets/Model/Play/Market/UIMarket.xml",
+      "source_lua": "assets/Model/Play/Market/UIMarket.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UINoticeBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 17,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "New/UINew.json",
+      "source_xml": "assets/Model/Play/New/UINew.xml",
+      "source_lua": "assets/Model/Play/New/UINew.lua",
+      "kind": "page",
+      "node_count": 15,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLYindaoGuangEx"
+      ],
+      "lua_mutation_hits": 11,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "NewGoto/UINewGoto.json",
+      "source_xml": "assets/Model/Play/NewGoto/UINewGoto.xml",
+      "source_lua": "assets/Model/Play/NewGoto/UINewGoto.lua",
+      "kind": "page",
+      "node_count": 10,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "NewPass/UINewPass.json",
+      "source_xml": "assets/Model/Play/NewPass/UINewPass.xml",
+      "source_lua": "assets/Model/Play/NewPass/UINewPass.lua",
+      "kind": "page",
+      "node_count": 15,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 11,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "OpenBox/UIOpenBox.json",
+      "source_xml": "assets/Model/Play/OpenBox/UIOpenBox.xml",
+      "source_lua": "assets/Model/Play/OpenBox/UIOpenBox.lua",
+      "kind": "page",
+      "node_count": 10,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Option/UIOption.json",
+      "source_xml": "assets/Model/Play/Option/UIOption.xml",
+      "source_lua": "assets/Model/Play/Option/UIOption.lua",
+      "kind": "page",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Option/UIOptionCell.json",
+      "source_xml": "assets/Model/Play/Option/UIOptionCell.xml",
+      "source_lua": "assets/Model/Play/Option/UIOptionCell.lua",
+      "kind": "cell",
+      "node_count": 11,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "OtherForm/UIOtherForm.json",
+      "source_xml": "assets/Model/Play/OtherForm/UIOtherForm.xml",
+      "source_lua": "assets/Model/Play/OtherForm/UIOtherForm.lua",
+      "kind": "page",
+      "node_count": 48,
+      "inferred_anchor_count": 18,
+      "unknown_size_count": 35,
+      "inherits": [
+        "/Model/Play/SelectForm/UISelectFormCard",
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 25,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PacketItem/UIPacketItem.json",
+      "source_xml": "assets/Model/Play/PacketItem/UIPacketItem.xml",
+      "source_lua": "assets/Model/Play/PacketItem/UIPacketItem.lua",
+      "kind": "subpanel",
+      "node_count": 10,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PacketItem/UIPacketItemCell.json",
+      "source_xml": "assets/Model/Play/PacketItem/UIPacketItemCell.xml",
+      "source_lua": "assets/Model/Play/PacketItem/UIPacketItemCell.lua",
+      "kind": "cell",
+      "node_count": 15,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Pay/UIPay.json",
+      "source_xml": "assets/Model/Play/Pay/UIPay.xml",
+      "source_lua": "assets/Model/Play/Pay/UIPay.lua",
+      "kind": "page",
+      "node_count": 33,
+      "inferred_anchor_count": 21,
+      "unknown_size_count": 23,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 16,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PayComfirm/UIPayComfirm.json",
+      "source_xml": "assets/Model/Play/PayComfirm/UIPayComfirm.xml",
+      "source_lua": "assets/Model/Play/PayComfirm/UIPayComfirm.lua",
+      "kind": "subpanel",
+      "node_count": 8,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PeiYangSelect/UIPeiYangSelect.json",
+      "source_xml": "assets/Model/Play/PeiYangSelect/UIPeiYangSelect.xml",
+      "source_lua": "assets/Model/Play/PeiYangSelect/UIPeiYangSelect.lua",
+      "kind": "subpanel",
+      "node_count": 20,
+      "inferred_anchor_count": 19,
+      "unknown_size_count": 15,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PeiYangSelect/UIPeiYangSelectCell.json",
+      "source_xml": "assets/Model/Play/PeiYangSelect/UIPeiYangSelectCell.xml",
+      "source_lua": "assets/Model/Play/PeiYangSelect/UIPeiYangSelectCell.lua",
+      "kind": "cell",
+      "node_count": 52,
+      "inferred_anchor_count": 33,
+      "unknown_size_count": 30,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKapai_zhongpo",
+        "Model/Play/Effect/TLTouxiang_dapoEx",
+        "Model/Play/Effect/TLXiufu_dengdaiEx",
+        "Model/Play/Effect/TLXiufu_zhongEx"
+      ],
+      "lua_mutation_hits": 82,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PlayerInfo/UIPlayerInfo.json",
+      "source_xml": "assets/Model/Play/PlayerInfo/UIPlayerInfo.xml",
+      "source_lua": "assets/Model/Play/PlayerInfo/UIPlayerInfo.lua",
+      "kind": "subpanel",
+      "node_count": 38,
+      "inferred_anchor_count": 16,
+      "unknown_size_count": 20,
+      "inherits": [
+        "UIPropItem",
+        "UIPropItemEx"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLWanjiaxinxi_A_jiemian_shouhui",
+        "Model/Play/Effect/TLWanjiaxinxi_A_shijian01_loop",
+        "Model/Play/Effect/TLWanjiaxinxi_A_shijian02",
+        "Model/Play/Effect/TLWanjiaxinxi_A_shijian02_loop"
+      ],
+      "lua_mutation_hits": 46,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PlayerInfo/UIPropItem.json",
+      "source_xml": "assets/Model/Play/PlayerInfo/UIPropItem.xml",
+      "source_lua": "assets/Model/Play/PlayerInfo/UIPropItem.lua",
+      "kind": "subpanel",
+      "node_count": 6,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PlayerInfo/UIPropItemEx.json",
+      "source_xml": "assets/Model/Play/PlayerInfo/UIPropItemEx.xml",
+      "source_lua": "assets/Model/Play/PlayerInfo/UIPropItemEx.lua",
+      "kind": "subpanel",
+      "node_count": 4,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Plunder/UIFabaoBase.json",
+      "source_xml": "assets/Model/Play/Plunder/UIFabaoBase.xml",
+      "source_lua": "assets/Model/Play/Plunder/UIFabaoBase.lua",
+      "kind": "base",
+      "node_count": 4,
+      "inferred_anchor_count": 1,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UIFabaoBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Plunder/UIPlunder.json",
+      "source_xml": "assets/Model/Play/Plunder/UIPlunder.xml",
+      "source_lua": "assets/Model/Play/Plunder/UIPlunder.lua",
+      "kind": "page",
+      "node_count": 22,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/Plunder/UIFabaoBase",
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PlunderChallenge/UIPlunderChallenge.json",
+      "source_xml": "assets/Model/Play/PlunderChallenge/UIPlunderChallenge.xml",
+      "source_lua": "assets/Model/Play/PlunderChallenge/UIPlunderChallenge.lua",
+      "kind": "page",
+      "node_count": 12,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "PlunderChallenge/UIPlunderChallengeCell.json",
+      "source_xml": "assets/Model/Play/PlunderChallenge/UIPlunderChallengeCell.xml",
+      "source_lua": "assets/Model/Play/PlunderChallenge/UIPlunderChallengeCell.lua",
+      "kind": "cell",
+      "node_count": 20,
+      "inferred_anchor_count": 14,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 19,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "QuickRepair/UIQuickRepair.json",
+      "source_xml": "assets/Model/Play/QuickRepair/UIQuickRepair.xml",
+      "source_lua": "assets/Model/Play/QuickRepair/UIQuickRepair.lua",
+      "kind": "page",
+      "node_count": 32,
+      "inferred_anchor_count": 21,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 12,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RankingChargeList/UIRankingChargeList.json",
+      "source_xml": "assets/Model/Play/RankingChargeList/UIRankingChargeList.xml",
+      "source_lua": "assets/Model/Play/RankingChargeList/UIRankingChargeList.lua",
+      "kind": "page",
+      "node_count": 28,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 20,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 5,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RankingChargeList/UIRankingChargeListCell.json",
+      "source_xml": "assets/Model/Play/RankingChargeList/UIRankingChargeListCell.xml",
+      "source_lua": "assets/Model/Play/RankingChargeList/UIRankingChargeListCell.lua",
+      "kind": "cell",
+      "node_count": 13,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 11,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RankingTabs/UIRankingTabs.json",
+      "source_xml": "assets/Model/Play/RankingTabs/UIRankingTabs.xml",
+      "source_lua": "assets/Model/Play/RankingTabs/UIRankingTabs.lua",
+      "kind": "page",
+      "node_count": 26,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 18,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 24,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ReConnect/UIReConnect.json",
+      "source_xml": "assets/Model/Play/ReConnect/UIReConnect.xml",
+      "source_lua": "assets/Model/Play/ReConnect/UIReConnect.lua",
+      "kind": "page",
+      "node_count": 3,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 1,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Recruit/UIRecruit.json",
+      "source_xml": "assets/Model/Play/Recruit/UIRecruit.xml",
+      "source_lua": "assets/Model/Play/Recruit/UIRecruit.lua",
+      "kind": "page",
+      "node_count": 19,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase",
+        "/Model/Play/UIWinTitleBase",
+        "UIRecruitCell"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Recruit/UIRecruitCell.json",
+      "source_xml": "assets/Model/Play/Recruit/UIRecruitCell.xml",
+      "source_lua": "assets/Model/Play/Recruit/UIRecruitCell.lua",
+      "kind": "cell",
+      "node_count": 14,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 9,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 18,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RecruitCards/UIRecruitCards.json",
+      "source_xml": "assets/Model/Play/RecruitCards/UIRecruitCards.xml",
+      "source_lua": "assets/Model/Play/RecruitCards/UIRecruitCards.lua",
+      "kind": "page",
+      "node_count": 23,
+      "inferred_anchor_count": 20,
+      "unknown_size_count": 18,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKakuang_bianyuanguang_A"
+      ],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RecruitCards/UIRecruitCardsCell.json",
+      "source_xml": "assets/Model/Play/RecruitCards/UIRecruitCardsCell.xml",
+      "source_lua": "assets/Model/Play/RecruitCards/UIRecruitCardsCell.lua",
+      "kind": "cell",
+      "node_count": 7,
+      "inferred_anchor_count": 1,
+      "unknown_size_count": 6,
+      "inherits": [
+        "UIRecruitCardsWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RecruitCards/UIRecruitCardsWin.json",
+      "source_xml": "assets/Model/Play/RecruitCards/UIRecruitCardsWin.xml",
+      "source_lua": "assets/Model/Play/RecruitCards/UIRecruitCardsWin.lua",
+      "kind": "page",
+      "node_count": 4,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 2,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Relation/UIRelation.json",
+      "source_xml": "assets/Model/Play/Relation/UIRelation.xml",
+      "source_lua": "assets/Model/Play/Relation/UIRelation.lua",
+      "kind": "page",
+      "node_count": 9,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Relation/UIRelationCell.json",
+      "source_xml": "assets/Model/Play/Relation/UIRelationCell.xml",
+      "source_lua": "assets/Model/Play/Relation/UIRelationCell.lua",
+      "kind": "cell",
+      "node_count": 11,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Repair/UINorCardCellPo.json",
+      "source_xml": "assets/Model/Play/Repair/UINorCardCellPo.xml",
+      "source_lua": "assets/Model/Play/Repair/UINorCardCellPo.lua",
+      "kind": "cell",
+      "node_count": 5,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Repair/UIRepair.json",
+      "source_xml": "assets/Model/Play/Repair/UIRepair.xml",
+      "source_lua": "assets/Model/Play/Repair/UIRepair.lua",
+      "kind": "page",
+      "node_count": 63,
+      "inferred_anchor_count": 41,
+      "unknown_size_count": 28,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 25,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RepairBattle/UIRepairBattle.json",
+      "source_xml": "assets/Model/Play/RepairBattle/UIRepairBattle.xml",
+      "source_lua": "assets/Model/Play/RepairBattle/UIRepairBattle.lua",
+      "kind": "page",
+      "node_count": 12,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RepairBattle/UIRepairBattleCell.json",
+      "source_xml": "assets/Model/Play/RepairBattle/UIRepairBattleCell.xml",
+      "source_lua": "assets/Model/Play/RepairBattle/UIRepairBattleCell.lua",
+      "kind": "cell",
+      "node_count": 16,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ResBuyItem/UIResBuyItem.json",
+      "source_xml": "assets/Model/Play/ResBuyItem/UIResBuyItem.xml",
+      "source_lua": "assets/Model/Play/ResBuyItem/UIResBuyItem.lua",
+      "kind": "subpanel",
+      "node_count": 22,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ResultList/UIResultList.json",
+      "source_xml": "assets/Model/Play/ResultList/UIResultList.xml",
+      "source_lua": "assets/Model/Play/ResultList/UIResultList.lua",
+      "kind": "subpanel",
+      "node_count": 16,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinPageBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 15,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ResultList/UIResultListCell.json",
+      "source_xml": "assets/Model/Play/ResultList/UIResultListCell.xml",
+      "source_lua": "assets/Model/Play/ResultList/UIResultListCell.lua",
+      "kind": "cell",
+      "node_count": 25,
+      "inferred_anchor_count": 18,
+      "unknown_size_count": 18,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 10,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RoleAtlas/UIRoleAtlas.json",
+      "source_xml": "assets/Model/Play/RoleAtlas/UIRoleAtlas.xml",
+      "source_lua": "assets/Model/Play/RoleAtlas/UIRoleAtlas.lua",
+      "kind": "page",
+      "node_count": 65,
+      "inferred_anchor_count": 36,
+      "unknown_size_count": 31,
+      "inherits": [
+        "/Model/Play/UILinkTextBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLTujian_A_02",
+        "Model/Play/Effect/TLXiangqing_A_01"
+      ],
+      "lua_mutation_hits": 48,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RP/UIItemCell.json",
+      "source_xml": "assets/Model/Play/RP/UIItemCell.xml",
+      "source_lua": "assets/Model/Play/RP/UIItemCell.lua",
+      "kind": "cell",
+      "node_count": 4,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "RP/UIRP.json",
+      "source_xml": "assets/Model/Play/RP/UIRP.xml",
+      "source_lua": "assets/Model/Play/RP/UIRP.lua",
+      "kind": "page",
+      "node_count": 24,
+      "inferred_anchor_count": 19,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 33,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SeaExploration/UIDropItemBySearch.json",
+      "source_xml": "assets/Model/Play/SeaExploration/UIDropItemBySearch.xml",
+      "source_lua": "assets/Model/Play/SeaExploration/UIDropItemBySearch.lua",
+      "kind": "subpanel",
+      "node_count": 9,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 4,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SeaExploration/UISeaExploration.json",
+      "source_xml": "assets/Model/Play/SeaExploration/UISeaExploration.xml",
+      "source_lua": "assets/Model/Play/SeaExploration/UISeaExploration.lua",
+      "kind": "page",
+      "node_count": 30,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 18,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLTansuo_guangxiao",
+        "Model/Play/Effect/TLTansuo_jiqiren_daijiEx",
+        "Model/Play/Effect/TLTansuo_jiqiren_qianjinEx",
+        "Model/Play/Effect/TLTansuo_suduxian",
+        "Model/Play/Effect/TLYun_A_01"
+      ],
+      "lua_mutation_hits": 30,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SeaExplorationResult/UISeaExplorationResult.json",
+      "source_xml": "assets/Model/Play/SeaExplorationResult/UISeaExplorationResult.xml",
+      "source_lua": "assets/Model/Play/SeaExplorationResult/UISeaExplorationResult.lua",
+      "kind": "subpanel",
+      "node_count": 47,
+      "inferred_anchor_count": 35,
+      "unknown_size_count": 36,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SelectForm/UISelectForm.json",
+      "source_xml": "assets/Model/Play/SelectForm/UISelectForm.xml",
+      "source_lua": "assets/Model/Play/SelectForm/UISelectForm.lua",
+      "kind": "subpanel",
+      "node_count": 56,
+      "inferred_anchor_count": 23,
+      "unknown_size_count": 23,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase",
+        "UISelectFormCard"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 66,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SelectForm/UISelectFormCard.json",
+      "source_xml": "assets/Model/Play/SelectForm/UISelectFormCard.xml",
+      "source_lua": "assets/Model/Play/SelectForm/UISelectFormCard.lua",
+      "kind": "subpanel",
+      "node_count": 29,
+      "inferred_anchor_count": 22,
+      "unknown_size_count": 13,
+      "inherits": [],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKapai_dapo",
+        "Model/Play/Effect/TLKapai_dapoEx",
+        "Model/Play/Effect/TLKapai_zhongpo"
+      ],
+      "lua_mutation_hits": 28,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SelectLimitedBattle/UISelectLimitedBattle.json",
+      "source_xml": "assets/Model/Play/SelectLimitedBattle/UISelectLimitedBattle.xml",
+      "source_lua": "assets/Model/Play/SelectLimitedBattle/UISelectLimitedBattle.lua",
+      "kind": "subpanel",
+      "node_count": 23,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SelectRepair/UISelectRepair.json",
+      "source_xml": "assets/Model/Play/SelectRepair/UISelectRepair.xml",
+      "source_lua": "assets/Model/Play/SelectRepair/UISelectRepair.lua",
+      "kind": "subpanel",
+      "node_count": 21,
+      "inferred_anchor_count": 18,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SelectRepair/UISelectRepairCell.json",
+      "source_xml": "assets/Model/Play/SelectRepair/UISelectRepairCell.xml",
+      "source_lua": "assets/Model/Play/SelectRepair/UISelectRepairCell.lua",
+      "kind": "cell",
+      "node_count": 31,
+      "inferred_anchor_count": 17,
+      "unknown_size_count": 15,
+      "inherits": [
+        "/Model/Play/Repair/UINorCardCellPo",
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 27,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SelectRepair/UISelectRepairRoleCell.json",
+      "source_xml": "assets/Model/Play/SelectRepair/UISelectRepairRoleCell.xml",
+      "source_lua": "assets/Model/Play/SelectRepair/UISelectRepairRoleCell.lua",
+      "kind": "cell",
+      "node_count": 4,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UICardBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SellComfirm/UISellComfirm.json",
+      "source_xml": "assets/Model/Play/SellComfirm/UISellComfirm.xml",
+      "source_lua": "assets/Model/Play/SellComfirm/UISellComfirm.lua",
+      "kind": "subpanel",
+      "node_count": 11,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SellComfirm/UISellComfirmItemCell.json",
+      "source_xml": "assets/Model/Play/SellComfirm/UISellComfirmItemCell.xml",
+      "source_lua": "assets/Model/Play/SellComfirm/UISellComfirmItemCell.lua",
+      "kind": "cell",
+      "node_count": 7,
+      "inferred_anchor_count": 1,
+      "unknown_size_count": 6,
+      "inherits": [
+        "UISellComfirmItemWin"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SellComfirm/UISellComfirmItemWin.json",
+      "source_xml": "assets/Model/Play/SellComfirm/UISellComfirmItemWin.xml",
+      "source_lua": "assets/Model/Play/SellComfirm/UISellComfirmItemWin.lua",
+      "kind": "subpanel",
+      "node_count": 8,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SellScreening/UISellScreening.json",
+      "source_xml": "assets/Model/Play/SellScreening/UISellScreening.xml",
+      "source_lua": "assets/Model/Play/SellScreening/UISellScreening.lua",
+      "kind": "page",
+      "node_count": 26,
+      "inferred_anchor_count": 20,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 28,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ServerNotice/UIServerNotice.json",
+      "source_xml": "assets/Model/Play/ServerNotice/UIServerNotice.xml",
+      "source_lua": "assets/Model/Play/ServerNotice/UIServerNotice.lua",
+      "kind": "page",
+      "node_count": 10,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Share/UIShare.json",
+      "source_xml": "assets/Model/Play/Share/UIShare.xml",
+      "source_lua": "assets/Model/Play/Share/UIShare.lua",
+      "kind": "page",
+      "node_count": 26,
+      "inferred_anchor_count": 20,
+      "unknown_size_count": 12,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Shop/UIShop.json",
+      "source_xml": "assets/Model/Play/Shop/UIShop.xml",
+      "source_lua": "assets/Model/Play/Shop/UIShop.lua",
+      "kind": "page",
+      "node_count": 8,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 3,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ShopList/UIShopList.json",
+      "source_xml": "assets/Model/Play/ShopList/UIShopList.xml",
+      "source_lua": "assets/Model/Play/ShopList/UIShopList.lua",
+      "kind": "page",
+      "node_count": 7,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ShopList/UIShopListCell.json",
+      "source_xml": "assets/Model/Play/ShopList/UIShopListCell.xml",
+      "source_lua": "assets/Model/Play/ShopList/UIShopListCell.lua",
+      "kind": "cell",
+      "node_count": 19,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SignIn/UIMaterialItemBase.json",
+      "source_xml": "assets/Model/Play/SignIn/UIMaterialItemBase.xml",
+      "source_lua": "assets/Model/Play/SignIn/UIMaterialItemBase.lua",
+      "kind": "base",
+      "node_count": 10,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKuang_kapaitouxiangkuang_AEx"
+      ],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SignIn/UISignIn.json",
+      "source_xml": "assets/Model/Play/SignIn/UISignIn.xml",
+      "source_lua": "assets/Model/Play/SignIn/UISignIn.lua",
+      "kind": "page",
+      "node_count": 8,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SignIn/UISignInCell.json",
+      "source_xml": "assets/Model/Play/SignIn/UISignInCell.xml",
+      "source_lua": "assets/Model/Play/SignIn/UISignInCell.lua",
+      "kind": "cell",
+      "node_count": 10,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "UIMaterialItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Sociaty/UISociaty.json",
+      "source_xml": "assets/Model/Play/Sociaty/UISociaty.xml",
+      "source_lua": "assets/Model/Play/Sociaty/UISociaty.lua",
+      "kind": "page",
+      "node_count": 15,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyAllMail/UISociatyAllMail.json",
+      "source_xml": "assets/Model/Play/SociatyAllMail/UISociatyAllMail.xml",
+      "source_lua": "assets/Model/Play/SociatyAllMail/UISociatyAllMail.lua",
+      "kind": "page",
+      "node_count": 20,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyApplyList/UISociatyApplyList.json",
+      "source_xml": "assets/Model/Play/SociatyApplyList/UISociatyApplyList.xml",
+      "source_lua": "assets/Model/Play/SociatyApplyList/UISociatyApplyList.lua",
+      "kind": "page",
+      "node_count": 8,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyApplyList/UISociatyApplyListCell.json",
+      "source_xml": "assets/Model/Play/SociatyApplyList/UISociatyApplyListCell.xml",
+      "source_lua": "assets/Model/Play/SociatyApplyList/UISociatyApplyListCell.lua",
+      "kind": "cell",
+      "node_count": 11,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyApplyProp/UISociatyApplyProp.json",
+      "source_xml": "assets/Model/Play/SociatyApplyProp/UISociatyApplyProp.xml",
+      "source_lua": "assets/Model/Play/SociatyApplyProp/UISociatyApplyProp.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyApplyProp/UISociatyApplyPropCell.json",
+      "source_xml": "assets/Model/Play/SociatyApplyProp/UISociatyApplyPropCell.xml",
+      "source_lua": "assets/Model/Play/SociatyApplyProp/UISociatyApplyPropCell.lua",
+      "kind": "cell",
+      "node_count": 9,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyAssign/UISociatyAssign.json",
+      "source_xml": "assets/Model/Play/SociatyAssign/UISociatyAssign.xml",
+      "source_lua": "assets/Model/Play/SociatyAssign/UISociatyAssign.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyAssign/UISociatyAssignCell.json",
+      "source_xml": "assets/Model/Play/SociatyAssign/UISociatyAssignCell.xml",
+      "source_lua": "assets/Model/Play/SociatyAssign/UISociatyAssignCell.lua",
+      "kind": "cell",
+      "node_count": 16,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyChangeName/UISociatyChangeName.json",
+      "source_xml": "assets/Model/Play/SociatyChangeName/UISociatyChangeName.xml",
+      "source_lua": "assets/Model/Play/SociatyChangeName/UISociatyChangeName.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyCreate/UISociatyCreate.json",
+      "source_xml": "assets/Model/Play/SociatyCreate/UISociatyCreate.xml",
+      "source_lua": "assets/Model/Play/SociatyCreate/UISociatyCreate.lua",
+      "kind": "page",
+      "node_count": 36,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UISociatyIconBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyDaily/UISociatyDaily.json",
+      "source_xml": "assets/Model/Play/SociatyDaily/UISociatyDaily.xml",
+      "source_lua": "assets/Model/Play/SociatyDaily/UISociatyDaily.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBApplyPropList/UISociatyFBApplyPropList.json",
+      "source_xml": "assets/Model/Play/SociatyFBApplyPropList/UISociatyFBApplyPropList.xml",
+      "source_lua": "assets/Model/Play/SociatyFBApplyPropList/UISociatyFBApplyPropList.lua",
+      "kind": "page",
+      "node_count": 20,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 12,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBApplyPropList/UISociatyFBApplyPropListCell.json",
+      "source_xml": "assets/Model/Play/SociatyFBApplyPropList/UISociatyFBApplyPropListCell.xml",
+      "source_lua": "assets/Model/Play/SociatyFBApplyPropList/UISociatyFBApplyPropListCell.lua",
+      "kind": "cell",
+      "node_count": 7,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBItemList/UISociatyFBItemList.json",
+      "source_xml": "assets/Model/Play/SociatyFBItemList/UISociatyFBItemList.xml",
+      "source_lua": "assets/Model/Play/SociatyFBItemList/UISociatyFBItemList.lua",
+      "kind": "subpanel",
+      "node_count": 44,
+      "inferred_anchor_count": 36,
+      "unknown_size_count": 30,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLKakuang_bianyuanguang_A"
+      ],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBItemList/UISociatyFBItemListCell.json",
+      "source_xml": "assets/Model/Play/SociatyFBItemList/UISociatyFBItemListCell.xml",
+      "source_lua": "assets/Model/Play/SociatyFBItemList/UISociatyFBItemListCell.lua",
+      "kind": "cell",
+      "node_count": 34,
+      "inferred_anchor_count": 27,
+      "unknown_size_count": 16,
+      "inherits": [
+        "/Model/Play/UICardBase",
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 24,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBList/UISociatyFBList.json",
+      "source_xml": "assets/Model/Play/SociatyFBList/UISociatyFBList.xml",
+      "source_lua": "assets/Model/Play/SociatyFBList/UISociatyFBList.lua",
+      "kind": "page",
+      "node_count": 8,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBList/UISociatyFBListCell.json",
+      "source_xml": "assets/Model/Play/SociatyFBList/UISociatyFBListCell.xml",
+      "source_lua": "assets/Model/Play/SociatyFBList/UISociatyFBListCell.lua",
+      "kind": "cell",
+      "node_count": 14,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 6,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 14,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBPropLogList/UISociatyFBPropLogList.json",
+      "source_xml": "assets/Model/Play/SociatyFBPropLogList/UISociatyFBPropLogList.xml",
+      "source_lua": "assets/Model/Play/SociatyFBPropLogList/UISociatyFBPropLogList.lua",
+      "kind": "page",
+      "node_count": 8,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBPropLogList/UISociatyFBPropLogListCell.json",
+      "source_xml": "assets/Model/Play/SociatyFBPropLogList/UISociatyFBPropLogListCell.xml",
+      "source_lua": "assets/Model/Play/SociatyFBPropLogList/UISociatyFBPropLogListCell.lua",
+      "kind": "cell",
+      "node_count": 7,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 4,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBPropPop/UISociatyFBPropPop.json",
+      "source_xml": "assets/Model/Play/SociatyFBPropPop/UISociatyFBPropPop.xml",
+      "source_lua": "assets/Model/Play/SociatyFBPropPop/UISociatyFBPropPop.lua",
+      "kind": "subpanel",
+      "node_count": 15,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBRewardInfo/UISociatyFBRewardInfo.json",
+      "source_xml": "assets/Model/Play/SociatyFBRewardInfo/UISociatyFBRewardInfo.xml",
+      "source_lua": "assets/Model/Play/SociatyFBRewardInfo/UISociatyFBRewardInfo.lua",
+      "kind": "subpanel",
+      "node_count": 12,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBRewardInfo/UISociatyFBRewardInfoCell.json",
+      "source_xml": "assets/Model/Play/SociatyFBRewardInfo/UISociatyFBRewardInfoCell.xml",
+      "source_lua": "assets/Model/Play/SociatyFBRewardInfo/UISociatyFBRewardInfoCell.lua",
+      "kind": "cell",
+      "node_count": 8,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyFBTab/UISociatyFBTab.json",
+      "source_xml": "assets/Model/Play/SociatyFBTab/UISociatyFBTab.xml",
+      "source_lua": "assets/Model/Play/SociatyFBTab/UISociatyFBTab.lua",
+      "kind": "page",
+      "node_count": 13,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 9,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyHitAllServerRank/UISociatyHitAllServerRank.json",
+      "source_xml": "assets/Model/Play/SociatyHitAllServerRank/UISociatyHitAllServerRank.xml",
+      "source_lua": "assets/Model/Play/SociatyHitAllServerRank/UISociatyHitAllServerRank.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyHitAllServerRank/UISociatyHitAllServerRankCell.json",
+      "source_xml": "assets/Model/Play/SociatyHitAllServerRank/UISociatyHitAllServerRankCell.xml",
+      "source_lua": "assets/Model/Play/SociatyHitAllServerRank/UISociatyHitAllServerRankCell.lua",
+      "kind": "cell",
+      "node_count": 12,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyHitRank/UISociatyHitRank.json",
+      "source_xml": "assets/Model/Play/SociatyHitRank/UISociatyHitRank.xml",
+      "source_lua": "assets/Model/Play/SociatyHitRank/UISociatyHitRank.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyHitRank/UISociatyHitRankCell.json",
+      "source_xml": "assets/Model/Play/SociatyHitRank/UISociatyHitRankCell.xml",
+      "source_lua": "assets/Model/Play/SociatyHitRank/UISociatyHitRankCell.lua",
+      "kind": "cell",
+      "node_count": 12,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyJoin/UISociatyJoin.json",
+      "source_xml": "assets/Model/Play/SociatyJoin/UISociatyJoin.xml",
+      "source_lua": "assets/Model/Play/SociatyJoin/UISociatyJoin.lua",
+      "kind": "page",
+      "node_count": 25,
+      "inferred_anchor_count": 3,
+      "unknown_size_count": 9,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 11,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyJoin/UISociatyJoinItem.json",
+      "source_xml": "assets/Model/Play/SociatyJoin/UISociatyJoinItem.xml",
+      "source_lua": "assets/Model/Play/SociatyJoin/UISociatyJoinItem.lua",
+      "kind": "subpanel",
+      "node_count": 13,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 7,
+      "inherits": [
+        "/Model/Play/UISociatyIconBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 4,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyManage/UISociatyManage.json",
+      "source_xml": "assets/Model/Play/SociatyManage/UISociatyManage.xml",
+      "source_lua": "assets/Model/Play/SociatyManage/UISociatyManage.lua",
+      "kind": "page",
+      "node_count": 19,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 13,
+      "inherits": [
+        "/Model/Play/UIFullWinBackBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyMemberAdmin/UISociatyMemberAdmin.json",
+      "source_xml": "assets/Model/Play/SociatyMemberAdmin/UISociatyMemberAdmin.xml",
+      "source_lua": "assets/Model/Play/SociatyMemberAdmin/UISociatyMemberAdmin.lua",
+      "kind": "page",
+      "node_count": 15,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 5,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyMemberList/UISociatyMemberList.json",
+      "source_xml": "assets/Model/Play/SociatyMemberList/UISociatyMemberList.xml",
+      "source_lua": "assets/Model/Play/SociatyMemberList/UISociatyMemberList.lua",
+      "kind": "page",
+      "node_count": 5,
+      "inferred_anchor_count": 4,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyMemberList/UISociatyMemberListCell.json",
+      "source_xml": "assets/Model/Play/SociatyMemberList/UISociatyMemberListCell.xml",
+      "source_lua": "assets/Model/Play/SociatyMemberList/UISociatyMemberListCell.lua",
+      "kind": "cell",
+      "node_count": 12,
+      "inferred_anchor_count": 8,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyMemberSetLevel/UISociatyMemberSetLevel.json",
+      "source_xml": "assets/Model/Play/SociatyMemberSetLevel/UISociatyMemberSetLevel.xml",
+      "source_lua": "assets/Model/Play/SociatyMemberSetLevel/UISociatyMemberSetLevel.lua",
+      "kind": "page",
+      "node_count": 18,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 6,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 7,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyMemberTabs/UISociatyMemberTabs.json",
+      "source_xml": "assets/Model/Play/SociatyMemberTabs/UISociatyMemberTabs.xml",
+      "source_lua": "assets/Model/Play/SociatyMemberTabs/UISociatyMemberTabs.lua",
+      "kind": "page",
+      "node_count": 14,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyPresent/UISociatyPresent.json",
+      "source_xml": "assets/Model/Play/SociatyPresent/UISociatyPresent.xml",
+      "source_lua": "assets/Model/Play/SociatyPresent/UISociatyPresent.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 2,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 7,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyPresent/UISociatyPresentItem.json",
+      "source_xml": "assets/Model/Play/SociatyPresent/UISociatyPresentItem.xml",
+      "source_lua": "assets/Model/Play/SociatyPresent/UISociatyPresentItem.lua",
+      "kind": "subpanel",
+      "node_count": 14,
+      "inferred_anchor_count": 2,
+      "unknown_size_count": 10,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatySetting/UISociatySetting.json",
+      "source_xml": "assets/Model/Play/SociatySetting/UISociatySetting.xml",
+      "source_lua": "assets/Model/Play/SociatySetting/UISociatySetting.lua",
+      "kind": "page",
+      "node_count": 38,
+      "inferred_anchor_count": 16,
+      "unknown_size_count": 14,
+      "inherits": [
+        "/Model/Play/UISociatyIconBase",
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SociatyUpdateNotice/UISociatyUpdateNotice.json",
+      "source_xml": "assets/Model/Play/SociatyUpdateNotice/UISociatyUpdateNotice.xml",
+      "source_lua": "assets/Model/Play/SociatyUpdateNotice/UISociatyUpdateNotice.lua",
+      "kind": "page",
+      "node_count": 11,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SoulPiece/UISoulPiece.json",
+      "source_xml": "assets/Model/Play/SoulPiece/UISoulPiece.xml",
+      "source_lua": "assets/Model/Play/SoulPiece/UISoulPiece.lua",
+      "kind": "page",
+      "node_count": 26,
+      "inferred_anchor_count": 17,
+      "unknown_size_count": 15,
+      "inherits": [
+        "/Model/Play/UICardLargeBase",
+        "/Model/Play/UIFullWinBackBase",
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLBingjiedaiji",
+        "Model/Play/Effect/TLFenjie_A01",
+        "Model/Play/Effect/TLFenjie_A02"
+      ],
+      "lua_mutation_hits": 13,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SoulShop/UISoulShop.json",
+      "source_xml": "assets/Model/Play/SoulShop/UISoulShop.xml",
+      "source_lua": "assets/Model/Play/SoulShop/UISoulShop.lua",
+      "kind": "page",
+      "node_count": 21,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 14,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SoulShop/UISoulShopCell.json",
+      "source_xml": "assets/Model/Play/SoulShop/UISoulShopCell.xml",
+      "source_lua": "assets/Model/Play/SoulShop/UISoulShopCell.lua",
+      "kind": "cell",
+      "node_count": 18,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "SoulTabs/UISoulTabs.json",
+      "source_xml": "assets/Model/Play/SoulTabs/UISoulTabs.xml",
+      "source_lua": "assets/Model/Play/SoulTabs/UISoulTabs.lua",
+      "kind": "page",
+      "node_count": 10,
+      "inferred_anchor_count": 9,
+      "unknown_size_count": 8,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Story/UIStory.json",
+      "source_xml": "assets/Model/Play/Story/UIStory.xml",
+      "source_lua": "assets/Model/Play/Story/UIStory.lua",
+      "kind": "page",
+      "node_count": 25,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 18,
+      "inherits": [
+        "/Model/Play/CardDesc/UIPropItem",
+        "/Model/Play/UICardLargeBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Task/UITask.json",
+      "source_xml": "assets/Model/Play/Task/UITask.xml",
+      "source_lua": "assets/Model/Play/Task/UITask.lua",
+      "kind": "page",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Task/UITaskItemCell.json",
+      "source_xml": "assets/Model/Play/Task/UITaskItemCell.xml",
+      "source_lua": "assets/Model/Play/Task/UITaskItemCell.lua",
+      "kind": "cell",
+      "node_count": 17,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "TaskFinish/UITaskFinish.json",
+      "source_xml": "assets/Model/Play/TaskFinish/UITaskFinish.xml",
+      "source_lua": "assets/Model/Play/TaskFinish/UITaskFinish.lua",
+      "kind": "page",
+      "node_count": 25,
+      "inferred_anchor_count": 10,
+      "unknown_size_count": 14,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 27,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "TenBuy/UITenBuy.json",
+      "source_xml": "assets/Model/Play/TenBuy/UITenBuy.xml",
+      "source_lua": "assets/Model/Play/TenBuy/UITenBuy.lua",
+      "kind": "page",
+      "node_count": 22,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 10,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 8,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "TimedShop/UITimedShop.json",
+      "source_xml": "assets/Model/Play/TimedShop/UITimedShop.xml",
+      "source_lua": "assets/Model/Play/TimedShop/UITimedShop.lua",
+      "kind": "page",
+      "node_count": 14,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "TimedShop/UITimedShopCell.json",
+      "source_xml": "assets/Model/Play/TimedShop/UITimedShopCell.xml",
+      "source_lua": "assets/Model/Play/TimedShop/UITimedShopCell.lua",
+      "kind": "cell",
+      "node_count": 18,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 7,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Trade/UIBigTradeBase.json",
+      "source_xml": "assets/Model/Play/Trade/UIBigTradeBase.xml",
+      "source_lua": "assets/Model/Play/Trade/UIBigTradeBase.lua",
+      "kind": "base",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Trade/UITrade.json",
+      "source_xml": "assets/Model/Play/Trade/UITrade.xml",
+      "source_lua": "assets/Model/Play/Trade/UITrade.lua",
+      "kind": "page",
+      "node_count": 10,
+      "inferred_anchor_count": 6,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Trade/UITradeCell.json",
+      "source_xml": "assets/Model/Play/Trade/UITradeCell.xml",
+      "source_lua": "assets/Model/Play/Trade/UITradeCell.lua",
+      "kind": "cell",
+      "node_count": 13,
+      "inferred_anchor_count": 12,
+      "unknown_size_count": 11,
+      "inherits": [
+        "/Model/Play/Trade/UIBigTradeBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 2,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "TradeExchange/UIBigTradeBaseCell.json",
+      "source_xml": "assets/Model/Play/TradeExchange/UIBigTradeBaseCell.xml",
+      "source_lua": "assets/Model/Play/TradeExchange/UIBigTradeBaseCell.lua",
+      "kind": "cell",
+      "node_count": 23,
+      "inferred_anchor_count": 22,
+      "unknown_size_count": 17,
+      "inherits": [
+        "/Model/Play/Trade/UIBigTradeBase",
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 20,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "TradeExchange/UITradeExchange.json",
+      "source_xml": "assets/Model/Play/TradeExchange/UITradeExchange.xml",
+      "source_lua": "assets/Model/Play/TradeExchange/UITradeExchange.lua",
+      "kind": "page",
+      "node_count": 14,
+      "inferred_anchor_count": 13,
+      "unknown_size_count": 8,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "TradeExchange/UITradeExchangeCell.json",
+      "source_xml": "assets/Model/Play/TradeExchange/UITradeExchangeCell.xml",
+      "source_lua": "assets/Model/Play/TradeExchange/UITradeExchangeCell.lua",
+      "kind": "cell",
+      "node_count": 23,
+      "inferred_anchor_count": 22,
+      "unknown_size_count": 17,
+      "inherits": [
+        "/Model/Play/Trade/UIBigTradeBase",
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 11,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "TradeExchange/UITradeExchangeCell2.json",
+      "source_xml": "assets/Model/Play/TradeExchange/UITradeExchangeCell2.xml",
+      "source_lua": "assets/Model/Play/TradeExchange/UITradeExchangeCell2.lua",
+      "kind": "cell",
+      "node_count": 8,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 4,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 3,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "VipGift/UIVipGift.json",
+      "source_xml": "assets/Model/Play/VipGift/UIVipGift.xml",
+      "source_lua": "assets/Model/Play/VipGift/UIVipGift.lua",
+      "kind": "page",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "VipGift/UIVipGiftCell.json",
+      "source_xml": "assets/Model/Play/VipGift/UIVipGiftCell.xml",
+      "source_lua": "assets/Model/Play/VipGift/UIVipGiftCell.lua",
+      "kind": "cell",
+      "node_count": 22,
+      "inferred_anchor_count": 15,
+      "unknown_size_count": 12,
+      "inherits": [
+        "/Model/Play/UISimpleItemBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 9,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Voice/UIComfirm.json",
+      "source_xml": "assets/Model/Play/Voice/UIComfirm.xml",
+      "source_lua": "assets/Model/Play/Voice/UIComfirm.lua",
+      "kind": "subpanel",
+      "node_count": 10,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 3,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 21,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Voice/UIVoice.json",
+      "source_xml": "assets/Model/Play/Voice/UIVoice.xml",
+      "source_lua": "assets/Model/Play/Voice/UIVoice.lua",
+      "kind": "page",
+      "node_count": 6,
+      "inferred_anchor_count": 5,
+      "unknown_size_count": 5,
+      "inherits": [
+        "/Model/Play/UIWinBackBase",
+        "/Model/Play/UIWinTitleBase"
+      ],
+      "timeline_refs": [],
+      "lua_mutation_hits": 1,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "Voice/UIVoiceCell.json",
+      "source_xml": "assets/Model/Play/Voice/UIVoiceCell.xml",
+      "source_lua": "assets/Model/Play/Voice/UIVoiceCell.lua",
+      "kind": "cell",
+      "node_count": 15,
+      "inferred_anchor_count": 11,
+      "unknown_size_count": 5,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 6,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "WorldMap/UIWorldMap.json",
+      "source_xml": "assets/Model/Play/WorldMap/UIWorldMap.xml",
+      "source_lua": "assets/Model/Play/WorldMap/UIWorldMap.lua",
+      "kind": "page",
+      "node_count": 58,
+      "inferred_anchor_count": 53,
+      "unknown_size_count": 39,
+      "inherits": [
+        "MenuItemTemplate"
+      ],
+      "timeline_refs": [
+        "Model/Play/Effect/TLCloud3",
+        "Model/Play/Effect/TLFightingEx"
+      ],
+      "lua_mutation_hits": 18,
+      "translation_status": "PASS"
+    },
+    {
+      "manifest": "ZZGCNotEnough/UIZZGCNotEnough.json",
+      "source_xml": "assets/Model/Play/ZZGCNotEnough/UIZZGCNotEnough.xml",
+      "source_lua": "assets/Model/Play/ZZGCNotEnough/UIZZGCNotEnough.lua",
+      "kind": "page",
+      "node_count": 16,
+      "inferred_anchor_count": 7,
+      "unknown_size_count": 7,
+      "inherits": [],
+      "timeline_refs": [],
+      "lua_mutation_hits": 0,
+      "translation_status": "PASS"
+    }
+  ],
+  "failed_records": [
+    {
+      "xml": "HeadInfo/UIHeadInfo.xml",
+      "error": "ValueError(\"could not convert string to float: '3x'\")"
+    }
+  ],
+  "playerinfo_final": "PlayerInfo/UIPlayerInfo.final.json",
+  "translator_generation": "R0.7E2B",
+  "principle": "XML=hardware; Lua=runtime behavior/layout; Timeline=animation"
+}

@@ -1,0 +1,207 @@
+{
+  "stage": "A9G_STAGE21",
+  "scope": "SCTimedShop.OnActivate/OnDeactivate + UITimedShop.UpdateTimedShopUI/UpdateLeftTime/Item_Update + UITimedShopCell setters; QUARANTINE ONLY",
+  "owner_source": "assets/Model/Play/TimedShop/SCTimedShop.lua",
+  "ui_source": "assets/Model/Play/TimedShop/UITimedShop.lua",
+  "ui_xml": "assets/Model/Play/TimedShop/UITimedShop.xml",
+  "cell_source": "assets/Model/Play/TimedShop/UITimedShopCell.lua",
+  "cell_xml": "assets/Model/Play/TimedShop/UITimedShopCell.xml",
+  "query_packet_source": "assets/Model/Play/TimedShop/SSQueryTimedShop.lua",
+  "config_source": "assets/Model/Config/GlobalIntParams.lua",
+  "getter_source": "assets/Model/Play/Master/SCBaseInfo.lua",
+  "source_hashes": {
+    "assets/Model/Play/TimedShop/SCTimedShop.lua": "E307532D19F7495C3171430A58B2BF6ED26C90916AA706B7E9075D8D05045525",
+    "assets/Model/Play/TimedShop/UITimedShop.lua": "EE4A67C35DF7155B64D0EF8028FE405476D8C9F1C006CD741F6C702AF5891898",
+    "assets/Model/Play/TimedShop/UITimedShop.xml": "479AF7C2B00F497D34B499F94CEEECA45847C089521F552FCBDC433CAEFF1E8F",
+    "assets/Model/Play/TimedShop/UITimedShopCell.lua": "A544345E3EDF23973737049E070A780DA436C862D55BAE430B75EB6BDFD4BF01",
+    "assets/Model/Play/TimedShop/UITimedShopCell.xml": "7B39A91439BCD938EF3EA7EC58BF06FA2A7FBED21B3B6E963529556E403DD8DA",
+    "assets/Model/Play/TimedShop/TimedShop.xml": "C3A5448686813C1A1326D9FF620BD41F38C8FA9CD17BEC583C4803829A5553F8",
+    "assets/Model/Play/TimedShop/SSQueryTimedShop.lua": "2FD23C934B014857046373E0716A573FFB033555FBF6A76236E014980B479107",
+    "assets/Model/Play/TimedShop/SSBuyTimedShopGoods.lua": "008EEF356F587D113BA484B4AC694D0B7BE44D882B05110DFC989E4C13521D61",
+    "assets/Model/Play/TimedShop/SSRefreshTimedShop.lua": "B13D3A10F8695C380249E8961BFCE6EBA49583401D99419AE562FE8592A3E676",
+    "assets/Model/Config/GlobalIntParams.lua": "83BEC70485E233A95BDEEAE4D66FD31687CC8E6487AD66F0FE6BA6872CAD091F",
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D"
+  },
+  "previous_a9f_contract_sha256": "D6D8FEBB615BF85D9D9605415868D80C3F09668DCDF9DF48FA845BDA2DC1E07F",
+  "ui_bind": "UITimedShop",
+  "cell_bind": "UITimedShopCell",
+  "page_ids": {
+    "idItemView": {
+      "xml_element": "LuaTableView",
+      "xml_attributes": {
+        "bounces": "true",
+        "cellTemplate": "UITimedShopCell",
+        "cellTouchHandler": "Item_Touch",
+        "direction": "1",
+        "highlightHandler": "Item_HighLight",
+        "id": "idItemView",
+        "scrollHandler": "Item_Scroll",
+        "updateHandler": "Item_Update"
+      }
+    },
+    "idCountBack": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FFCD93",
+        "fontSize": "22",
+        "id": "idCountBack"
+      }
+    },
+    "idTip": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FFCD93",
+        "fontSize": "22",
+        "id": "idTip"
+      }
+    },
+    "idFreeTimes": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "00FF00",
+        "fontSize": "22",
+        "id": "idFreeTimes"
+      }
+    },
+    "idRefresh": {
+      "xml_element": "Button",
+      "xml_attributes": {
+        "id": "idRefresh",
+        "touchHandler": "idRefresh_OnTouch"
+      }
+    }
+  },
+  "cell_ids": {
+    "idLayer": {
+      "xml_element": "Layer",
+      "xml_attributes": {
+        "id": "idLayer"
+      }
+    },
+    "idBack": {
+      "xml_element": "Sprite",
+      "xml_attributes": {
+        "id": "idBack"
+      }
+    },
+    "idSprite": {
+      "xml_element": "MenuItem",
+      "xml_attributes": {
+        "id": "idSprite",
+        "inherit": "/Model/Play/UISimpleItemBase"
+      }
+    },
+    "idName": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FE8A01",
+        "fontSize": "30",
+        "id": "idName"
+      }
+    },
+    "idLevel": {
+      "xml_element": "LabelBMFont",
+      "xml_attributes": {
+        "fntFile": "Res/UIFont/lv.fnt",
+        "id": "idLevel"
+      }
+    },
+    "idPriceType": {
+      "xml_element": "Sprite",
+      "xml_attributes": {
+        "id": "idPriceType"
+      }
+    },
+    "idCost": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "00FF00",
+        "fontSize": "24",
+        "id": "idCost"
+      }
+    },
+    "idTimes": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FE8A01",
+        "fontSize": "24",
+        "id": "idTimes"
+      }
+    },
+    "idMaxPerDay": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FFFFFF",
+        "fontSize": "24",
+        "id": "idMaxPerDay"
+      }
+    },
+    "idDesc": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FECD93",
+        "fontSize": "22",
+        "id": "idDesc"
+      }
+    },
+    "idFinished": {
+      "xml_element": "Sprite",
+      "xml_attributes": {
+        "id": "idFinished",
+        "visible": "true"
+      }
+    },
+    "idLianGong": {
+      "xml_element": "Button",
+      "xml_attributes": {
+        "id": "idLianGong",
+        "swallowsTouches": "false",
+        "touchEnabled": "true",
+        "touchHandler": "idLianGong_OnTouch"
+      }
+    }
+  },
+  "source_config": {
+    "refresh_cost": 60,
+    "call_vip": 6
+  },
+  "source_events": {
+    "GItem": "Event_ItemList_Changed",
+    "GBaseInfo": "Event_TimedShop_Changed"
+  },
+  "source_local_scheduler": {
+    "interval_seconds": 1,
+    "callback": "UpdateLeftTime(dt)",
+    "connected": false
+  },
+  "packet_wire_fields": {
+    "m_goods_id": "UINT",
+    "m_item_id": "UINT",
+    "m_item_level": "UCHAR",
+    "m_quantity": "UCHAR",
+    "m_price": "UINT",
+    "m_price_type": "UCHAR",
+    "m_purchased": "BOOL"
+  },
+  "source_quirks": {
+    "nil_list_triggers_network_query": true,
+    "same_first_item_reloads_without_reposition": true,
+    "old_nonempty_to_empty_dereferences_nil": true,
+    "red_countdown_strict_less_than_600": true,
+    "expiry_broadcast_then_RemoveSelf": true,
+    "purchase_network_and_pay_are_out_of_scope": true,
+    "purchased_hides_buy_and_shows_finished": true,
+    "cell_data_updates_are_not_persistent_model_writes": true
+  },
+  "production_boundary": {
+    "master_blocked": 14,
+    "real_player": false,
+    "real_ui": false,
+    "real_gitem": false,
+    "a8v_timer_hook": false,
+    "ui_local_timer_hook": false,
+    "network_or_payment": false,
+    "gm_or_save_writes": false,
+    "production_ready": false
+  }
+}

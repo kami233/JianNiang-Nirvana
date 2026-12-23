@@ -1,0 +1,770 @@
+{
+  "file": "assets/Model/Play/CardUpgradeResult/UICardUpgradeResult.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -320.0,
+        "y": 569.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": "Res/UIPlay/screencover.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 537.0,
+        "h": 400.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 51.5,
+        "y": 369.0,
+        "w": 537.0,
+        "h": 400.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 537.0,
+        "h": 400.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -217.0,
+        "y": 569.0,
+        "w": 537.0,
+        "h": 400.0
+      },
+      "asset": "Res/UIPlay/kb-scale.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -193.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 448.0,
+        "h": 57.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 96.0,
+        "y": 705.0,
+        "w": 448.0,
+        "h": 57.0
+      },
+      "asset": "Res/UIPlay/kb-scale_zs.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -34.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 424.0,
+        "h": 44.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 108.0,
+        "y": 381.0,
+        "w": 424.0,
+        "h": 44.0
+      },
+      "asset": "Res/UIPlay/title-bk.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/LabelBMFont#idName",
+      "id": "idName",
+      "tag": "LabelBMFont",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 369.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Sprite#idTitleSprite",
+      "id": "idTitleSprite",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 200.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 250.0,
+        "h": 105.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 195.0,
+        "y": 316.5,
+        "w": 250.0,
+        "h": 105.0
+      },
+      "asset": "Res/UIPlay/CardUpgrade/text-success.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Sprite#idEffect",
+      "id": "idEffect",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 220.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 562.0,
+        "h": 524.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 39.0,
+        "y": 87.0,
+        "w": 562.0,
+        "h": 524.0
+      },
+      "asset": "Res/UIPlay/CardUpgrade/halo.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 39.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 450.0,
+        "h": 380.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 90.5,
+        "y": 339.0,
+        "w": 450.0,
+        "h": 380.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 450.0,
+        "h": 380.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -134.5,
+        "y": 529.0,
+        "w": 450.0,
+        "h": 380.0
+      },
+      "asset": "Res/UIPlay/k-scale.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 200.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 450.0,
+        "h": 90.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 90.5,
+        "y": 429.0,
+        "w": 450.0,
+        "h": 90.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/Node/MenuItem#idCard",
+      "id": "idCard",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 70.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 160.5,
+        "y": 519.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/Node/MenuItem#idNewCard",
+      "id": "idNewCard",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 280.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 370.5,
+        "y": 519.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/Node/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 235.0,
+        "y": 10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 23.0,
+        "h": 14.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 314.0,
+        "y": 457.0,
+        "w": 23.0,
+        "h": 14.0
+      },
+      "asset": "Res/UIPlay/CardUpgrade/arrow-result.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/Node/LabelTTF#idName",
+      "id": "idName",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -100.0,
+        "y": -60.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 215.5,
+        "y": 534.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/Node/LabelTTF#idNewName",
+      "id": "idNewName",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 110.0,
+        "y": -60.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 425.5,
+        "y": 534.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/NodeRGBA#idHp",
+      "id": "idHp",
+      "tag": "NodeRGBA",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 50.0,
+        "y": 150.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 140.5,
+        "y": 569.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/NodeRGBA#idAtt",
+      "id": "idAtt",
+      "tag": "NodeRGBA",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 50.0,
+        "y": 100.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 140.5,
+        "y": 619.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/NodeRGBA#idDef",
+      "id": "idDef",
+      "tag": "NodeRGBA",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 50.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 140.5,
+        "y": 669.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Node/NodeRGBA#idWei",
+      "id": "idWei",
+      "tag": "NodeRGBA",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 50.0,
+        "y": 35.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 140.5,
+        "y": 684.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Button#idGetPrize",
+      "id": "idGetPrize",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 35.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 174.0,
+        "h": 68.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 233.0,
+        "y": 700.0,
+        "w": 174.0,
+        "h": 68.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "true",
+      "touchHandler": "idBack_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Node/Button#idGetPrize/Node#idTGUIDE_CARDUPGRADE_7",
+      "id": "idTGUIDE_CARDUPGRADE_7",
+      "tag": "Node",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 174.0,
+        "h": 68.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 233.0,
+        "y": 700.0,
+        "w": 174.0,
+        "h": 68.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node/Button#idShare",
+      "id": "idShare",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 35.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 174.0,
+        "h": 68.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 233.0,
+        "y": 700.0,
+        "w": 174.0,
+        "h": 68.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "false",
+      "touchHandler": "idShare_OnTouch"
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 25,
+    "inferred_anchor_count": 20,
+    "unknown_size_count": 10,
+    "visual_node_count": 15,
+    "visual_unknown_size_count": 5,
+    "visual_unknown_size_ratio": 0.333333
+  }
+}

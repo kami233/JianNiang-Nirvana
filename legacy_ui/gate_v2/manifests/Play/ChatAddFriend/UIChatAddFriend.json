@@ -1,0 +1,410 @@
+{
+  "file": "assets/Model/Play/ChatAddFriend/UIChatAddFriend.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Button",
+      "id": "",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 2048.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": -455.0,
+        "w": 640.0,
+        "h": 2048.0
+      },
+      "asset": "Res/UIPlay/1pxhui.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 642.0,
+        "h": 377.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -1.0,
+        "y": 380.5,
+        "w": 642.0,
+        "h": 377.0
+      },
+      "asset": "Res/UIPlay/k-scale3.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/Button#idAddFriend",
+      "id": "idAddFriend",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": -120.0,
+        "y": 35.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 174.0,
+        "h": 68.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 113.0,
+        "y": 688.0,
+        "w": 174.0,
+        "h": 68.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "true",
+      "touchHandler": "idAddFriend_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/Button#idPrivateChat",
+      "id": "idPrivateChat",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 120.0,
+        "y": 35.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 174.0,
+        "h": 68.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 353.0,
+        "y": 688.0,
+        "w": 174.0,
+        "h": 68.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "true",
+      "touchHandler": "idPrivateChat_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/Button#idCloseChatAddFriend",
+      "id": "idCloseChatAddFriend",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 270.0,
+        "y": -15.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 75.0,
+        "h": 77.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 552.5,
+        "y": 357.0,
+        "w": 75.0,
+        "h": 77.0
+      },
+      "asset": "Res/UIPlay/btn-closedlg.png",
+      "visible": "true",
+      "touchHandler": "idCloseChatAddFriend_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/Sprite#idPlayerImage",
+      "id": "idPlayerImage",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -152.0,
+        "y": 12.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 105.0,
+        "h": 105.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 115.5,
+        "y": 504.5,
+        "w": 105.0,
+        "h": 105.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/Sprite#idPlayerImageBack",
+      "id": "idPlayerImageBack",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -150.0,
+        "y": 10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 100.0,
+        "h": 100.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 120.0,
+        "y": 509.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "asset": "Res/UIPlay/head-back.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/Sprite#idPlayerImageBack/Node#idCHAT_ADDFRIEND_IMAGEBACK_3",
+      "id": "idCHAT_ADDFRIEND_IMAGEBACK_3",
+      "tag": "Node",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 100.0,
+        "h": 100.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 120.0,
+        "y": 509.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/Sprite#idPlayerImageBack/LabelBMFont#idFriendLevel",
+      "id": "idFriendLevel",
+      "tag": "LabelBMFont",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 15.0,
+        "y": 15.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 135.0,
+        "y": 594.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/LabelTTF#idPlayerName",
+      "id": "idPlayerName",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -65.0,
+        "y": 45.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 255.0,
+        "y": 524.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite/LabelTTF#idPlayerConsortiaName",
+      "id": "idPlayerConsortiaName",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -65.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 255.0,
+        "y": 569.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 13,
+    "inferred_anchor_count": 7,
+    "unknown_size_count": 4,
+    "visual_node_count": 10,
+    "visual_unknown_size_count": 3,
+    "visual_unknown_size_ratio": 0.3
+  }
+}

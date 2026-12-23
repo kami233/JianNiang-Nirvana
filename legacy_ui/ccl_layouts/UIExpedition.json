@@ -1,0 +1,677 @@
+{
+  "source": "Model/Play/Expedition/UIExpedition.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIExpedition",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "0"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "-20"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idHBHYSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "-150",
+                "y": "296"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Expedition/HBHYDi.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idHBHYBtn",
+                  "visible": "true",
+                  "zoomEnabled": "false",
+                  "touchHandler": "idHBHYBtn_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "-23",
+                    "y": "-40"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "PreSize": {
+                    "w": "283",
+                    "h": "269"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/Expedition/HBHYBTN.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idHBHYTime",
+                      "text": "1小时",
+                      "fontSize": "25",
+                      "color": "7eff00"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-10",
+                        "y": "-30"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idHBHYDesc",
+                      "text": "随机获得各种材料,必得功勋币 获得数量:普通",
+                      "fontSize": "20",
+                      "color": "e7fbff"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "1"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-120",
+                        "y": "-50"
+                      },
+                      "Dim": {
+                        "w": "225",
+                        "h": "200"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idJLHYSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "145.5",
+                "y": "296"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Expedition/JLHYDi.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idJLHYBtn",
+                  "visible": "true",
+                  "zoomEnabled": "false",
+                  "touchHandler": "idJLHYBtn_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "25",
+                    "y": "-75"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "PreSize": {
+                    "w": "283",
+                    "h": "269"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/Expedition/JLHYBTN.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idJLHYTime",
+                      "text": "1小时",
+                      "fontSize": "25",
+                      "color": "7eff00"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-10",
+                        "y": "-30"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idJLHYDesc",
+                      "text": "随机获得各种材料,必得功勋币 获得数量:较多",
+                      "fontSize": "20",
+                      "color": "d3e7ff"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "1"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-120",
+                        "y": "-50"
+                      },
+                      "Dim": {
+                        "w": "225",
+                        "h": "200"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idZSHYSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "-145.5",
+                "y": "-257"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Expedition/ZSHYDi.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idZSHYBtn",
+                  "visible": "true",
+                  "zoomEnabled": "false",
+                  "touchHandler": "idZSHYBtn_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "-23",
+                    "y": "5"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "PreSize": {
+                    "w": "283",
+                    "h": "269"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/Expedition/ZSHYBTN.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idZSHYTime",
+                      "text": "1小时",
+                      "fontSize": "25",
+                      "color": "7eff00"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-10",
+                        "y": "-30"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "iZSHYDesc",
+                      "text": "随机获得各种材料,必得功勋币 获得数量:少量",
+                      "fontSize": "20",
+                      "color": "ffe09e"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "1"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-120",
+                        "y": "-50"
+                      },
+                      "Dim": {
+                        "w": "225",
+                        "h": "200"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idEYZHSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "143.5",
+                "y": "-256"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Expedition/EYZHDi.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idEYZHBtn",
+                  "visible": "true",
+                  "zoomEnabled": "false",
+                  "touchHandler": "idEYZHBtn_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "25",
+                    "y": "-30"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "PreSize": {
+                    "w": "283",
+                    "h": "269"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/Expedition/EYZHBTN.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idEYZHTime",
+                      "text": "1小时",
+                      "fontSize": "25",
+                      "color": "7eff00"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-10",
+                        "y": "-30"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "iEYZHDesc",
+                      "text": "随机获得各种材料,必得功勋币 获得数量:许多",
+                      "fontSize": "20",
+                      "color": "e2caff"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "1"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-120",
+                        "y": "-50"
+                      },
+                      "Dim": {
+                        "w": "225",
+                        "h": "200"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "zOrder": "111",
+          "visible": "true"
+        },
+        "props": {
+          "Anchor": {
+            "x": "1",
+            "y": "1"
+          },
+          "Pos": {
+            "relative": "RightTop",
+            "x": "0",
+            "y": "0"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/FormMain/FormMain_chilun.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idLeftUpSpr",
+          "zOrder": "111"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "110",
+            "y": "-128"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/FormMain/FormMain_chilun.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idSelectUp",
+          "zOrder": "1",
+          "visible": "true"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          },
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "260"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "230"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/FormMain/FormMain_up.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "95"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/FormMain/FormMain_titile_bk.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idTitleLabel",
+                  "fntFile": "Res/UIFont/30haohan.fnt",
+                  "text": "远 征",
+                  "visible": "true"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "1",
+                    "y": "-35"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idDiBtn",
+          "visible": "false",
+          "zoomEnabled": "false",
+          "zOrder": "-1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "PreSize": {
+            "w": "4096",
+            "h": "4096"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/1pxhui.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idDouDiBtn",
+          "visible": "false",
+          "zoomEnabled": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "PreSize": {
+            "w": "640",
+            "h": "220"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/1px.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idNewClose",
+          "touchHandler": "idClose_OnTouch",
+          "zOrder": "111"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "40",
+            "y": "-52"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "PreSize": {
+            "w": "65",
+            "h": "72"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-back.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-back.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/btn-back.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idHelpBtn",
+          "touchHandler": "idHelpBtn_OnTouch",
+          "zOrder": "111"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightTop",
+            "x": "-25",
+            "y": "-5"
+          },
+          "PreSize": {
+            "w": "65",
+            "h": "72"
+          },
+          "Anchor": {
+            "x": "1",
+            "y": "1"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/DeskTop/help-mid.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/DeskTop/help-mid.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

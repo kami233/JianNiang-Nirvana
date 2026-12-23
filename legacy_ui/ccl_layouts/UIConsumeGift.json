@@ -1,0 +1,537 @@
+{
+  "source": "Model/Play/ConsumeGift/UIConsumeGift.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIConsumeGift",
+      "passThrough": "false"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "110"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-340"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1",
+          "visible": "false"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "59"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idMainTitle",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "累积充值奖励"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "5",
+            "y": "27"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/titleBg.png"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-26"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Active/consumereward.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "90%"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "5%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LuaTableView",
+        "attrs": {
+          "id": "idItemView",
+          "direction": "1",
+          "cellTemplate": "UIConsumeGiftCell",
+          "updateHandler": "Item_Update",
+          "cellTouchHandler": "Item_Touch",
+          "highlightHandler": "Item_HighLight",
+          "bounces": "true",
+          "scrollHandler": "Item_Scroll"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "48"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "100%-190"
+          },
+          "CellSize": {
+            "w": "640",
+            "h": "164"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-156"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Content": {
+            "w": "98%",
+            "h": "120"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Active/payreward_txt.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idOverLab",
+              "text": "距离活动结束：",
+              "fontSize": "25",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "306",
+                "y": "80"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idCountBack",
+              "fontSize": "25",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "476",
+                "y": "80"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTip",
+              "fontSize": "25",
+              "color": "37ff8c",
+              "text": ""
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "40",
+                "y": "42"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idAlreadLab",
+              "text": "当前已消费钻石:",
+              "fontSize": "25",
+              "color": "ffd15f"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "40",
+                "y": "80"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idCharge",
+              "fontSize": "25",
+              "color": "37ff8c"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "224",
+                "y": "80"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "source": "Model/Play/ActiveGetMoney/UIActiveGetMoney.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIActiveGetMoney",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "100"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "110"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-340"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "10%"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/bk2.jpg"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-10"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/titleBg.png"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-26"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Active/ziyuancaijue.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "10%"
+          },
+          "Content": {
+            "w": "550",
+            "h": "360"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Active/active_tip_bg.png"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idMoneyLB",
+              "fontSize": "25",
+              "text": "获得资源:",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "10%",
+                "y": "86%"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "70",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/prop-money.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idMoney",
+                  "fontSize": "25",
+                  "text": "1000",
+                  "color": "fffbf0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "150",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idGoldCostLB",
+              "fontSize": "25",
+              "text": "消耗钻石:",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "58%",
+                "y": "86%"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "70",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/gold.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idGoldCost",
+                  "fontSize": "25",
+                  "text": "1000",
+                  "color": "fffbf0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "150",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idLeftTimes1",
+              "fontSize": "25",
+              "text": "今日剩余兑换次数：",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "28%",
+                "y": "76%"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idLeftTimes",
+                  "fontSize": "25",
+                  "text": "1000",
+                  "color": "66fe6a"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "240",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idNotify",
+              "color": "FF0000",
+              "text": "XXXX",
+              "fontSize": "24"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "12"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idExchange",
+              "touchHandler": "idExchange_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Bottom",
+                "x": "0",
+                "y": "28%"
+              },
+              "PreSize": {
+                "w": "308",
+                "h": "193"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/Active/exchange_1.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/Active/exchange_2.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idPay",
+              "touchHandler": "idPay_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Bottom",
+                "x": "0",
+                "y": "22%"
+              },
+              "PreSize": {
+                "w": "308",
+                "h": "193"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/Active/pay_1.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/Active/pay_2.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "source": "Model/Play/BattleMenu/UIBattleMenu.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIBattleMenu",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "1"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "550",
+        "y": "30"
+      },
+      "Content": {
+        "w": "100",
+        "h": "100"
+      }
+    },
+    "children": [
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idLuXian",
+          "touchHandler": "idLuXian_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "20",
+            "y": "40"
+          },
+          "PreSize": {
+            "w": "106",
+            "h": "104"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/DeskTop/item-luxian-nor.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LuaTableView",
+        "attrs": {
+          "priority": "-1",
+          "id": "idBattleMenuView",
+          "direction": "0",
+          "cellTemplate": "UIBattleMenuCell",
+          "updateHandler": "Item_Update",
+          "cellTouchHandler": "Item_Touch",
+          "highlightHandler": "Item_Hightlight",
+          "visible": "true"
+        },
+        "props": {
+          "Anchor": {
+            "x": "1",
+            "y": "0"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "-540",
+            "y": "50"
+          },
+          "ViewSize": {
+            "w": "520",
+            "h": "46"
+          },
+          "CellSize": {
+            "w": "130",
+            "h": "46"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LuaTableView",
+        "attrs": {
+          "priority": "-1",
+          "id": "idBattleMenuViewEnemy",
+          "direction": "0",
+          "cellTemplate": "UIBattleMenuCell",
+          "updateHandler": "ItemEnemy_Update",
+          "cellTouchHandler": "Item_Touch",
+          "highlightHandler": "Item_Hightlight",
+          "visible": "true"
+        },
+        "props": {
+          "Anchor": {
+            "x": "1",
+            "y": "0"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "-540",
+            "y": "-10"
+          },
+          "ViewSize": {
+            "w": "520",
+            "h": "46"
+          },
+          "CellSize": {
+            "w": "130",
+            "h": "46"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

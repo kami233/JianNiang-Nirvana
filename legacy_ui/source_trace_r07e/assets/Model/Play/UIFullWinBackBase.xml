@@ -1,0 +1,36 @@
+<UI xmlns="http://tempuri.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://tempuri.org/
+C:\game\extensions\CCLReader\CCLReader.xsd">
+	<Node zOrder="-1">
+		<Content w="100%" h="100%"></Content>
+		<Childs>
+			<!--用于遮挡窗口所在位置的点击操作，不让穿透-->
+			<Layer passThrough="false" visible="true">
+				<Content w="100%" h="100%"></Content>
+				<Pos relative="Top" x="0" y="0"></Pos>
+				<Anchor x="0.5" y="1"></Anchor>
+				<Childs>
+					<Scale9Sprite visible="false">
+						<Frame file="Res/UIPlay/k-scale.png"></Frame>
+						<Content w="100%" h="100%"></Content>
+					</Scale9Sprite>
+				</Childs>
+			</Layer>
+
+			<Sprite id="idFullWinTitleBack">
+				<Pos relative="Top" x="0" y="0"></Pos>
+				<Anchor x="0.5" y="1"></Anchor>
+				<Frame file="Res/UIPlay/fenjie/fenjieding.png"></Frame>
+			</Sprite>
+			<LabelBMFont id="idFullWinTitle" fntFile="Res/UIFont/30haohan.fnt" text="" visible="true">
+				<Anchor x="0.5" y="0.5"></Anchor>
+				<Pos relative="Top" x="9" y="-35"></Pos>
+			</LabelBMFont>
+
+			<Button id="idWinClose"  touchHandler="idBack_OnTouch" visible="true">
+				<Pos relative="LeftTop" x="57" y="-40"></Pos>
+				<PreSize w="65" h="72"></PreSize>						
+				<Normal file="Res/UIPlay/btn-back.png"></Normal>
+			</Button>
+		</Childs>
+	</Node>
+</UI>

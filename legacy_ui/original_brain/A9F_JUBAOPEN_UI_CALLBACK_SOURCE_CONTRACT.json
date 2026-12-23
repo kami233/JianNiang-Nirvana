@@ -1,0 +1,157 @@
+{
+  "stage": "A9F_STAGE20",
+  "scope": "UIActiveGetGold/UpdateActiveGetGold + UpdateLeftTime + FormatTime only",
+  "source_owner": "assets/Model/Play/ActiveGetGold/SCActiveGetGold.lua",
+  "source_page_lua": "assets/Model/Play/ActiveGetGold/UIActiveGetGold.lua",
+  "source_xml": "assets/Model/Play/ActiveGetGold/UIActiveGetGold.xml",
+  "source_config": "assets/Model/Config/JuBaoPen.lua",
+  "source_getter": "assets/Model/Play/Master/SCBaseInfo.lua",
+  "source_hashes": {
+    "assets/Model/Play/ActiveGetGold/SCActiveGetGold.lua": "8A82688813A9716CC00E5390EA85EE78693D0276F26990ABFDD6AE0705CE1DC6",
+    "assets/Model/Play/ActiveGetGold/UIActiveGetGold.lua": "413D2E8CABD736ED2010793554A3A01EF27FF5F8A3AC888BBBFF95FF04676DFA",
+    "assets/Model/Play/ActiveGetGold/UIActiveGetGold.xml": "226961D2A525653604964839DA08E75FEFA6110094A5D6D62DA7E914F0B3C036",
+    "assets/Model/Config/JuBaoPen.lua": "C2437AF2B14F2CB271E453425F0D7D6ECAE7EC289266D07FC95A6828A6A4495B",
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D"
+  },
+  "a9e_event_ledger_sha256": "95711A64120E13775CFEFE6F9E1510D71F044BFB29DE8DB1C9F7F84D40D4FBD6",
+  "original_subscription_names": [
+    "Event_JuBaoPen_Changed",
+    "Event_Money_Changed",
+    "Event_Gold_Changed"
+  ],
+  "original_ui_local_scheduler": {
+    "callback": "UpdateLeftTime(dt)",
+    "interval_seconds": 1,
+    "godot_timer_connected": false
+  },
+  "source_ui_bind": "UIActiveGetGold",
+  "xml_required_ids": {
+    "idGoldGain": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FFCD93",
+        "fontSize": "24",
+        "id": "idGoldGain",
+        "text": "1000"
+      }
+    },
+    "idGoldCost": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FFFF00",
+        "fontSize": "24",
+        "id": "idGoldCost",
+        "text": "1000"
+      }
+    },
+    "idLeftTimes": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "00FF00",
+        "fontSize": "24",
+        "id": "idLeftTimes",
+        "text": "1000"
+      }
+    },
+    "idCountBack": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "00FF00",
+        "fontSize": "22",
+        "id": "idCountBack"
+      }
+    },
+    "idLeftTimesLB": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FE8A01",
+        "fontSize": "22",
+        "id": "idLeftTimesLB",
+        "text": "还可投入:"
+      }
+    },
+    "idGoldCostLB": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FE8A01",
+        "fontSize": "22",
+        "id": "idGoldCostLB",
+        "text": "本次投入："
+      }
+    },
+    "idNotify": {
+      "xml_element": "LabelTTF",
+      "xml_attributes": {
+        "color": "FF0000",
+        "fontSize": "24",
+        "id": "idNotify",
+        "text": "已全部投入",
+        "visible": "false"
+      }
+    },
+    "idExchange": {
+      "xml_element": "Button",
+      "xml_attributes": {
+        "id": "idExchange",
+        "touchHandler": "idExchange_OnTouch",
+        "visible": "true"
+      }
+    },
+    "idEnd": {
+      "xml_element": "Sprite",
+      "xml_attributes": {
+        "id": "idEnd"
+      }
+    }
+  },
+  "source_config_rows": [
+    {
+      "step_index": 1,
+      "cost": 88,
+      "gain": 138
+    },
+    {
+      "step_index": 2,
+      "cost": 288,
+      "gain": 388
+    },
+    {
+      "step_index": 3,
+      "cost": 2388,
+      "gain": 3008
+    },
+    {
+      "step_index": 4,
+      "cost": 9888,
+      "gain": 11958
+    },
+    {
+      "step_index": 5,
+      "cost": 17888,
+      "gain": 21668
+    }
+  ],
+  "source_read_model_fields": [
+    "m_ju_bao_pen_step",
+    "m_ju_bao_pen_seconds_left"
+  ],
+  "source_special_semantics": {
+    "on_loaded_starts_with_UpdateActiveGetGold": true,
+    "on_event_uses_current_model_state_not_payload": true,
+    "sold_out_uses_step_equals_config_length": true,
+    "expired_makes_exchange_visible_but_disabled": true,
+    "positive_time_does_not_reenable_exchange": true,
+    "positive_time_does_not_reset_red_countdown_color": true,
+    "no_real_CocosUI_or_payment_or_network": true
+  },
+  "production_boundary": {
+    "master_blocked": 14,
+    "real_player": false,
+    "real_UIActiveGetGold": false,
+    "a8v_timer_hook": false,
+    "ui_local_timer_hook": false,
+    "network_and_exchange": false,
+    "gm_or_save_writes": false,
+    "production_ready": false
+  }
+}

@@ -1,0 +1,650 @@
+{
+  "file": "assets/Model/Play/CountryWarSelectGQ/UICountryWarSelectGQCell.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell",
+      "id": "",
+      "tag": "TableViewCell",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 584.0,
+        "h": 129.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1009.0,
+        "w": 584.0,
+        "h": 129.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer",
+      "id": "idLayer",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 584.0,
+        "h": 129.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1009.0,
+        "w": 584.0,
+        "h": 129.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idBack",
+      "id": "idBack",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 589.0,
+        "h": 131.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -2.5,
+        "y": 1008.0,
+        "w": 589.0,
+        "h": 131.0
+      },
+      "asset": "Res/UICellBack/cellBack_Style1_nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idBackSel",
+      "id": "idBackSel",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 579.0,
+        "h": 121.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 2.5,
+        "y": 1013.0,
+        "w": 579.0,
+        "h": 121.0
+      },
+      "asset": "Res/UICellBack/cellBack_sel_hui.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Menu/MenuItem",
+      "id": "",
+      "tag": "MenuItem",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 64.0,
+        "y": 66.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 64.0,
+        "y": 1072.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idSprite",
+      "id": "idSprite",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 64.0,
+        "y": 66.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 64.0,
+        "y": 1072.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idName",
+      "id": "idName",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 130.0,
+        "y": 40.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 130.0,
+        "y": 1033.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -160.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 132.0,
+        "y": 1076.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF/LabelTTF#idLevel",
+      "id": "idLevel",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 62.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 194.0,
+        "y": 1076.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idCapLB",
+      "id": "idCapLB",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -160.0,
+        "y": -33.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 132.0,
+        "y": 1106.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idCapLB/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 62.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 30.0,
+        "h": 30.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 194.0,
+        "y": 1091.5,
+        "w": 30.0,
+        "h": 30.0
+      },
+      "asset": "Res/UIPlay/prop-ti.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idCapLB/LabelTTF#idCap",
+      "id": "idCap",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 95.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 227.0,
+        "y": 1106.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idStarBg1",
+      "id": "idStarBg1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 460.0,
+        "y": 108.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 32.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 445.5,
+        "y": 1014.0,
+        "w": 29.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIIcon/icon_starBg.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idStarBg2",
+      "id": "idStarBg2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 500.0,
+        "y": 108.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 32.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 485.5,
+        "y": 1014.0,
+        "w": 29.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIIcon/icon_starBg.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idStarBg3",
+      "id": "idStarBg3",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 540.0,
+        "y": 108.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 32.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 525.5,
+        "y": 1014.0,
+        "w": 29.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIIcon/icon_starBg.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idStarCon1",
+      "id": "idStarCon1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 460.0,
+        "y": 108.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 32.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 445.5,
+        "y": 1014.0,
+        "w": 29.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIIcon/icon_starCon.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idStarCon2",
+      "id": "idStarCon2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 500.0,
+        "y": 108.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 32.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 485.5,
+        "y": 1014.0,
+        "w": 29.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIIcon/icon_starCon.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idStarCon3",
+      "id": "idStarCon3",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 540.0,
+        "y": 108.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 32.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 525.5,
+        "y": 1014.0,
+        "w": 29.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIIcon/icon_starCon.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Button#idFight",
+      "id": "idFight",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 220.0,
+        "y": -20.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 114.0,
+        "h": 38.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 455.0,
+        "y": 1074.5,
+        "w": 114.0,
+        "h": 38.0
+      },
+      "asset": "Res/UIPlay/btn-2-nor.png",
+      "visible": "true",
+      "touchHandler": "idFight_OnTouch"
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 21,
+    "inferred_anchor_count": 14,
+    "unknown_size_count": 9,
+    "visual_node_count": 17,
+    "visual_unknown_size_count": 7,
+    "visual_unknown_size_ratio": 0.411765
+  }
+}

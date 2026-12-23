@@ -1,0 +1,230 @@
+{
+  "file": "assets/Model/Play/SellComfirm/UISellComfirmItemWin.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win",
+      "id": "",
+      "tag": "Win",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 94.0,
+        "h": 94.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1044.0,
+        "w": 94.0,
+        "h": 94.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 94.0,
+        "h": 94.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -47.0,
+        "y": 1091.0,
+        "w": 94.0,
+        "h": 94.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Menu/MenuItem#idItemSprite",
+      "id": "idItemSprite",
+      "tag": "MenuItem",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Menu/MenuItemImage#idCloseSprite",
+      "id": "idCloseSprite",
+      "tag": "MenuItemImage",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 18.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 110.0,
+        "h": 110.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -29.0,
+        "y": 981.0,
+        "w": 110.0,
+        "h": 110.0
+      },
+      "asset": "Res/UIPlay/btn-cancelsell.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/LabelTTF#idCount",
+      "id": "idCount",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 20.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 114.0,
+        "y": 1091.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/LabelBMFont#idLevel",
+      "id": "idLevel",
+      "tag": "LabelBMFont",
+      "depth": 2,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 47.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 7,
+    "inferred_anchor_count": 5,
+    "unknown_size_count": 4,
+    "visual_node_count": 3,
+    "visual_unknown_size_count": 3,
+    "visual_unknown_size_ratio": 1.0
+  }
+}

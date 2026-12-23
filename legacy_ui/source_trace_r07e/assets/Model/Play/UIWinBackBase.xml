@@ -1,0 +1,79 @@
+<UI xmlns="http://tempuri.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://tempuri.org/
+C:\game\extensions\CCLReader\CCLReader.xsd">
+	<Node zOrder="-1">
+		<Content w="100%" h="100%"></Content>
+		<Childs>
+			<!-- <LayerColor opacity="153" color="000000" ignoreAnchor="false">
+				<Anchor x="0.5" y="0.5"/>
+				<Content w="1920" h="3000"/>
+			</LayerColor> -->
+
+			<Layer passThrough="false" visible="true"><!--用于遮挡窗口标题所在位置的点击操作，不让穿透-->
+				<Content w="100%" h="100%"></Content>
+				<Pos relative="LeftBottom" x="0" y="0"></Pos>
+				<Anchor x="0" y="0"></Anchor>
+				<Childs>
+					<Scale9Sprite visible="false">
+						<Frame file="Res/UIPlay/k-scale.png"></Frame>
+						<Content w="100%" h="100%"></Content>
+					</Scale9Sprite>
+				</Childs>
+			</Layer>
+			<Layer passThrough="false" visible="true"><!--用于遮挡窗口标题所在位置的点击操作，不让穿透-->
+				<Content w="100%" h="70"></Content>
+				<Pos relative="LeftTop" x="0" y="60"></Pos>
+				<Anchor x="0" y="1"></Anchor>
+				<Childs>
+					<Scale9Sprite visible="false">
+						<Frame file="Res/UIPlay/k-scale.png"></Frame>
+						<Content w="100%" h="100%"></Content>
+					</Scale9Sprite>
+				</Childs>
+			</Layer>
+			<Scale9Sprite id="idMidSprite">
+				<Frame file="Res/UIPlay/beijing-mid.png"></Frame>
+				<Anchor x="0.5" y="1"></Anchor>
+				<Pos relative="Top" x="0" y="0"></Pos>
+				<Content w="640" h="100%"></Content>				
+			</Scale9Sprite>
+			<!-- <Sprite id="idTopSprite" visible="false">
+				<Anchor x="0.5" y="0"></Anchor>
+				<Pos relative="Top" x="0" y="0"></Pos>
+				<Frame file="Res/UIPlay/beijing-top.png"></Frame>
+				<Childs>
+					<Sprite zOrder="1">
+						<Pos relative="Top" x="-302" y="-78"></Pos>
+						<Frame file="Res/UIPlay/beijing-ornamental.png"></Frame>
+					</Sprite>
+					<Sprite zOrder="1">
+						<Pos relative="Top" x="302" y="-78"></Pos>
+						<Frame file="Res/UIPlay/beijing-ornamental.png"></Frame>
+					</Sprite>
+				</Childs>
+			</Sprite> -->
+			<Scale9Sprite id="idTitleSprite">
+				<Pos relative="Top" x="0" y="59"></Pos>
+				<Anchor x="0.5" y="1"></Anchor>
+				<Frame file="Res/UIPlay/beijing-title.png"/>
+			</Scale9Sprite>
+
+			<Sprite>
+				<!-- 上面的高架条 -->
+				<Pos relative="Top" x="0" y="-12"></Pos>
+				<Frame file="Res/UIDec/zs_diaojia.png"/>
+			</Sprite>
+			<!-- 下面的条 -->
+			<!-- <Sprite>
+				<Pos relative="Bottom" x="0" y="0"></Pos>
+				<Anchor x="0.5" y="0"/>
+				<Frame file="Res/UIDec/zs_tiao.png"/>
+			</Sprite> -->
+
+			<Button id="idWinClose"  touchHandler="idBack_OnTouch" visible="true">
+				<Pos relative="Top" x="-265" y="30"></Pos>
+				<PreSize w="65" h="72"></PreSize>						
+				<Normal file="Res/UIPlay/btn-back.png"></Normal>
+			</Button>
+		</Childs>
+	</Node>
+</UI>

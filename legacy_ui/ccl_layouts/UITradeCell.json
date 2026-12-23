@@ -1,0 +1,806 @@
+{
+  "source": "Model/Play/Trade/UITradeCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UITradeCell",
+      "tapHandler": "UIItemBase_OnTap"
+    },
+    "props": {
+      "Content": {
+        "w": "666",
+        "h": "110"
+      }
+    },
+    "children": [
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idLayer"
+        },
+        "props": {
+          "Content": {
+            "w": "666",
+            "h": "108"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": [
+          {
+            "tag": "Menu",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite1"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "95",
+                    "y": "62"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite2"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "255",
+                    "y": "62"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite3"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "415",
+                    "y": "62"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite4"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "95",
+                    "y": "-95"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite5"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "255",
+                    "y": "-95"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite6"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "415",
+                    "y": "-95"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite7"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "95",
+                    "y": "-249"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite8"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "255",
+                    "y": "-249"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItem",
+                "attrs": {
+                  "bind": "UIBigTradeBase",
+                  "tapHandler": "UIItemBase_OnTap",
+                  "id": "idSprite9"
+                },
+                "props": {
+                  "Content": {
+                    "w": "110",
+                    "h": "110"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "415",
+                    "y": "-249"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idHeadImage"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idColor",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idName",
+                      "fontSize": "24",
+                      "color": "4b2306"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "-74"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

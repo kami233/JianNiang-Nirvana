@@ -1,0 +1,191 @@
+{
+  "source": "Model/Play/DonateTabs/UIDonateTabs.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIDonateTabs",
+      "passThrough": "false",
+      "touchEnabled": "true"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "110"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-400"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idDescView"
+        },
+        "props": {},
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idName",
+          "text": "舰娘名字",
+          "fontSize": "30",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-58"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Menu",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "90",
+            "y": "97"
+          }
+        },
+        "children": [
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage1",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage1_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "93",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "fntFile": "Res/UIFont/30haohan.fnt",
+                  "text": "捐钻石"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage2",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage2_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "243",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "fntFile": "Res/UIFont/30haohan.fnt",
+                  "text": "捐舰娘"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage3",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage3_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "392",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "fntFile": "Res/UIFont/30haohan.fnt",
+                  "text": "捐装备"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idClose",
+          "touchHandler": "idClose_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "-270",
+            "y": "105"
+          },
+          "PreSize": {
+            "w": "120",
+            "h": "60"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-back.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-back.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/btn-back.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

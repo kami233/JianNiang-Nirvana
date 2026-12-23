@@ -1,0 +1,1430 @@
+{
+  "file": "assets/Model/Play/DailyTask/UIDailyTask.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 83.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 792.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 263.0,
+        "w": 640.0,
+        "h": 792.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1055.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/LabelBMFont#idTitleLab",
+      "id": "idTitleLab",
+      "tag": "LabelBMFont",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1055.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idTaskNode",
+      "id": "idTaskNode",
+      "tag": "Node",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 344.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 434.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 277.0,
+        "w": 640.0,
+        "h": 434.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idTaskNode/Sprite#idSortTitle",
+      "id": "idSortTitle",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -32.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 581.0,
+        "h": 45.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 29.5,
+        "y": 286.5,
+        "w": 581.0,
+        "h": 45.0
+      },
+      "asset": "Res/UIPlay/shibiaoti_blue.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idTaskNode/Sprite#idSortTitle/LabelTTF#idDailyTaskLab",
+      "id": "idDailyTaskLab",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 116.2,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 145.7,
+        "y": 309.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idTaskNode/Sprite#idSortTitle/LabelTTF#idProgressLab",
+      "id": "idProgressLab",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 336.98,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 366.48,
+        "y": 309.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idTaskNode/Sprite#idSortTitle/LabelTTF#idCountLab",
+      "id": "idCountLab",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 458.99,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 488.49,
+        "y": 309.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idTaskNode/ScrollView#idView",
+      "id": "idView",
+      "tag": "ScrollView",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 30.0,
+        "y": 4.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 370.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 30.0,
+        "y": 337.0,
+        "w": 640.0,
+        "h": 370.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idTaskNode/ScrollView#idView/LuaTableView#idChildView",
+      "id": "idChildView",
+      "tag": "LuaTableView",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 30.0,
+        "y": 707.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode",
+      "id": "idPrizeNode",
+      "tag": "Node",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 164.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 170.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 721.0,
+        "w": 640.0,
+        "h": 170.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 26.0,
+        "y": -234.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 590.0,
+        "h": 322.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -269.0,
+        "y": 879.0,
+        "w": 590.0,
+        "h": 322.0
+      },
+      "asset": "Res/UIPlay/k-scale5.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -38.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 200.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -320.0,
+        "y": 829.0,
+        "w": 640.0,
+        "h": 200.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Menu/MenuItem#idPrize1",
+      "id": "idPrize1",
+      "tag": "MenuItem",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -192.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -192.0,
+        "y": 929.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Menu/MenuItem#idPrize2",
+      "id": "idPrize2",
+      "tag": "MenuItem",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -64.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -64.0,
+        "y": 929.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Menu/MenuItem#idPrize3",
+      "id": "idPrize3",
+      "tag": "MenuItem",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 64.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 64.0,
+        "y": 929.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Menu/MenuItem#idPrize4",
+      "id": "idPrize4",
+      "tag": "MenuItem",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 192.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 192.0,
+        "y": 929.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -26.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 581.0,
+        "h": 45.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 29.5,
+        "y": 724.5,
+        "w": 581.0,
+        "h": 45.0
+      },
+      "asset": "Res/UIPlay/shibiaoti_blue.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 170.0,
+        "y": -26.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 167.0,
+        "h": 46.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 86.5,
+        "y": 724.0,
+        "w": 167.0,
+        "h": 46.0
+      },
+      "asset": "Res/UIPlay/DailyTask/dayRewd.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/LabelTTF#idTodayCountLab",
+      "id": "idTodayCountLab",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 480.0,
+        "y": 146.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 480.0,
+        "y": 745.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/LabelTTF#idTodayCountLab/LabelTTF#idDayScore",
+      "id": "idDayScore",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 140.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 620.0,
+        "y": 745.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -6.0,
+        "y": -150.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 170.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 314.0,
+        "y": 786.0,
+        "w": 640.0,
+        "h": 170.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": -192.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 32.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 96.5,
+        "y": 855.0,
+        "w": 51.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIPlay/di2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node/Scale9Sprite/LabelBMFont#idDayVal1",
+      "id": "idDayVal1",
+      "tag": "LabelBMFont",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -12.0,
+        "y": 1.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 110.0,
+        "y": 870.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": -64.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 32.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 224.5,
+        "y": 855.0,
+        "w": 51.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIPlay/di2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node/Scale9Sprite/LabelBMFont#idDayVal2",
+      "id": "idDayVal2",
+      "tag": "LabelBMFont",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -12.0,
+        "y": 1.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 238.0,
+        "y": 870.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 64.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 32.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 352.5,
+        "y": 855.0,
+        "w": 51.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIPlay/di2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node/Scale9Sprite/LabelBMFont#idDayVal3",
+      "id": "idDayVal3",
+      "tag": "LabelBMFont",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -12.0,
+        "y": 1.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 366.0,
+        "y": 870.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 192.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 32.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 480.5,
+        "y": 855.0,
+        "w": 51.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIPlay/di2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idPrizeNode/Node/Scale9Sprite/LabelBMFont#idDayVal4",
+      "id": "idDayVal4",
+      "tag": "LabelBMFont",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -12.0,
+        "y": 1.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 494.0,
+        "y": 870.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode",
+      "id": "idWeekPrizeNode",
+      "tag": "Node",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 170.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 882.0,
+        "w": 640.0,
+        "h": 170.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -35.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 200.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -320.0,
+        "y": 987.0,
+        "w": 640.0,
+        "h": 200.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Menu/MenuItem#idWeekPrize1",
+      "id": "idWeekPrize1",
+      "tag": "MenuItem",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -128.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -128.0,
+        "y": 1087.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Menu/MenuItem#idWeekPrize2",
+      "id": "idWeekPrize2",
+      "tag": "MenuItem",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1087.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Menu/MenuItem#idWeekPrize3",
+      "id": "idWeekPrize3",
+      "tag": "MenuItem",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 128.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 128.0,
+        "y": 1087.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -6.0,
+        "y": -148.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 170.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 314.0,
+        "y": 945.0,
+        "w": 640.0,
+        "h": 170.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": -128.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 32.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 160.5,
+        "y": 1014.0,
+        "w": 51.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIPlay/di2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Node/Scale9Sprite/LabelBMFont#idWeekVal1",
+      "id": "idWeekVal1",
+      "tag": "LabelBMFont",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -19.0,
+        "y": 1.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 167.0,
+        "y": 1029.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 32.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 288.5,
+        "y": 1014.0,
+        "w": 51.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIPlay/di2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Node/Scale9Sprite/LabelBMFont#idWeekVal2",
+      "id": "idWeekVal2",
+      "tag": "LabelBMFont",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -19.0,
+        "y": 1.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 295.0,
+        "y": 1029.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 128.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 32.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 416.5,
+        "y": 1014.0,
+        "w": 51.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIPlay/di2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Node/Scale9Sprite/LabelBMFont#idWeekVal3",
+      "id": "idWeekVal3",
+      "tag": "LabelBMFont",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -19.0,
+        "y": 1.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 423.0,
+        "y": 1029.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -26.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 581.0,
+        "h": 45.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 29.5,
+        "y": 885.5,
+        "w": 581.0,
+        "h": 45.0
+      },
+      "asset": "Res/UIPlay/shibiaoti_blue.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 170.0,
+        "y": -26.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 167.0,
+        "h": 46.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 86.5,
+        "y": 885.0,
+        "w": 167.0,
+        "h": 46.0
+      },
+      "asset": "Res/UIPlay/DailyTask/weakRewd.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/LabelTTF#idWeekCountLab",
+      "id": "idWeekCountLab",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 480.0,
+        "y": 144.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 480.0,
+        "y": 908.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node#idWeekPrizeNode/LabelTTF#idWeekCountLab/LabelTTF#idWeekScore",
+      "id": "idWeekScore",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 140.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 620.0,
+        "y": 908.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 47,
+    "inferred_anchor_count": 36,
+    "unknown_size_count": 25,
+    "visual_node_count": 35,
+    "visual_unknown_size_count": 22,
+    "visual_unknown_size_ratio": 0.628571
+  }
+}

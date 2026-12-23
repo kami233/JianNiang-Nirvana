@@ -1,0 +1,800 @@
+{
+  "file": "assets/Model/Play/SellScreening/UISellScreening.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -320.0,
+        "y": 569.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": "Res/UIPlay/screencover.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer",
+      "id": "idLayer",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -268.5,
+        "y": -200.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 537.0,
+        "h": 400.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 51.5,
+        "y": 369.0,
+        "w": 537.0,
+        "h": 400.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 537.0,
+        "h": 400.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -217.0,
+        "y": 569.0,
+        "w": 537.0,
+        "h": 400.0
+      },
+      "asset": "Res/UIPlay/kb-scale.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 220.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 316.0,
+        "h": 55.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 162.0,
+        "y": 321.5,
+        "w": 316.0,
+        "h": 55.0
+      },
+      "asset": "Res/UIPlay/EquipList/biaotidikuang.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Sprite/LabelBMFont",
+      "id": "",
+      "tag": "LabelBMFont",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 349.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Button#idYiXing",
+      "id": "idYiXing",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 135.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 244.0,
+        "h": 51.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 198.0,
+        "y": 408.5,
+        "w": 244.0,
+        "h": 51.0
+      },
+      "asset": "Res/UIPlay/EquipList/btn_xingji_nor_bai.png",
+      "visible": "true",
+      "touchHandler": "idYiXing_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Scale9Sprite#idYiXingSel",
+      "id": "idYiXingSel",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -43.0,
+        "y": 133.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 245.0,
+        "h": 44.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 154.5,
+        "y": 414.0,
+        "w": 245.0,
+        "h": 44.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Scale9Sprite#idYiXingSel/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 70.0,
+        "y": 20.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 41.0,
+        "h": 40.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 204.0,
+        "y": 418.0,
+        "w": 41.0,
+        "h": 40.0
+      },
+      "asset": "Res/UIPlay/CardList/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/LabelTTF#idYiXingTxt",
+      "id": "idYiXingTxt",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 100.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 469.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Button#idErXing",
+      "id": "idErXing",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 244.0,
+        "h": 51.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 198.0,
+        "y": 493.5,
+        "w": 244.0,
+        "h": 51.0
+      },
+      "asset": "Res/UIPlay/EquipList/btn_xingji_nor_lv.png",
+      "visible": "true",
+      "touchHandler": "idErXing_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Scale9Sprite#idErXingSel",
+      "id": "idErXingSel",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -43.0,
+        "y": 48.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 245.0,
+        "h": 44.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 154.5,
+        "y": 499.0,
+        "w": 245.0,
+        "h": 44.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Scale9Sprite#idErXingSel/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 70.0,
+        "y": 20.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 41.0,
+        "h": 40.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 204.0,
+        "y": 503.0,
+        "w": 41.0,
+        "h": 40.0
+      },
+      "asset": "Res/UIPlay/CardList/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/LabelTTF#idErXingTxt",
+      "id": "idErXingTxt",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 35.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 534.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Button#idSanXing",
+      "id": "idSanXing",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -35.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 244.0,
+        "h": 51.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 198.0,
+        "y": 578.5,
+        "w": 244.0,
+        "h": 51.0
+      },
+      "asset": "Res/UIPlay/EquipList/btn_xingji_nor_lan.png",
+      "visible": "true",
+      "touchHandler": "idSanXing_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Scale9Sprite#idSanXingSel",
+      "id": "idSanXingSel",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -43.0,
+        "y": -37.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 245.0,
+        "h": 44.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 154.5,
+        "y": 584.0,
+        "w": 245.0,
+        "h": 44.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Scale9Sprite#idSanXingSel/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 70.0,
+        "y": 20.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 41.0,
+        "h": 40.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 204.0,
+        "y": 588.0,
+        "w": 41.0,
+        "h": 40.0
+      },
+      "asset": "Res/UIPlay/CardList/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/LabelTTF#idSanXingTxt",
+      "id": "idSanXingTxt",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -30.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 599.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -95.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 664.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 38.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 448.0,
+        "h": 57.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 96.0,
+        "y": 702.5,
+        "w": 448.0,
+        "h": 57.0
+      },
+      "asset": "Res/UIPlay/kb-scale_zs.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Button#idXuanZeQB",
+      "id": "idXuanZeQB",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -95.0,
+        "y": -162.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 174.0,
+        "h": 68.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 138.0,
+        "y": 697.0,
+        "w": 174.0,
+        "h": 68.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "true",
+      "touchHandler": "idXuanZeQB_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/LabelBMFont",
+      "id": "",
+      "tag": "LabelBMFont",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -95.0,
+        "y": -162.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 225.0,
+        "y": 731.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Button#idQueRen",
+      "id": "idQueRen",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 95.0,
+        "y": -162.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 174.0,
+        "h": 68.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 328.0,
+        "y": 697.0,
+        "w": 174.0,
+        "h": 68.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "true",
+      "touchHandler": "idQueRen_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/LabelBMFont",
+      "id": "",
+      "tag": "LabelBMFont",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 95.0,
+        "y": -162.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 415.0,
+        "y": 731.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idLayer/Button#idClose",
+      "id": "idClose",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 218.5,
+        "y": 190.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 75.0,
+        "h": 77.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 501.0,
+        "y": 340.5,
+        "w": 75.0,
+        "h": 77.0
+      },
+      "asset": "Res/UIPlay/btn-closedlg.png",
+      "visible": "true",
+      "touchHandler": "idClose_OnTouch"
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 26,
+    "inferred_anchor_count": 20,
+    "unknown_size_count": 8,
+    "visual_node_count": 23,
+    "visual_unknown_size_count": 7,
+    "visual_unknown_size_ratio": 0.304348
+  }
+}

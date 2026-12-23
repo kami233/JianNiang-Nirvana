@@ -1,0 +1,102 @@
+{
+  "stage": "R0.10A8V",
+  "mode": "ISOLATED_ACTIVATE_DEACTIVATE_SCHEDULER_AND_NOTIFICATION_SOURCE_FENCE",
+  "source_root": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign",
+  "source_sha256": {
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+    "assets/Model/Base/SCBase.lua": "BE3A46E5E07080350701181898CAC0E1CADB292CF84BADD1D22E5FFF9D85297C",
+    "assets/Model/Base/NTBase.lua": "D89F2F7CB9CC1C0B47A38F677CC9D95F06F1C7C78690525848B4F552FF00BF9E",
+    "assets/Model/Play/Master/NTEnterResetPointNotify.lua": "EC7B50FEC41019D3C101B994A27B823B030859B826246F34ED7A4CB19FA6B8DD"
+  },
+  "original_methods": {
+    "OnActivate": {
+      "start": 83,
+      "end": 89,
+      "source": "function OnActivate(self)\n\tReceiveEnterResetPointNotify(self)\n\t_G.GBaseInfo = self\n\tm_data= Model.DBLogin.s_instance\n\tlocal scheduler = CCDirector:sharedDirector():getScheduler()\n\tself.m_timerEntry = scheduler:scheduleScriptFunc(function(dt) self:UpdateTimer(dt) end, 1, false)\nend"
+    },
+    "OnDeactivate": {
+      "start": 90,
+      "end": 95,
+      "source": "function OnDeactivate(self)\n\tGMaster:RemoveListener(\"Event_ResetPoint_Enter\",self.m_handlerEvent1)\n\tlocal scheduler = CCDirector:sharedDirector():getScheduler()\n\tscheduler:unscheduleScriptEntry(self.m_timerEntry)\n\t--_G.GBaseInfo = nil\nend"
+    },
+    "UpdateTimer": {
+      "start": 113,
+      "end": 204,
+      "source": "function UpdateTimer(self)\n\tif self.m_info then\n\t\tif self.m_info.m_level2_roll_card_cd and self.m_info.m_level2_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level2_roll_card_cd = self.m_info.m_level2_roll_card_cd - 1\n\t\t\tif self.m_info.m_level2_roll_card_cd == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_level3_roll_card_cd and self.m_info.m_level3_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level3_roll_card_cd = self.m_info.m_level3_roll_card_cd - 1\n\t\t\tif self.m_info.m_level3_roll_card_cd == 0 then\t\t\t\t\t\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_timed_shop_seconds_left and self.m_info.m_timed_shop_seconds_left > 0 then\n\t\t\tself.m_info.m_timed_shop_seconds_left = self.m_info.m_timed_shop_seconds_left - 1\n\t\t\tif self.m_info.m_timed_shop_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_TimedShop_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_ju_bao_pen_seconds_left and self.m_info.m_ju_bao_pen_seconds_left > 0 then\n\t\t\tself.m_info.m_ju_bao_pen_seconds_left = self.m_info.m_ju_bao_pen_seconds_left - 1\n\t\t\tif self.m_info.m_ju_bao_pen_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_JuBaoPen_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_charge_ranking_list_seconds_left and self.m_info.m_charge_ranking_list_seconds_left > 0 then\n\t\t\tself.m_info.m_charge_ranking_list_seconds_left = self.m_info.m_charge_ranking_list_seconds_left - 1\n\t\t\tif self.m_info.m_charge_ranking_list_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_RankingCharge_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pve_restore_seconds_left and self.m_info.m_camp_war_pve_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = self.m_info.m_camp_war_pve_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pve_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVEPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVEPoints() < GBaseInfo:GetCampWarMaxPVEPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = GBaseInfo:GetCampWarMaxPVERestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left and self.m_info.m_camp_war_pvp_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = self.m_info.m_camp_war_pvp_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVPPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVPPoints() < GBaseInfo:GetCampWarMaxPVPPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = GBaseInfo:GetCampWarMaxPVPRestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\n\t\tif self.m_rob_times_restore_left ~= nil then\n\n\t\t\tif self.m_rob_times_restore_left > 0  then\n\t\t\t\tself.m_rob_times_restore_left = self.m_rob_times_restore_left - 1;\n\t\t\telse\n\t\t\t\tself.m_rob_times_restore_left = LUEDUO_LEFTTIME;\t--恢复\n\t\t\t\tself.m_rob_times = self.m_rob_times + 1;\n\t\t\tend\n\n\t\t\tif self.m_rob_times >= LUEDUO_COUNT then\n\t\t\t\tself.m_rob_times = LUEDUO_COUNT;\n\t\t\t\tself.m_rob_times_restore_left = 0;\n\t\t\tend\n\n\t\t\tself:DispatchEvent(\"Event_PlunderTimes_Changed\")\n\t\tend\n\t\t\n\t\t\n\t\tif self.m_info.m_onlineTime then\n\t\t\tself.m_info.m_onlineTime = self.m_info.m_onlineTime + 1\n\t\t\tlocal flag = math.mod(self.m_info.m_onlineTime,15*60)\n\t\t\tif flag == 0 then\n\t\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\t\tShowAntiAddiction()\n\t\t\t\tend\n\t\t\tend\n\t\telse\n\t\t\tself.m_info.m_onlineTime = 0\n\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\tlocal str = \"由于你是未成年人，将被纳入防沉迷系统，请合理安排游戏时间。\"\n\t\t\t\tModel.Play.Chat.UIChat.AddMessage(str,\"world\",\"系统\",GBaseInfo:GetServerOsTime())\n\t\t\tend\n\t\tend\n\tend\nend"
+    },
+    "ReceiveEnterResetPointNotify": {
+      "start": 1049,
+      "end": 1053,
+      "source": "function ReceiveEnterResetPointNotify(self)\n\tlocal nt = Model.Play.Master.NTEnterResetPointNotify:Create()\n\tnt.m_handlerRet = function (tnt) self:OnEnterResetPointNotify(tnt) end\n\tself:StartReceive(\"NTEnterResetPointNotify\",nt,\"Main\")\nend"
+    },
+    "OnEnterResetPointNotify": {
+      "start": 1054,
+      "end": 1062,
+      "source": "function OnEnterResetPointNotify(self,nt)\n\tlocal tab = {};\n\tGForm:OnFormComfirm(6,tab)\n\tGForm:OnFormComfirm(7,tab)\n\tDailyReset(self)\n\tself:DispatchEvent(\"Event_ResetPoint_Enter\")\nend\n\n---------------------探索相关"
+    }
+  },
+  "base_methods": {
+    "OnDeactivate": {
+      "start": 28,
+      "end": 39,
+      "source": "function\tOnDeactivate(self)--默认删除模块时移除\n   \tself:StopAllCoroutines();\n    self:StopAllSessions();\n    self:StopAllReceives();\n\t\tif self.m_ui then\n\t\t\tself.m_ui:StopAllCoroutines();\n\t\t\tif self.m_ui.OnDeactivate then\n\t\t\t\tself.m_ui:OnDeactivate();\n\t\t\tend\n\t\tend\nend\n\t"
+    },
+    "StartReceive": {
+      "start": 40,
+      "end": 59,
+      "source": "function StartReceive(self,name,nt,conName)\t\n\tconName = conName or self.DEFAULT_CONNECTION_NAME;\n\t\n\tlocal receives = self.m_receives;\n\tif not receives then\n\t\treceives = {}\n\t\tself.m_receives = receives;\n\tend\n\t\n\tif receives[name] then\n\t\tTools.LogInfo(\"SCBase:StartReceive \"..name..\" has a old Receive not Stop\");\n\t\tself:StopReceive(name)\n\tend\n\t\n\tnt:Start(conName) \n\t\n\treceives[name] = nt;\n\t\n\treturn true;\nend"
+    },
+    "StopReceive": {
+      "start": 60,
+      "end": 74,
+      "source": "function StopReceive(self,name)\t\n\tlocal receives = self.m_receives;\n\tif not receives then\n\t\treturn ;\n\tend\n\t\n\tlocal nt = receives[name];\n\tif not nt then\n\t\treturn ;\n\tend\n\n\treceives[name] = nil;\n\tnt:Stop();\nend\n"
+    },
+    "StopAllReceives": {
+      "start": 75,
+      "end": 87,
+      "source": "function StopAllReceives(self)\n\tlocal receives = self.m_receives;\n\tif not receives then\n\t\treturn ;\n\tend\n\t\n\tfor _,nt in pairs(receives) do\n\t\tnt:Stop();--此行出错可能是由于scrollview.type没设置\n\tend\n\t\n\tself.m_receives = nil;\nend\n--\t开始一个网络会话,成功返回true"
+    }
+  },
+  "notification": {
+    "name": "NTEnterResetPointNotify",
+    "channel": "Main",
+    "code": 9002014,
+    "source_class": "Model.Play.Master.NTEnterResetPointNotify"
+  },
+  "activation_source_order": [
+    "ReceiveEnterResetPointNotify",
+    "_G.GBaseInfo=self",
+    "m_data=Model.DBLogin.s_instance",
+    "scheduleScriptFunc(UpdateTimer, 1, false)"
+  ],
+  "deactivation_source_order": [
+    "GMaster:RemoveListener(Event_ResetPoint_Enter,self.m_handlerEvent1)",
+    "scheduler:unscheduleScriptEntry(self.m_timerEntry)"
+  ],
+  "unresolved_source_ownership": {
+    "scbaseinfo_ondeactivate_does_not_call_base": true,
+    "scbaseinfo_ondeactivate_does_not_stop_receives": true,
+    "handler_event1_assignment_absent_in_file": true,
+    "global_GBaseInfo_cleanup_commented_out": true,
+    "notification_callback_calls_GForm_and_DailyReset_not_ported": true,
+    "UpdateTimer_mutating_branches_unported": true
+  },
+  "timer": {
+    "interval_seconds": 1,
+    "repeat": true,
+    "original_source_lines": [
+      113,
+      204
+    ],
+    "no_player_mutation_without_full_port": true
+  },
+  "boundary": {
+    "is_test_adapter": true,
+    "no_main_patch": true,
+    "no_GM_save_player": true,
+    "no_real_network_receive": true,
+    "no_original_daily_reset": true,
+    "no_original_timer_mutation": true,
+    "A8R_master_blocked_14": true
+  }
+}

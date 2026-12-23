@@ -1,0 +1,216 @@
+{
+  "version": "A8Z_STAGE14",
+  "mode": "SOURCE_ORDERED_ISOLATED_FULL_TICK_REHEARSAL_NOT_LIVE",
+  "original_root": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign",
+  "source_file": "assets/Model/Play/Master/SCBaseInfo.lua",
+  "source_file_sha256": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+  "original_update_timer": {
+    "start": 113,
+    "end": 204,
+    "text": "function UpdateTimer(self)\n\tif self.m_info then\n\t\tif self.m_info.m_level2_roll_card_cd and self.m_info.m_level2_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level2_roll_card_cd = self.m_info.m_level2_roll_card_cd - 1\n\t\t\tif self.m_info.m_level2_roll_card_cd == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_level3_roll_card_cd and self.m_info.m_level3_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level3_roll_card_cd = self.m_info.m_level3_roll_card_cd - 1\n\t\t\tif self.m_info.m_level3_roll_card_cd == 0 then\t\t\t\t\t\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_timed_shop_seconds_left and self.m_info.m_timed_shop_seconds_left > 0 then\n\t\t\tself.m_info.m_timed_shop_seconds_left = self.m_info.m_timed_shop_seconds_left - 1\n\t\t\tif self.m_info.m_timed_shop_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_TimedShop_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_ju_bao_pen_seconds_left and self.m_info.m_ju_bao_pen_seconds_left > 0 then\n\t\t\tself.m_info.m_ju_bao_pen_seconds_left = self.m_info.m_ju_bao_pen_seconds_left - 1\n\t\t\tif self.m_info.m_ju_bao_pen_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_JuBaoPen_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_charge_ranking_list_seconds_left and self.m_info.m_charge_ranking_list_seconds_left > 0 then\n\t\t\tself.m_info.m_charge_ranking_list_seconds_left = self.m_info.m_charge_ranking_list_seconds_left - 1\n\t\t\tif self.m_info.m_charge_ranking_list_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_RankingCharge_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pve_restore_seconds_left and self.m_info.m_camp_war_pve_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = self.m_info.m_camp_war_pve_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pve_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVEPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVEPoints() < GBaseInfo:GetCampWarMaxPVEPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = GBaseInfo:GetCampWarMaxPVERestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left and self.m_info.m_camp_war_pvp_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = self.m_info.m_camp_war_pvp_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVPPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVPPoints() < GBaseInfo:GetCampWarMaxPVPPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = GBaseInfo:GetCampWarMaxPVPRestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\n\t\tif self.m_rob_times_restore_left ~= nil then\n\n\t\t\tif self.m_rob_times_restore_left > 0  then\n\t\t\t\tself.m_rob_times_restore_left = self.m_rob_times_restore_left - 1;\n\t\t\telse\n\t\t\t\tself.m_rob_times_restore_left = LUEDUO_LEFTTIME;\t--恢复\n\t\t\t\tself.m_rob_times = self.m_rob_times + 1;\n\t\t\tend\n\n\t\t\tif self.m_rob_times >= LUEDUO_COUNT then\n\t\t\t\tself.m_rob_times = LUEDUO_COUNT;\n\t\t\t\tself.m_rob_times_restore_left = 0;\n\t\t\tend\n\n\t\t\tself:DispatchEvent(\"Event_PlunderTimes_Changed\")\n\t\tend\n\t\t\n\t\t\n\t\tif self.m_info.m_onlineTime then\n\t\t\tself.m_info.m_onlineTime = self.m_info.m_onlineTime + 1\n\t\t\tlocal flag = math.mod(self.m_info.m_onlineTime,15*60)\n\t\t\tif flag == 0 then\n\t\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\t\tShowAntiAddiction()\n\t\t\t\tend\n\t\t\tend\n\t\telse\n\t\t\tself.m_info.m_onlineTime = 0\n\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\tlocal str = \"由于你是未成年人，将被纳入防沉迷系统，请合理安排游戏时间。\"\n\t\t\t\tModel.Play.Chat.UIChat.AddMessage(str,\"world\",\"系统\",GBaseInfo:GetServerOsTime())\n\t\t\tend\n\t\tend\n\tend\nend",
+    "sha256": "F470912D1FD3216EA35B90876453D53D8A1395A1F854504B2C9ED9EB74083DAB"
+  },
+  "source_order": [
+    "roll_level2",
+    "roll_level3",
+    "timed_shop",
+    "ju_bao_pen",
+    "charge_ranking",
+    "camp_war_pve",
+    "camp_war_pvp",
+    "plunder",
+    "online_time"
+  ],
+  "countdowns": [
+    {
+      "field": "m_level2_roll_card_cd",
+      "zero_event": "Event_CardRoll_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    },
+    {
+      "field": "m_level3_roll_card_cd",
+      "zero_event": "Event_CardRoll_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    },
+    {
+      "field": "m_timed_shop_seconds_left",
+      "zero_event": "Event_TimedShop_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    },
+    {
+      "field": "m_ju_bao_pen_seconds_left",
+      "zero_event": "Event_JuBaoPen_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    },
+    {
+      "field": "m_charge_ranking_list_seconds_left",
+      "zero_event": "Event_RankingCharge_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    }
+  ],
+  "cross_model_constants": {
+    "LUEDUO_COUNT": 25,
+    "LUEDUO_LEFTTIME": 600,
+    "CAMP_PVE_MAX_DISPLAY": 5,
+    "CAMP_PVP_MAX_DISPLAY": 10,
+    "CAMP_SETTER_POSITIVE_CAP": 10,
+    "CAMP_RESTORE_SECONDS": 1800
+  },
+  "cross_model_ledger": {
+    "PVE": {
+      "points_field": "m_camp_war_pve_points",
+      "seconds_field": "m_camp_war_pve_restore_seconds_left",
+      "event": "Event_PVEPoints_Changed",
+      "positive_add_guard": 10,
+      "restore_if_points_below": 5
+    },
+    "PVP": {
+      "points_field": "m_camp_war_pvp_points",
+      "seconds_field": "m_camp_war_pvp_restore_seconds_left",
+      "event": "Event_PVPPoints_Changed",
+      "positive_add_guard": 10,
+      "restore_if_points_below": 10
+    },
+    "PLUNDER": {
+      "private_fields": [
+        "m_rob_times",
+        "m_rob_times_restore_left"
+      ],
+      "source": "SCBaseInfo private state assigned from SSGetMyPlayer by SCMaster",
+      "event": "Event_PlunderTimes_Changed",
+      "capacity": 25,
+      "restore_seconds": 600,
+      "event_per_active_second": true
+    },
+    "ONLINE": {
+      "status": "SOURCE_BRANCH_REVIEW_ONLY",
+      "online_nil_requires": "OptionManager and potentially UIChat",
+      "every_900_seconds_requires": "OptionManager and potentially ShowAntiAddiction",
+      "no_automatic_option_fallback": true
+    }
+  },
+  "online_source_rules": {
+    "online_initial_nil": "sets m_onlineTime to 0, NOT 1; GetOption(ANTI_ADDICTION); optional UIChat.AddMessage",
+    "online_integer_zero": "Lua numeric 0 is truthy: increment to 1",
+    "online_increment": "increase by 1 each second",
+    "milestone": "new onlineTime modulo 15*60 == 0 calls OptionManager.GetOption(ANTI_ADDICTION)",
+    "anti_addiction_option_default": "Model.Option.VersionOption.ANTI_ADDICTION=false, overridden by user options",
+    "anti_addiction_level": "SCBaseInfo.GetAntAddiction returns m_antAddiction or 2; Lua zero is truthy",
+    "minor_enabled_milestone": "requires real ShowAntiAddiction (UI dependency) before this isolated tick can proceed",
+    "minor_enabled_initial_nil": "requires real UIChat.AddMessage before this isolated tick can proceed",
+    "real_show_ui_source": "GPlayHelper.ShowAntiAddiction resolves /Play/AntiAddiction or creates UI via GPlay:AddUI",
+    "option_override": "OptionManager.LoadOption loads VersionOption before LoadUserOption; no permanent hardcoded false",
+    "other_update_timer_branches": "A8W/A8X remain isolated; no full UpdateTimer and no A8V Timer hook"
+  },
+  "source_gate_hashes": {
+    "assets/Model/Play/Master/SCChip.lua": "4B6FF12DB7E5C7500008DA094A7652ABE627931C2788B4278993F1E3F41F5121",
+    "assets/Model/Play/Master/SCMaster.lua": "41ADCEBF3BD90C563EBFEDB5DC36CEE7115C5E0AA9F298F2231A88459CFD8D0E",
+    "assets/Model/Config/SoulCombinations.lua": "A0A4F125FEEC3A99B455B466622DC2955FE36FED926C5CEFBC5C88552F7452C1",
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+    "assets/Model/DBLogin.lua": "A6ED2C1BC18396526469C4A54D3F112206587229D526B8D79C97EF409F513898",
+    "assets/Model/Login/AccLogin/SDKLogin.lua": "9265D80182D6F5BC079C8595C59269CCB4039370EEC6F859F09EC99580C9ABF9",
+    "assets/Model/Base/EventDispatcher.lua": "5052CC97199D636A8AC7B48EDABB27ED13EFF294B62FC0AF6C42AAEA6F0F793E",
+    "assets/Model/Base/SCBase.lua": "BE3A46E5E07080350701181898CAC0E1CADB292CF84BADD1D22E5FFF9D85297C",
+    "assets/Model/Base/NTBase.lua": "D89F2F7CB9CC1C0B47A38F677CC9D95F06F1C7C78690525848B4F552FF00BF9E",
+    "assets/Model/Play/Master/NTEnterResetPointNotify.lua": "EC7B50FEC41019D3C101B994A27B823B030859B826246F34ED7A4CB19FA6B8DD",
+    "assets/Model/GameValues.lua": "402D5A2713ED1DEEC0E62C42C8B586F08EFC476CB77770B96102C73F406CED62",
+    "assets/Model/Fight/SCFight.lua": "C24B395CE6260BABB408D0DA6A7E41B68FF95B86777BBE99374DE22C8F19CA37",
+    "assets/Model/Play/Master/SSGetMyPlayer.lua": "B68F7DA9ACB8F41720396A3360C8C0EC9266BBF77ABBE53E3E9C7093696AFFDE",
+    "assets/Model/Option/OptionManager.lua": "596F24E1B66B0FF8B7DB4CAD3F0EFAE1DC6DCDC457ED794D68738429C1A2D6AC",
+    "assets/Model/GPlayHelper.lua": "453A3F512F3287097ACBE0B4A908ED7C6DC3A264CFB83A2CB2DFD2EAD33A0E24",
+    "assets/Model/Option/VersionOption.lua": "F1266CFD5F0504C34458A8C1B42B5AD59E91D6E009ABDBB930AAB804DC52CC41",
+    "assets/Model/Play/Chat/UIChat.lua": "7FD3FF3F73A777306C7D9FD9152E3F575BF428875E1D8E2E445198A07C4F4CED",
+    "assets/Model/Play/AntiAddiction/UIAntiAddiction.lua": "89C70744517A842F5A41C9EB8889B078CFD2EBDF6B2DD588AD5FB12AB73EE122"
+  },
+  "protected_formal_hashes": {
+    "project.godot": "2200A6E199ABE545EDE9294E7E3057A412A197E064EBBBC55A911E65A87410D0",
+    "scripts/main.gd": "3B2D52A21D4D57C236BA9059F51B0577CF081AC5BD7202C9B08B4B2107592E5E",
+    "scripts/headinfo_source_bindings.gd": "B7C4A11619E8B6481C4C9AE5EB91355AA79F112CE4FDEC91FBDCED59D668F15B",
+    "legacy_ui/R0_10A8K_ORIGINAL_HEADINFO_DATA_CONTRACT.json": "D7851247EB792EED1490397D4E2940C2C4BA963ED7E4EE82B9A07F72F1BAD6B8",
+    "scripts/original_brain/original_event_dispatcher.gd": "69E4FE4CC5BAF21815AF0A1B858D5934AF43F89F37F8EDF06F0711CE65E76A06",
+    "scripts/original_brain/original_baseinfo_packet_record.gd": "9C88AF50169C25589E59439A22F64983027F55F926B3214F270B63CC322F1739",
+    "scripts/original_brain/original_packet_gate.gd": "4B40C7799C8496D63AA2680BE8E63AE8D1E14B2EE89E56496BA08EEC8D52E2B8",
+    "scripts/original_brain/a8m_kernel_smoke.gd": "67BE3BA6C9C554F58901A66D3B945AF8AF6A88F300FD5A35B955421D3C645D21",
+    "legacy_ui/original_brain/A8M_SOURCE_CONTRACT.json": "AE446CBDB8207FF71BD995BE4DF2E05B189E317721A12FFF600F84C82139B7E3",
+    "scripts/original_brain/original_baseinfo_api_stage2.gd": "1FC3415283270EF54DFEC1F24FA59EA80E2A645F98CFB4C6BA6DBC1781E97106",
+    "scripts/original_brain/a8n_api_smoke.gd": "DAF822D13163E54F671451D5DE85BA070987ED9CDC30DE921C4518643576FCA8",
+    "legacy_ui/original_brain/A8N_ORIGINAL_METHOD_EVIDENCE.json": "E7CAE9D29C581D3C5F0E86F11054EDA76DE2471C458E682B9F20EF2612D9F8D2",
+    "scripts/signin_a6_runtime.gd": "F3EDAA006F22B7E762DFA2A49A65D8FEA9F6ACA9A078271977F9B0EA31D60EA4",
+    "scripts/a7i_native_preview.gd": "D67CF3D57640991CB747CB722CEB5ECC1967941D255219BA8E8CEAC7C309AF50",
+    "legacy_ui/original_brain/A8O_NESTED_PACKET_CONTRACT.json": "5EE096EEB57AAADAB31AD0B16F68474C6862F20D3A7DC4A867B9BBEB5967D8FB",
+    "scripts/original_brain/original_nested_packet_gate_stage3.gd": "1E0660C6892E85E065C9A7AE108A2B13EE9173AF13202699B9B2D3F9E6B9C443",
+    "scripts/original_brain/original_player_intake_stage3.gd": "9B25820B194C8B9DE83795045B6A82C8BC840A1B19DCE39BA5F304384F5FA38B",
+    "scripts/original_brain/a8o_intake_smoke.gd": "6222042501C3E411E832C65D0C721FA981D875954DDF2DFEC5F0913C4D92C41E",
+    "legacy_ui/original_brain/A8P_DEEP_PACKET_CONTRACT.json": "47DDCDB09744D87DCC4A573EC3D6E1CEBFB6916B39BAA1206B81F291A63247D0",
+    "scripts/original_brain/original_deep_packet_gate_stage4.gd": "0899F5B7A27EBAADA4866C423B503BFFA58E11291B91337A89AEBA951934840C",
+    "scripts/original_brain/original_player_intake_stage4.gd": "27A136190DFEE5C5E10FC05D881D260527C4E03B67B835B4E60513C11D904745",
+    "scripts/original_brain/a8p_deep_intake_smoke.gd": "530137284E1E6C5CCF41A799E21830E1B4BACED604F070F7A524FBCA811E7915",
+    "legacy_ui/original_brain/A8Q_CROSS_MODEL_CONTRACT.json": "03E0BC7518961701BD13E3DB0D414D9A20D76DB1094303C07C13072956E230BA",
+    "scripts/original_brain/original_cross_model_gate_stage5.gd": "934084C0A23096F65DC75BB9BBA3982044706917F9E3F375E2B274FF988BBD51",
+    "scripts/original_brain/original_player_intake_stage5.gd": "45A458B9F63D96DA49A1C9FE13DCD516BF789558C92BC7699AEF993429C77690",
+    "scripts/original_brain/a8q_cross_model_smoke.gd": "4AFE9C8F81619127CB519091883BD6C9FDBCDD851892A6863D59FFBB7D831CFB",
+    "legacy_ui/original_brain/A8R_ORIGINAL_MODEL_LIFECYCLE_CONTRACT.json": "33FDDEAFFCC298D97F7E04133213C496C0EC5E2593E3E98450332A96D1AFE7A0",
+    "scripts/original_brain/original_model_lifecycle_gate_stage6.gd": "4EB7A72AC048117CE92F014BF9B5D75FFB7B6D97D2E88B342E3EE6FF1B79A4F4",
+    "scripts/original_brain/original_player_intake_stage6.gd": "26B0000E314E03F90F57830480CFBD72D075FF4C96D7470E1B104A56BACC8CDC",
+    "scripts/original_brain/a8r_lifecycle_smoke.gd": "9329F8CE6160C7703B07369FC72872DE5C08971A62900FAF5566067924B8AFCE",
+    "legacy_ui/original_brain/A8S_ORIGINAL_ITEM_RECIPE_CONTRACT.json": "9B4F43A11EFB19869DDAB8C22BC5EAB5EAA77CF6DE5046EB1E4BA40856EA2416",
+    "scripts/original_brain/a8s_model_ports_smoke.gd": "9A83D5A8252118BA1958AD1CF3BE1FB48BE1C9D629869FAB63BFC48ADAC60A67",
+    "scripts/original_brain/original_master_item_partition_stage7.gd": "F4850834C040A749EE04FBB9985571EFA46AFD689528771EFA01ED62318B741F",
+    "scripts/original_brain/original_model_port_readiness_stage7.gd": "EAB4B6A130E8EE97706BFAFD2DDAD436FA2F55AC5704D7E6D23D686A1D5CCABC",
+    "scripts/original_brain/original_scitem_port_stage7.gd": "2A97AF8E39ADDF7E7140976E8B27D259CA6A21955388969F617775733EBC9652",
+    "scripts/original_brain/original_screcipe_port_stage7.gd": "E0AFA301858E9CA67D37E832CC79BAD7A4314D95ED42FAD546B8C86F317840CA",
+    "legacy_ui/original_brain/A8T_ORIGINAL_SCCHIP_CONTRACT.json": "BC810DD761BE09D48B5266E39100A6CD4FD2D2A3F435BE75112EB99C1FBDD735",
+    "scripts/original_brain/original_scchip_port_stage8.gd": "CCC27E663A854E95F87BF4DE194301EAD936F3F1BA858966DAC8C845D38A4269",
+    "scripts/original_brain/original_model_port_readiness_stage8.gd": "EBE6D6206F189CDB5352F61370A2F8448A89FE9DD93638A1C3E2E7B2419CEB9F",
+    "scripts/original_brain/a8t_scchip_smoke.gd": "442F47DF5BF4F7AC14CE2FF86531ADBF17508B2711DD4F0030CD1840DA4229D1",
+    "legacy_ui/original_brain/A8U_SCBASEINFO_ONLOADED_SOURCE_CONTRACT.json": "545EA86D6843573937C952EC7302D143667415C010FC6BFB6B215020D350CC82",
+    "scripts/original_brain/original_scbaseinfo_onloaded_adapter_stage9.gd": "CF035761D86E69F4CF7AECEB0DB26C86CDE5E9792E7C30234887E5EE91ACA608",
+    "scripts/original_brain/original_scbaseinfo_stage9_readiness.gd": "7C7B40517670176FB81CADA55E962AB53C94C42D0D32EE38262393649216181B",
+    "scripts/original_brain/a8u_scbaseinfo_smoke.gd": "CD49210814E46030BD5D01126F01E1FEDAC7D3ABCF587C755E4C1D8052E51AFE",
+    "legacy_ui/original_brain/A8V_SCBASEINFO_LIFECYCLE_SOURCE_CONTRACT.json": "821D8BD78DE7D685E93DFB9A840FE1460F31CE6300E7EBE3FBA7EC06387B8BB7",
+    "scripts/original_brain/a8v_scbaseinfo_lifecycle_smoke.gd": "70BC4AD707EF75E105E1B96B0D4213DACF69DD129CEA1FDD1665C826442634CD",
+    "scripts/original_brain/original_scbaseinfo_lifecycle_readiness_stage10.gd": "0568916AC05400C8AAF5C528DF08E8E0704865511BE4EF1B01CAD17677251EE1",
+    "scripts/original_brain/original_scbaseinfo_lifecycle_stage10.gd": "691D771F73EADADE7C2388F065203EA4698F24BDC5C22A8562A24E6B9783E55A",
+    "legacy_ui/original_brain/A8W_SCBASEINFO_UPDATE_TIMER_SOURCE_CONTRACT.json": "DAC2855A421603AF76D3D7455F66268AF55DBCCE7791C9BA858673BD932DAE54",
+    "scripts/original_brain/original_scbaseinfo_update_timer_stage11.gd": "A1B4859EF36C5D0CA613B0252A4974CE2CC547F047DCADE259DBE86302779341",
+    "scripts/original_brain/original_scbaseinfo_timer_readiness_stage11.gd": "B4AF87BD2EFA588462BCE426FE27084F80A0117A4C25A7BAE22AD1AB4A6B310A",
+    "scripts/original_brain/a8w_scbaseinfo_timer_smoke.gd": "0D73B984248DB484E1087557C60F49B623BF5D83DD56F9E7A7869A8A2A573B63",
+    "legacy_ui/original_brain/A8X_SCBASEINFO_CAMP_PLUNDER_SOURCE_CONTRACT.json": "782D7741FDE08E83F6E9F6D75F6D37D5D08FC7C53DACBCBF9014D7E88441A014",
+    "scripts/original_brain/original_scbaseinfo_camp_plunder_stage12.gd": "4CC7BE1863DB8A8C34F4E2716EE8B108062D8201214D3FC954A4326E97BC42BF",
+    "scripts/original_brain/original_scbaseinfo_timer_readiness_stage12.gd": "133A34805175FF6E5320ACE1566AD88B0B7C56555E6C08C7DE71F435D8D347C1",
+    "scripts/original_brain/a8x_scbaseinfo_camp_plunder_smoke.gd": "1F06870369170E32BDAF0FCB8E9EA1C338289103E3753003E69C56CF44ECCF0F",
+    "scripts/original_brain/original_scbaseinfo_timer_readiness_stage13.gd": "CC579162B189B169BD3F283968F7CD9A85FC3B1E68F6A435F056C711216A3F20",
+    "scripts/original_brain/a8y_online_antiaddiction_smoke.gd": "1521CAC8BA53FBC8EE22C7D340D24B8E6DACCDE95EC01AB1CC493E5F15E6806A",
+    "scripts/original_brain/original_scbaseinfo_online_stage13.gd": "22AD8BE454A6A6EDA1659AAD2DEFFC82132DC2E7CC22541E16B8875A76F3BDDC",
+    "legacy_ui/original_brain/A8Y_SCBASEINFO_ONLINE_ANTIADDICTION_SOURCE_CONTRACT.json": "0D21DB8266F5F8298EBA75CB1AD7E4E5D93146203360175B02F9E5549984CE2F"
+  },
+  "preflight_safety": {
+    "read_only_comprehensive_tick_plan": true,
+    "no_partial_write_if_unavailable_dependency": true,
+    "events_dispatched_inline_in_original_order": true,
+    "event_callbacks_mutating_the_packet_remain_a_nontransactional_boundary": true,
+    "no_real_chat_or_antiaddiction_ui": true
+  },
+  "boundaries": {
+    "master_blocked": 14,
+    "A8V_Timer_connected": false,
+    "no_real_player": true,
+    "no_GM": true,
+    "no_save": true,
+    "no_main": true,
+    "no_HUD": true,
+    "full_source_tick_isolated_only": true,
+    "production_ready": false,
+    "does_not_replace_A8W_A8X_A8Y": true
+  }
+}

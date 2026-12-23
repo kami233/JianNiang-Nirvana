@@ -1,0 +1,1792 @@
+{
+  "file": "assets/Model/Play/SociatyCreate/UISociatyCreate.xml",
+  "encoding": "utf-8-sig",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "runtime_offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "root_coordinate_space"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "root_fixed"
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": true,
+        "reason": "CCLayer_ignoreAnchorPointForPosition"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 822.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 316.0,
+        "w": 640.0,
+        "h": 822.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 60.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 802.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 60.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 60.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 276.0,
+        "w": 640.0,
+        "h": 802.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1078.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 576.0,
+        "h": 802.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 32.0,
+        "y": 60.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 461.0
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": 276.0,
+        "w": 576.0,
+        "h": 802.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 677.0
+      },
+      "asset": "Res/UIPlay/di2.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 100.0,
+        "y": -53.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 100.0,
+        "y": 809.0
+      },
+      "cocos_world_anchor": {
+        "x": 100.0,
+        "y": 809.0
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 329.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 100.0,
+        "y": 329.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/EditBox#idSocietNameEdit",
+      "id": "idSocietNameEdit",
+      "tag": "EditBox",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 230.0,
+        "y": -70.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 256.0,
+        "h": 60.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 230.0,
+        "y": 792.0
+      },
+      "cocos_world_anchor": {
+        "x": 230.0,
+        "y": 792.0
+      },
+      "godot_rect": {
+        "x": 230.0,
+        "y": 286.0,
+        "w": 256.0,
+        "h": 60.0
+      },
+      "godot_anchor": {
+        "x": 230.0,
+        "y": 346.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/EditBox#idSocietNameEdit/EditSize",
+      "id": "",
+      "tag": "EditSize",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 230.0,
+        "y": 792.0
+      },
+      "cocos_world_anchor": {
+        "x": 230.0,
+        "y": 792.0
+      },
+      "godot_rect": {
+        "x": 230.0,
+        "y": 346.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 230.0,
+        "y": 346.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node/EditBox#idSocietNameEdit/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 160.0,
+        "y": 32.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 320.0,
+        "h": 37.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 230.0,
+        "y": 805.5
+      },
+      "cocos_world_anchor": {
+        "x": 390.0,
+        "y": 824.0
+      },
+      "godot_rect": {
+        "x": 230.0,
+        "y": 295.5,
+        "w": 320.0,
+        "h": 37.0
+      },
+      "godot_anchor": {
+        "x": 390.0,
+        "y": 314.0
+      },
+      "asset": "Res/UIPlay/Sociaty/kuang_1.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/Button#idChangeNameBtn",
+      "id": "idChangeNameBtn",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 500.0,
+        "y": -70.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 67.0,
+        "h": 72.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 500.0,
+        "y": 792.0
+      },
+      "cocos_world_anchor": {
+        "x": 500.0,
+        "y": 792.0
+      },
+      "godot_rect": {
+        "x": 500.0,
+        "y": 274.0,
+        "w": 67.0,
+        "h": 72.0
+      },
+      "godot_anchor": {
+        "x": 500.0,
+        "y": 346.0
+      },
+      "asset": "Res/UILogin/randbtn.png",
+      "visible": "true",
+      "touchHandler": "idChangeNameBtn_OnTouch",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 223.0,
+        "y": -90.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 223.0,
+        "y": 772.0
+      },
+      "cocos_world_anchor": {
+        "x": 223.0,
+        "y": 772.0
+      },
+      "godot_rect": {
+        "x": 223.0,
+        "y": 366.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 223.0,
+        "y": 366.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -100.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 539.0,
+        "h": 2.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 50.5,
+        "y": 761.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 762.0
+      },
+      "godot_rect": {
+        "x": 50.5,
+        "y": 375.0,
+        "w": 539.0,
+        "h": 2.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 376.0
+      },
+      "asset": "Res/UIPlay/Sociaty/line1.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 100.0,
+        "y": -150.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 100.0,
+        "y": 712.0
+      },
+      "cocos_world_anchor": {
+        "x": 100.0,
+        "y": 712.0
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 426.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 100.0,
+        "y": 426.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 802.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 60.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 60.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 276.0,
+        "w": 640.0,
+        "h": 802.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1078.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/Node/Sprite#idMainIconBg",
+      "id": "idMainIconBg",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -170.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 105.0,
+        "h": 105.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 267.5,
+        "y": 639.5
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 692.0
+      },
+      "godot_rect": {
+        "x": 267.5,
+        "y": 393.5,
+        "w": 105.0,
+        "h": 105.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 446.0
+      },
+      "asset": "Res/UIPlay/110x110card.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node/Node/Sprite#idMainIconWhite",
+      "id": "idMainIconWhite",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -170.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 105.0,
+        "h": 105.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 267.5,
+        "y": 639.5
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 692.0
+      },
+      "godot_rect": {
+        "x": 267.5,
+        "y": 393.5,
+        "w": 105.0,
+        "h": 105.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 446.0
+      },
+      "asset": "Res/UIIcon/iconKuang/prop-white.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node/Node/Sprite#idMainIconSelect",
+      "id": "idMainIconSelect",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -170.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 272.5,
+        "y": 644.5
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 692.0
+      },
+      "godot_rect": {
+        "x": 272.5,
+        "y": 398.5,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 446.0
+      },
+      "asset": "Res/UIPlay/Sociaty/icon1.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 95.0,
+        "y": -510.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 450.0,
+        "h": 280.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 95.0,
+        "y": 352.0
+      },
+      "cocos_world_anchor": {
+        "x": 95.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": 95.0,
+        "y": 506.0,
+        "w": 450.0,
+        "h": 280.0
+      },
+      "godot_anchor": {
+        "x": 95.0,
+        "y": 786.0
+      },
+      "asset": "Res/UIPlay/Sociaty/kuang_1.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView",
+      "id": "idTitleScrollView",
+      "tag": "ScrollView",
+      "depth": 3,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 95.0,
+        "y": -510.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 450.0,
+        "h": 280.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 95.0,
+        "y": 352.0
+      },
+      "cocos_world_anchor": {
+        "x": 95.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": 95.0,
+        "y": 506.0,
+        "w": 450.0,
+        "h": 280.0
+      },
+      "godot_anchor": {
+        "x": 95.0,
+        "y": 786.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "idTitleScrollView_OnTouch",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": true,
+        "reason": "CCLayer_ignoreAnchorPointForPosition"
+      },
+      "size": {
+        "w": 450.0,
+        "h": 280.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 95.0,
+        "y": 352.0
+      },
+      "cocos_world_anchor": {
+        "x": 95.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": 95.0,
+        "y": 506.0,
+        "w": 450.0,
+        "h": 280.0
+      },
+      "godot_anchor": {
+        "x": 95.0,
+        "y": 786.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Scale9Sprite#idBg",
+      "id": "idBg",
+      "tag": "Scale9Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 450.0,
+        "h": 280.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": -130.0,
+        "y": 212.0
+      },
+      "cocos_world_anchor": {
+        "x": 95.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": -130.0,
+        "y": 646.0,
+        "w": 450.0,
+        "h": 280.0
+      },
+      "godot_anchor": {
+        "x": 95.0,
+        "y": 786.0
+      },
+      "asset": "Res/UIPlay/Sociaty/kuang_1.png",
+      "visible": "false",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Sprite#idIcon",
+      "id": "idIcon",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 110.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 447.0,
+        "h": 28.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 96.5,
+        "y": 602.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 602.0
+      },
+      "godot_rect": {
+        "x": 96.5,
+        "y": 508.0,
+        "w": 447.0,
+        "h": 28.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 536.0
+      },
+      "asset": "Res/UIPlay/Sociaty/title_1.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/LabelTTF#idTitleLabel",
+      "id": "idTitleLabel",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 110.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 320.0,
+        "y": 602.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 602.0
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 536.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 536.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 450.0,
+        "h": 280.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": -130.0,
+        "y": 212.0
+      },
+      "cocos_world_anchor": {
+        "x": 95.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": -130.0,
+        "y": 646.0,
+        "w": 450.0,
+        "h": 280.0
+      },
+      "godot_anchor": {
+        "x": 95.0,
+        "y": 786.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu/MenuItem#idIcon1",
+      "id": "idIcon1",
+      "tag": "MenuItem",
+      "depth": 6,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 20.0,
+        "y": -140.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": -110.0,
+        "y": 352.0
+      },
+      "cocos_world_anchor": {
+        "x": -110.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": -110.0,
+        "y": 786.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": -110.0,
+        "y": 786.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu/MenuItem#idIcon1/Sprite#idIcon_1",
+      "id": "idIcon_1",
+      "tag": "Sprite",
+      "depth": 7,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": -157.5,
+        "y": 304.5
+      },
+      "cocos_world_anchor": {
+        "x": -110.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": -157.5,
+        "y": 738.5,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": -110.0,
+        "y": 786.0
+      },
+      "asset": "Res/UIPlay/Sociaty/icon1.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu/MenuItem#idIcon2",
+      "id": "idIcon2",
+      "tag": "MenuItem",
+      "depth": 6,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 125.0,
+        "y": -140.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": -5.0,
+        "y": 352.0
+      },
+      "cocos_world_anchor": {
+        "x": -5.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": -5.0,
+        "y": 786.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": -5.0,
+        "y": 786.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu/MenuItem#idIcon2/Sprite#idIcon_2",
+      "id": "idIcon_2",
+      "tag": "Sprite",
+      "depth": 7,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": -52.5,
+        "y": 304.5
+      },
+      "cocos_world_anchor": {
+        "x": -5.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": -52.5,
+        "y": 738.5,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": -5.0,
+        "y": 786.0
+      },
+      "asset": "Res/UIPlay/Sociaty/icon2.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu/MenuItem#idIcon3",
+      "id": "idIcon3",
+      "tag": "MenuItem",
+      "depth": 6,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 230.0,
+        "y": -140.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 100.0,
+        "y": 352.0
+      },
+      "cocos_world_anchor": {
+        "x": 100.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 786.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 100.0,
+        "y": 786.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu/MenuItem#idIcon3/Sprite#idIcon_3",
+      "id": "idIcon_3",
+      "tag": "Sprite",
+      "depth": 7,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 52.5,
+        "y": 304.5
+      },
+      "cocos_world_anchor": {
+        "x": 100.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": 52.5,
+        "y": 738.5,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": 100.0,
+        "y": 786.0
+      },
+      "asset": "Res/UIPlay/Sociaty/icon3.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu/MenuItem#idIcon4",
+      "id": "idIcon4",
+      "tag": "MenuItem",
+      "depth": 6,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 335.0,
+        "y": -140.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 205.0,
+        "y": 352.0
+      },
+      "cocos_world_anchor": {
+        "x": 205.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": 205.0,
+        "y": 786.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 205.0,
+        "y": 786.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/ScrollView#idTitleScrollView/Layer/Menu/MenuItem#idIcon4/Sprite#idIcon_4",
+      "id": "idIcon_4",
+      "tag": "Sprite",
+      "depth": 7,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 157.5,
+        "y": 304.5
+      },
+      "cocos_world_anchor": {
+        "x": 205.0,
+        "y": 352.0
+      },
+      "godot_rect": {
+        "x": 157.5,
+        "y": 738.5,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": 205.0,
+        "y": 786.0
+      },
+      "asset": "Res/UIPlay/Sociaty/icon4.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 100.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 571.0,
+        "h": 2.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 34.5,
+        "y": 159.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 160.0
+      },
+      "godot_rect": {
+        "x": 34.5,
+        "y": 977.0,
+        "w": 571.0,
+        "h": 2.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 978.0
+      },
+      "asset": "Res/UIPlay/Sociaty/line2.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 200.0,
+        "y": 65.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 200.0,
+        "y": 125.0
+      },
+      "cocos_world_anchor": {
+        "x": 200.0,
+        "y": 125.0
+      },
+      "godot_rect": {
+        "x": 200.0,
+        "y": 1013.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 200.0,
+        "y": 1013.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/LabelTTF#idLabel_GoldNum",
+      "id": "idLabel_GoldNum",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 365.0,
+        "y": 65.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 365.0,
+        "y": 125.0
+      },
+      "cocos_world_anchor": {
+        "x": 365.0,
+        "y": 125.0
+      },
+      "godot_rect": {
+        "x": 365.0,
+        "y": 1013.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 365.0,
+        "y": 1013.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Node/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 428.0,
+        "y": 65.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 32.0,
+        "h": 32.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 428.0,
+        "y": 125.0
+      },
+      "cocos_world_anchor": {
+        "x": 428.0,
+        "y": 125.0
+      },
+      "godot_rect": {
+        "x": 428.0,
+        "y": 981.0,
+        "w": 32.0,
+        "h": 32.0
+      },
+      "godot_anchor": {
+        "x": 428.0,
+        "y": 1013.0
+      },
+      "asset": "Res/UIPlay/gold.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/Node/Button#idBtnCreate",
+      "id": "idBtnCreate",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 240.0,
+        "y": 5.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 160.0,
+        "h": 64.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 240.0,
+        "y": 65.0
+      },
+      "cocos_world_anchor": {
+        "x": 240.0,
+        "y": 65.0
+      },
+      "godot_rect": {
+        "x": 240.0,
+        "y": 1009.0,
+        "w": 160.0,
+        "h": 64.0
+      },
+      "godot_anchor": {
+        "x": 240.0,
+        "y": 1073.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "true",
+      "touchHandler": "idBtnCreate_OnTouch",
+      "confidence": "source_exact"
+    }
+  ],
+  "meta": {
+    "source_xml": "assets/Model/Play/SociatyCreate/UISociatyCreate.xml",
+    "source_lua": "assets/Model/Play/SociatyCreate/UISociatyCreate.lua",
+    "kind": "page",
+    "node_count": 36,
+    "inferred_anchor_count": 9,
+    "unknown_size_count": 12,
+    "inherits": [
+      "/Model/Play/UISociatyIconBase"
+    ],
+    "timeline_refs": [],
+    "lua_mutation_hits": 2,
+    "translation_status": "PASS"
+  }
+}

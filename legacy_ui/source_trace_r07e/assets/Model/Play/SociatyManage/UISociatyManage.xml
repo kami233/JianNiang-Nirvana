@@ -1,0 +1,96 @@
+<!--招将动画界面(单个)-->
+<UI xmlns="http://tempuri.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://tempuri.org/
+C:\game\extensions\CCLReader\CCLReader.xsd">
+	<Layer bind="UISociatyManage" passThrough="false" zOrder="10">
+		<Pos relative="LeftBottom" x="0" y="83"></Pos>
+		<Content w="640" h="100%-83"></Content>
+		<Childs>
+			<LabelTTF id="idName" text="" fontSize="30" visible="false">
+				<Pos relative="Top" x="0" y="-58"></Pos>
+			</LabelTTF>	
+
+			<Node inherit="/Model/Play/UIFullWinBackBase">				
+			</Node>
+
+			<Layer id="idMenuFrame" zOrder="1">
+				<Pos relative="LeftTop" x="0" y="-202"></Pos>
+				<Anchor x="0.5" y="0"/>
+				<Content w="640" h="194"></Content>
+				<Childs>
+					<Sprite>
+						<Anchor x="0.5" y="0"></Anchor>
+						<Pos relative="Bottom" x="0" y="30"></Pos>
+						<Frame file="Res/UIPlay/FormMain/FormMain_diao.png"></Frame>
+					 </Sprite>
+					<Sprite>
+						<Anchor x="0.5" y="0"></Anchor>
+						<Pos relative="Bottom" x="0" y="0"></Pos>
+						<Frame file="Res/UIDec/zs_diaojia.png"></Frame>
+					  </Sprite>
+				</Childs>
+			</Layer>
+
+			<Menu id="idMenu" zOrder="2">
+				<Pos relative="LeftTop" x="90" y="-140"></Pos>
+				<Childs>
+					<MenuItemImage id="idPage1" norFile="Res/UIPlay/tab-nor.png" selFile="Res/UIPlay/tab-sel.png" tapHandler="idPage1_OnTap">
+						<Pos relative="LeftBottom" x="48" y="0"></Pos>
+						<Childs>
+							<LabelBMFont id="idPage1Txt" fntFile="Res/UIFont/35haohan.fnt" text="公会">
+								<Scale x="1" y="1"></Scale>
+								<Pos relative="Center" x="5" y="-3"></Pos>
+							</LabelBMFont>
+						</Childs>
+						<Scale x="1" y="1"></Scale>
+					</MenuItemImage>
+					<MenuItemImage id="idPage2" norFile="Res/UIPlay/tab-nor.png" selFile="Res/UIPlay/tab-sel.png" tapHandler="idPage2_OnTap">
+						<Pos relative="LeftBottom" x="170" y="0"></Pos>
+						<Childs>
+							<LabelBMFont id="idPage2Txt" fntFile="Res/UIFont/35haohan.fnt" text="成员">
+								<Pos relative="Center" x="5" y="-3"></Pos>
+								<Scale x="1" y="1"></Scale>
+							</LabelBMFont>
+							<Node id="idTGUIDE_CARDUPGRADE_4">
+								<Content w="100%" h="100%"></Content>
+							</Node>
+						</Childs>
+						<Scale x="1" y="1"></Scale>
+					</MenuItemImage>
+					<MenuItemImage id="idPage3" norFile="Res/UIPlay/tab-nor.png" selFile="Res/UIPlay/tab-sel.png" tapHandler="idPage3_OnTap">
+						<Pos relative="LeftBottom" x="291" y="0"></Pos>
+						<Childs>
+							<LabelBMFont id="idPage3Txt" fntFile="Res/UIFont/35haohan.fnt" text="活动">
+								<Scale x="1" y="1"></Scale>
+								<Pos relative="Center" x="5" y="-3"></Pos>
+							</LabelBMFont>
+						</Childs>
+						<Scale x="1" y="1"></Scale>
+					</MenuItemImage>
+					<MenuItemImage id="idPage4" norFile="Res/UIPlay/tab-nor.png" selFile="Res/UIPlay/tab-sel.png" tapHandler="idPage4_OnTap">
+						<Pos relative="LeftBottom" x="412" y="0"></Pos>
+						<Childs>
+							<LabelBMFont id="idPage4Txt" fntFile="Res/UIFont/35haohan.fnt" text="商店">
+								<Scale x="1" y="1"></Scale>
+								<Pos relative="Center" x="5" y="-3"></Pos>
+							</LabelBMFont>
+						</Childs>
+						<Scale x="1" y="1"></Scale>
+					</MenuItemImage>
+				</Childs>
+			</Menu>		
+
+			<Node id="idDescView">
+			</Node>	
+
+			<Button id="idRank" touchHandler="idRank_OnTouch">				
+				<Pos relative="Top" x="255" y="-53"></Pos>
+				<PreSize w="129" h="111"></PreSize>
+				<Normal  file="Res/UIPlay/Sociaty/rank_normal.png"></Normal>
+				<Active  file="Res/UIPlay/Sociaty/rank_hover.png" ></Active>
+				<Disable file="Res/UIPlay/Sociaty/rank_normal.png"></Disable>						
+			</Button> 
+			
+		</Childs>
+		
+	</Layer>
+</UI>

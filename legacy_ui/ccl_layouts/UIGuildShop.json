@@ -1,0 +1,427 @@
+{
+  "source": "Model/Play/GuildShop/UIGuildShop.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIGuildShop",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "0"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-280"
+      }
+    },
+    "children": [
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {
+          "id": "idScrollBack",
+          "zOrder": "5"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "26"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/beijing-mid.png"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-26"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {
+          "zOrder": "6"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "-291",
+            "y": "-50"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/di2.png"
+          },
+          "PreSize": {
+            "w": "583",
+            "h": "50"
+          }
+        },
+        "children": [
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "fontSize": "25",
+              "text": "可购买刷新次数:",
+              "color": "F0E68C"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "20",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idRefreshNum",
+                  "text": "",
+                  "fontSize": "25",
+                  "color": "F0FFFC"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "190",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "fontSize": "25",
+              "text": "拥有公会币:",
+              "color": "F0E68C"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "320",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "155",
+                    "y": "14"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/sociatyCoin.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idCurrencyNum",
+                  "text": "",
+                  "fontSize": "25",
+                  "color": "F0FFFC"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "176",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "ScrollView",
+        "attrs": {
+          "id": "idView",
+          "direction": "1",
+          "touchHandler": "idView_OnTouch",
+          "zOrder": "6"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "-100%+176"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-230"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "100%-230"
+          }
+        },
+        "children": [
+          {
+            "tag": "LuaTableView",
+            "attrs": {
+              "id": "idItemView",
+              "direction": "1",
+              "cellTemplate": "UIGuildShopCell",
+              "updateHandler": "View_Update",
+              "cellTouchHandler": "View_Touch",
+              "highlightHandler": "View_HighLight",
+              "bounces": "true",
+              "scrollHandler": "Item_Scroll"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "ViewSize": {
+                "w": "640",
+                "h": "100%"
+              },
+              "CellSize": {
+                "w": "640",
+                "h": "128"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "7"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-100%+76"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0"
+          },
+          "Content": {
+            "w": "580",
+            "h": "94"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di2.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "RichLabel",
+            "attrs": {
+              "id": "idCountBack",
+              "fontSize": "25",
+              "lineSpace": "15"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "20",
+                "y": "37"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              },
+              "Dim": {
+                "w": "420",
+                "h": "40"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTip_1",
+              "fontSize": "20",
+              "text": "使用",
+              "color": "F0E68C"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "20",
+                "y": "29"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTip_2",
+              "fontSize": "20",
+              "text": "50",
+              "color": "F0E68C"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "79",
+                "y": "29"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "115",
+                "y": "29"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/gold.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTip_3",
+              "fontSize": "20",
+              "text": "可刷新一次！",
+              "color": "F0E68C"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "135",
+                "y": "29"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idFreeTimes",
+              "fontSize": "20",
+              "color": "00FF12"
+            },
+            "props": {
+              "Anchor": {
+                "x": "1",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "RightBottom",
+                "x": "-13",
+                "y": "10"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idRefresh",
+              "touchEnabled": "true",
+              "swallowsTouches": "false",
+              "touchHandler": "idRefresh_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "200",
+                "y": "5"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/30haohan.fnt",
+                "text": "刷 新",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

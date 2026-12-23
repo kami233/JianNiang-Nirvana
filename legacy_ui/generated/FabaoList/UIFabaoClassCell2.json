@@ -1,0 +1,320 @@
+{
+  "file": "assets/Model/Play/FabaoList/UIFabaoClassCell2.xml",
+  "encoding": "utf-8-sig",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "runtime_offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "root_coordinate_space"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "root_fixed"
+    },
+    {
+      "path": "UI/TableViewCell",
+      "id": "",
+      "tag": "TableViewCell",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 148.0,
+        "h": 41.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1097.0,
+        "w": 148.0,
+        "h": 41.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/Sprite#idImage",
+      "id": "idImage",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 145.0,
+        "h": 43.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 1.5,
+        "y": -1.0
+      },
+      "cocos_world_anchor": {
+        "x": 74.0,
+        "y": 20.5
+      },
+      "godot_rect": {
+        "x": 1.5,
+        "y": 1096.0,
+        "w": 145.0,
+        "h": 43.0
+      },
+      "godot_anchor": {
+        "x": 74.0,
+        "y": 1117.5
+      },
+      "asset": "Res/UICellBack/btn_fabaoleibie_nor.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/Sprite#idSelectImage",
+      "id": "idSelectImage",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 145.0,
+        "h": 43.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 1.5,
+        "y": -1.0
+      },
+      "cocos_world_anchor": {
+        "x": 74.0,
+        "y": 20.5
+      },
+      "godot_rect": {
+        "x": 1.5,
+        "y": 1096.0,
+        "w": 145.0,
+        "h": 43.0
+      },
+      "godot_anchor": {
+        "x": 74.0,
+        "y": 1117.5
+      },
+      "asset": "Res/UICellBack/btn_fabaoleibie_sel.png",
+      "visible": "false",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/Sprite#idDisImage",
+      "id": "idDisImage",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 145.0,
+        "h": 43.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 1.5,
+        "y": -1.0
+      },
+      "cocos_world_anchor": {
+        "x": 74.0,
+        "y": 20.5
+      },
+      "godot_rect": {
+        "x": 1.5,
+        "y": 1096.0,
+        "w": 145.0,
+        "h": 43.0
+      },
+      "godot_anchor": {
+        "x": 74.0,
+        "y": 1117.5
+      },
+      "asset": "Res/UICellBack/btn_fabaoleibie_dis.png",
+      "visible": "false",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/TableViewCell/LabelTTF#idFuncName",
+      "id": "idFuncName",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 74.0,
+        "y": 20.5
+      },
+      "cocos_world_anchor": {
+        "x": 74.0,
+        "y": 20.5
+      },
+      "godot_rect": {
+        "x": 74.0,
+        "y": 1117.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 74.0,
+        "y": 1117.5
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    }
+  ],
+  "meta": {
+    "source_xml": "assets/Model/Play/FabaoList/UIFabaoClassCell2.xml",
+    "source_lua": "assets/Model/Play/FabaoList/UIFabaoClassCell2.lua",
+    "kind": "cell",
+    "node_count": 6,
+    "inferred_anchor_count": 5,
+    "unknown_size_count": 2,
+    "inherits": [],
+    "timeline_refs": [],
+    "lua_mutation_hits": 6,
+    "translation_status": "PASS"
+  }
+}

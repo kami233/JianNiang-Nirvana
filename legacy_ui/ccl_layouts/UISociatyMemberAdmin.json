@@ -1,0 +1,357 @@
+{
+  "source": "Model/Play/SociatyMemberAdmin/UISociatyMemberAdmin.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyMemberAdmin",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "-10"
+      },
+      "Anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "Content": {
+        "w": "100%",
+        "h": "100%"
+      }
+    },
+    "children": [
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/screencover.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "passThrough": "false",
+          "touchEnabled": "true",
+          "zOrder": "10"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "8%",
+            "y": "30%"
+          },
+          "Content": {
+            "w": "540",
+            "h": "400"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/kb-scale.png"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idBottomBack"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-16"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/biaotidikuang.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idName",
+                  "fntFile": "Res/UIFont/30haohan.fnt",
+                  "text": "公会管理"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idApplyBtn",
+              "touchHandler": "idApply_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "168",
+                "y": "324"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "入会申请",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idAdminBtn",
+              "touchHandler": "idAdmin_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "368",
+                "y": "324"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "成员管理",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idNoticeBtn",
+              "touchHandler": "idNotice_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "168",
+                "y": "242"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "修改公告",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idZLPBtn",
+              "touchHandler": "idZLP_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "368",
+                "y": "242"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/20haohan.fnt",
+                "text": "战利品分配",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idSettingBtn",
+              "touchHandler": "idSetting_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "168",
+                "y": "162"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "公会设置",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idAllMaillBtn",
+              "touchHandler": "idAllMail_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "368",
+                "y": "162"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "全员邮件",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idDisbandBtn",
+              "touchHandler": "idDisband_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "270",
+                "y": "70"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "解散公会",
+                "file": "Res/UIPlay/btn-5-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-5-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-5-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBack",
+              "touchHandler": "idBack_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "RightTop",
+                "x": "-50",
+                "y": "-6"
+              },
+              "PreSize": {
+                "w": "75",
+                "h": "77"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-closedlg.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

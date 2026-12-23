@@ -1,0 +1,218 @@
+{
+  "source": "Model/Play/GuildActivity/UIGuildActivity.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIGuildActivity",
+      "passThrough": "true",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "53"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-250"
+      }
+    },
+    "children": [
+      {
+        "tag": "ScrollView",
+        "attrs": {
+          "id": "idDescView",
+          "direction": "1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-74"
+          },
+          "ViewSize": {
+            "w": "100%",
+            "h": "100%-74"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "65"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%-74"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idWorshipGod"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-104.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/GuildWorship/guild-god.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idWorshipGod_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-104.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idTeamCopy"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-315.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/GuildWorship/guild-team.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idTeamCopy_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-315.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idGuildWars"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-526.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/GuildWorship/guild-war.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idGuildWars_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-526.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

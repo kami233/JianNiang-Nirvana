@@ -1,0 +1,70 @@
+{
+  "version": "R0.7E",
+  "principle": "hardware first; no hand-written player data",
+  "player_info": {
+    "xml": "assets/Model/Play/PlayerInfo/UIPlayerInfo.xml",
+    "lua": "assets/Model/Play/PlayerInfo/UIPlayerInfo.lua",
+    "clock": {
+      "font": "Res/UIFont/shijian40hao.fnt",
+      "am": "Res/UIPlay/PlayerInfo/am.png",
+      "pm": "Res/UIPlay/PlayerInfo/pm.png",
+      "lua_functions": [
+        "ClockEffect",
+        "ShowHour",
+        "ShowTime"
+      ],
+      "mode": "12-hour AM/PM"
+    },
+    "buttons": {
+      "idChangeCamp": {
+        "center": [
+          400,
+          405
+        ],
+        "size": [
+          114,
+          38
+        ]
+      },
+      "idChangeHead": {
+        "center": [
+          150,
+          273
+        ],
+        "size": [
+          114,
+          38
+        ]
+      },
+      "idOk": {
+        "center": [
+          402,
+          28
+        ],
+        "size": [
+          153,
+          43
+        ]
+      }
+    }
+  },
+  "main_shortcuts": [
+    "签到",
+    "商城",
+    "邮箱",
+    "精彩活动",
+    "等级奖励",
+    "公会"
+  ],
+  "mail_sources": [
+    "assets/Model/Play/MailList/UIMailList.xml",
+    "assets/Model/Play/MailList/UIMailListCell.xml",
+    "assets/Model/Play/UIWinBackBase.xml",
+    "assets/Model/Play/UIWinTitleBase.xml",
+    "assets/Model/Play/UIWinPageBase.xml"
+  ],
+  "guild_sources": [
+    "assets/Model/Play/SociatyManage/UISociatyManage.xml",
+    "assets/Model/Play/UIFullWinBackBase.xml"
+  ]
+}

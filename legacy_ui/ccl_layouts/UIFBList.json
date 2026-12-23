@@ -1,0 +1,379 @@
+{
+  "source": "Model/Play/FBList/UIFBList.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIFBList",
+      "passThrough": "false"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "70"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-316"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "59"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idMainTitle",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "选择副本"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "5",
+            "y": "27"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-18"
+          }
+        },
+        "children": [
+          {
+            "tag": "ScrollView",
+            "attrs": {
+              "id": "idView",
+              "direction": "0",
+              "bounces": "false",
+              "touchHandler": "idView_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "22"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              },
+              "ViewSize": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": [
+              {
+                "tag": "LuaTableView",
+                "attrs": {
+                  "id": "idItemView",
+                  "direction": "1",
+                  "cellTemplate": "UIFBListCell",
+                  "updateHandler": "Item_Update",
+                  "cellTouchHandler": "Item_Touch",
+                  "highlightHandler": "Item_HighLight",
+                  "scrollHandler": "Item_Scroll",
+                  "bounces": "true"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "ViewSize": {
+                    "w": "640",
+                    "h": "96%"
+                  },
+                  "CellSize": {
+                    "w": "640",
+                    "h": "129"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idTGUIDE_FB1_3"
+                },
+                "props": {
+                  "Content": {
+                    "w": "580",
+                    "h": "122"
+                  },
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-287",
+                    "y": "-163"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idTGUIDE_FB5_4"
+                },
+                "props": {
+                  "Content": {
+                    "w": "580",
+                    "h": "122"
+                  },
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-287",
+                    "y": "-163"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idTGUIDE_FB2_3"
+                },
+                "props": {
+                  "Content": {
+                    "w": "580",
+                    "h": "122"
+                  },
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-287",
+                    "y": "-163"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idTGUIDE_FB6_2"
+                },
+                "props": {
+                  "Content": {
+                    "w": "580",
+                    "h": "122"
+                  },
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-287",
+                    "y": "-163"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idTGUIDE_FABAOENHANCE_7"
+                },
+                "props": {
+                  "Content": {
+                    "w": "580",
+                    "h": "122"
+                  },
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-287",
+                    "y": "-163"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

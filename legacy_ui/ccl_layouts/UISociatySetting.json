@@ -1,0 +1,1383 @@
+{
+  "source": "Model/Play/SociatySetting/UISociatySetting.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatySetting",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "120"
+      },
+      "Content": {
+        "w": "100%",
+        "h": "100%-240"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "59"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idMainTitle",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "公会设置"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "5",
+            "y": "27"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "passThrough": "false",
+          "touchEnabled": "true",
+          "zOrder": "10"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "30",
+            "y": "20"
+          },
+          "Content": {
+            "w": "580",
+            "h": "100%-40"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di2.png"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "text": "公会名称：",
+              "fontSize": "25",
+              "color": "FFFFFF"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "50",
+                "y": "-50"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idGuildName",
+              "fontSize": "25",
+              "color": "FFFFFF",
+              "text": "公会名称"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "200",
+                "y": "-50"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idNameBtn",
+              "touchHandler": "idName_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "450",
+                "y": "-36"
+              },
+              "PreSize": {
+                "w": "114",
+                "h": "38"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/20haohan.fnt",
+                "text": "修改名称",
+                "file": "Res/UIPlay/btn-2-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-2-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-2-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "text": "（长度为2-8个汉字）",
+              "fontSize": "20",
+              "color": "64d512"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "190",
+                "y": "-82"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/line1.png"
+              },
+              "Content": {
+                "w": "539",
+                "h": "2"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-96"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "text": "公会徽章：",
+              "fontSize": "25",
+              "color": "FFFFFF"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "50",
+                "y": "-140"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Node",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idMainIconBg"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-20",
+                    "y": "-170"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/110x110card.png"
+                  },
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idMainIconWhite"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-20",
+                    "y": "-170"
+                  },
+                  "Frame": {
+                    "file": "Res/UIIcon/iconKuang/prop-white.png"
+                  },
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idMainIconSelect"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-20",
+                    "y": "-170"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/Sociaty/icon1.png"
+                  },
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "visible": "true"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/kuang_1.png"
+              },
+              "Content": {
+                "w": "450",
+                "h": "190"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "65",
+                "y": "-420"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "ScrollView",
+            "attrs": {
+              "id": "idTitleScrollView",
+              "direction": "1",
+              "touchHandler": "idTitleScrollView_OnTouch"
+            },
+            "props": {
+              "Content": {
+                "w": "450",
+                "h": "190"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "65",
+                "y": "-420"
+              },
+              "ViewSize": {
+                "w": "450",
+                "h": "190"
+              }
+            },
+            "children": [
+              {
+                "tag": "Layer",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Content": {
+                    "w": "450",
+                    "h": "190"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idIcon"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "LeftTop",
+                        "x": "0",
+                        "y": "-5"
+                      },
+                      "Anchor": {
+                        "x": "0",
+                        "y": "1"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/Sociaty/title_1.png"
+                      },
+                      "Scale": {
+                        "x": "1",
+                        "y": "1"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idTitleLabel",
+                      "text": "普通头像",
+                      "fontSize": "25",
+                      "color": "FFFFFF"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Top",
+                        "x": "0",
+                        "y": "-7"
+                      },
+                      "Anchor": {
+                        "x": "0.5",
+                        "y": "1"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Menu",
+                    "attrs": {},
+                    "props": {
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "tag": "MenuItem",
+                        "attrs": {
+                          "bind": "UISociatyIconBase",
+                          "tapHandler": "UISociatyIconBase_OnTap",
+                          "id": "idIcon1",
+                          "tag": "1"
+                        },
+                        "props": {
+                          "Content": {
+                            "w": "110",
+                            "h": "110"
+                          },
+                          "Pos": {
+                            "relative": "LeftTop",
+                            "x": "20",
+                            "y": "-140"
+                          },
+                          "Scale": {
+                            "x": "0.85",
+                            "y": "0.85"
+                          },
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0"
+                          }
+                        },
+                        "children": [
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idBg"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/110x110card.png"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idWhite"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIIcon/iconKuang/prop-white.png"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIconImage"
+                            },
+                            "props": {
+                              "Scale": {
+                                "x": "1",
+                                "y": "1"
+                              },
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIconHover",
+                              "visible": "false"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/Sociaty/kuang_hover.png"
+                              },
+                              "Scale": {
+                                "x": "1.2",
+                                "y": "1.2"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Layer",
+                            "attrs": {
+                              "id": "idBgEx_ForTouch",
+                              "visible": "true"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Content": {
+                                "x": "110",
+                                "y": "110"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIcon_1"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Anchor": {
+                                "x": "0.5",
+                                "y": "0.5"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/Sociaty/icon1.png"
+                              },
+                              "Scale": {
+                                "x": "1",
+                                "y": "1"
+                              }
+                            },
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "MenuItem",
+                        "attrs": {
+                          "bind": "UISociatyIconBase",
+                          "tapHandler": "UISociatyIconBase_OnTap",
+                          "id": "idIcon2",
+                          "tag": "2"
+                        },
+                        "props": {
+                          "Content": {
+                            "w": "110",
+                            "h": "110"
+                          },
+                          "Pos": {
+                            "relative": "LeftTop",
+                            "x": "125",
+                            "y": "-140"
+                          },
+                          "Scale": {
+                            "x": "0.85",
+                            "y": "0.85"
+                          },
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0"
+                          }
+                        },
+                        "children": [
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idBg"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/110x110card.png"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idWhite"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIIcon/iconKuang/prop-white.png"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIconImage"
+                            },
+                            "props": {
+                              "Scale": {
+                                "x": "1",
+                                "y": "1"
+                              },
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIconHover",
+                              "visible": "false"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/Sociaty/kuang_hover.png"
+                              },
+                              "Scale": {
+                                "x": "1.2",
+                                "y": "1.2"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Layer",
+                            "attrs": {
+                              "id": "idBgEx_ForTouch",
+                              "visible": "true"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Content": {
+                                "x": "110",
+                                "y": "110"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIcon_2"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Anchor": {
+                                "x": "0.5",
+                                "y": "0.5"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/Sociaty/icon2.png"
+                              },
+                              "Scale": {
+                                "x": "1",
+                                "y": "1"
+                              }
+                            },
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "MenuItem",
+                        "attrs": {
+                          "bind": "UISociatyIconBase",
+                          "tapHandler": "UISociatyIconBase_OnTap",
+                          "id": "idIcon3",
+                          "tag": "3"
+                        },
+                        "props": {
+                          "Content": {
+                            "w": "110",
+                            "h": "110"
+                          },
+                          "Pos": {
+                            "relative": "LeftTop",
+                            "x": "230",
+                            "y": "-140"
+                          },
+                          "Scale": {
+                            "x": "0.85",
+                            "y": "0.85"
+                          },
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0"
+                          }
+                        },
+                        "children": [
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idBg"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/110x110card.png"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idWhite"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIIcon/iconKuang/prop-white.png"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIconImage"
+                            },
+                            "props": {
+                              "Scale": {
+                                "x": "1",
+                                "y": "1"
+                              },
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIconHover",
+                              "visible": "false"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/Sociaty/kuang_hover.png"
+                              },
+                              "Scale": {
+                                "x": "1.2",
+                                "y": "1.2"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Layer",
+                            "attrs": {
+                              "id": "idBgEx_ForTouch",
+                              "visible": "true"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Content": {
+                                "x": "110",
+                                "y": "110"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIcon_3"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Anchor": {
+                                "x": "0.5",
+                                "y": "0.5"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/Sociaty/icon3.png"
+                              },
+                              "Scale": {
+                                "x": "1",
+                                "y": "1"
+                              }
+                            },
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "MenuItem",
+                        "attrs": {
+                          "bind": "UISociatyIconBase",
+                          "tapHandler": "UISociatyIconBase_OnTap",
+                          "id": "idIcon4",
+                          "tag": "4"
+                        },
+                        "props": {
+                          "Content": {
+                            "w": "110",
+                            "h": "110"
+                          },
+                          "Pos": {
+                            "relative": "LeftTop",
+                            "x": "335",
+                            "y": "-140"
+                          },
+                          "Scale": {
+                            "x": "0.85",
+                            "y": "0.85"
+                          },
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0"
+                          }
+                        },
+                        "children": [
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idBg"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/110x110card.png"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idWhite"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIIcon/iconKuang/prop-white.png"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIconImage"
+                            },
+                            "props": {
+                              "Scale": {
+                                "x": "1",
+                                "y": "1"
+                              },
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIconHover",
+                              "visible": "false"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/Sociaty/kuang_hover.png"
+                              },
+                              "Scale": {
+                                "x": "1.2",
+                                "y": "1.2"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Layer",
+                            "attrs": {
+                              "id": "idBgEx_ForTouch",
+                              "visible": "true"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Content": {
+                                "x": "110",
+                                "y": "110"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "Sprite",
+                            "attrs": {
+                              "id": "idIcon_4"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              },
+                              "Anchor": {
+                                "x": "0.5",
+                                "y": "0.5"
+                              },
+                              "Frame": {
+                                "file": "Res/UIPlay/Sociaty/icon4.png"
+                              },
+                              "Scale": {
+                                "x": "1",
+                                "y": "1"
+                              }
+                            },
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/line1.png"
+              },
+              "Content": {
+                "w": "539",
+                "h": "2"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-430"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "text": "最小提督等级：",
+              "fontSize": "25",
+              "color": "FFFFFF"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "60",
+                "y": "-500"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "EditBox",
+            "attrs": {
+              "id": "idLevelEdit",
+              "placeHolder": "40",
+              "fontName": "Arial",
+              "fontSize": "25",
+              "returnType": "1",
+              "maxLen": "6"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "340",
+                "y": "-506"
+              },
+              "PreSize": {
+                "w": "206",
+                "h": "40"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "EditSize",
+                "attrs": {
+                  "w": "206",
+                  "h": "30"
+                },
+                "props": {},
+                "children": []
+              },
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {},
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/Sociaty/kuang_1.png"
+                  },
+                  "Content": {
+                    "w": "206",
+                    "h": "30"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "20",
+                    "y": "20"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idAddOne",
+              "touchHandler": "idAddOne_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-40",
+                "y": "-486"
+              },
+              "PreSize": {
+                "w": "36",
+                "h": "41"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/arrow_left_nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/arrow_left_sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/arrow_left_dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idSubOne",
+              "touchHandler": "idSubOne_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "180",
+                "y": "-486"
+              },
+              "PreSize": {
+                "w": "36",
+                "h": "41"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/arrow_right_nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/arrow_right_sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/arrow_right_dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idSureBtn",
+              "touchHandler": "idSure_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "298",
+                "y": "50"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "确认修改",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

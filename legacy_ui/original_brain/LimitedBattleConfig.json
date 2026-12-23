@@ -1,0 +1,100 @@
+{
+  "open_level": 18,
+  "help_limited": "<T s=\"25\" c=\"FED15E\">\n\t\t<T>※约束之考验的难度※</T>\n\t\t<T s=\"25\" c=\"FFFBF0\">\n\t\t约束之考验分为炮华轮舞和绯炎之海两个副本，      每个副本分为三种难度可供挑战；\n\t\t不同难度的副本开启等级限制不同；\n\t\t难度越高的副本获得的奖励也越多；</T>\n\t\t<T s=\"25\" c=\"FED15E\">\n\t\t\t\t\n\t\t※约束之考验开启时间※</T>\n\t\t<T s=\"25\" c=\"FFFBF0\">\n\t\t炮华轮舞每周一，三，五，日开启；\n\t\t绯炎之海每周二，四，六，日开启；</T>\n\t\t\n\t\t<T s=\"25\" c=\"FED15E\">\n\t\t\n\t\t※挑战约束之考验的条件※</T>\n\t\t<T s=\"25\" c=\"FFFBF0\">\n\t\t绯炎之海只有护卫舰、航空母舰、巡洋舰三种舰      型可以出战；\n\t\t炮华轮舞只有战列舰、潜水艇、驱逐舰三种舰型      可以出战；</T>\n\t\t\n\t\t<T s=\"25\" c=\"FED15E\">\n\t\t\n\t\t※约束之考验的奖励※</T>\n\t\t<T s=\"25\" c=\"FFFBF0\">\n\t\t挑战胜利可获得装备研制材料。</T>\n\t\t\n\t\t<T s=\"25\" c=\"FED15E\">\n\t\t\n\t\t</T></T></T>",
+  "scenes": [
+    {
+      "scene_id": 10001,
+      "title": "炮华轮舞",
+      "days": "1,3,5,7",
+      "allow_professions": [
+        1,
+        3,
+        4
+      ],
+      "desc1": "#ffffff出战请选择#18ff00战列舰、潜水艇、驱逐舰",
+      "desc2": "#ffffff掉落各类#18ff00装备零件",
+      "difficulties": [
+        {
+          "index": 1,
+          "name": "简单",
+          "icon": "xdz1_1",
+          "level_req": 18,
+          "times": 5,
+          "energy": 5,
+          "money": 200,
+          "exp": 20,
+          "drops": "421000002,421000003,421000004"
+        },
+        {
+          "index": 2,
+          "name": "普通",
+          "icon": "xdz1_2",
+          "level_req": 30,
+          "times": 5,
+          "energy": 10,
+          "money": 400,
+          "exp": 40,
+          "drops": "441000001,431000002,431000003"
+        },
+        {
+          "index": 3,
+          "name": "困难",
+          "icon": "xdz1_3",
+          "level_req": 55,
+          "times": 5,
+          "energy": 15,
+          "money": 600,
+          "exp": 60,
+          "drops": "441000002,441000003,451000003"
+        }
+      ]
+    },
+    {
+      "scene_id": 10002,
+      "title": "绯炎之海",
+      "days": "2,4,6,7",
+      "allow_professions": [
+        2,
+        5,
+        6
+      ],
+      "desc1": "#ffffff出战请选择#18ff00护卫舰、航空母舰、巡洋舰",
+      "desc2": "#ffffff掉落各类#18ff00装备零件",
+      "difficulties": [
+        {
+          "index": 1,
+          "name": "简单",
+          "icon": "xdz2_1",
+          "level_req": 18,
+          "times": 5,
+          "energy": 5,
+          "money": 200,
+          "exp": 20,
+          "drops": "421000001,421000002,421000003"
+        },
+        {
+          "index": 2,
+          "name": "普通",
+          "icon": "xdz2_2",
+          "level_req": 30,
+          "times": 5,
+          "energy": 10,
+          "money": 400,
+          "exp": 40,
+          "drops": "431000001,431000002,441000003"
+        },
+        {
+          "index": 3,
+          "name": "困难",
+          "icon": "xdz2_3",
+          "level_req": 55,
+          "times": 5,
+          "energy": 15,
+          "money": 600,
+          "exp": 60,
+          "drops": "441000001,441000002,441000003,451000001,451000003"
+        }
+      ]
+    }
+  ]
+}

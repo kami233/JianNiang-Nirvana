@@ -1,0 +1,354 @@
+{
+  "source": "Model/Play/BattleShop/UIBattleShop.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIBattleShop",
+      "passThrough": "false",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "50%-425"
+      },
+      "Content": {
+        "w": "640",
+        "h": "792"
+      }
+    },
+    "children": [
+      {
+        "tag": "Layer",
+        "attrs": {
+          "passThrough": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Node",
+            "attrs": {
+              "zOrder": "-1"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": [
+              {
+                "tag": "Layer",
+                "attrs": {
+                  "passThrough": "false",
+                  "visible": "true"
+                },
+                "props": {
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Scale9Sprite",
+                    "attrs": {
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Frame": {
+                        "file": "Res/UIPlay/k-scale.png"
+                      },
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Layer",
+                "attrs": {
+                  "passThrough": "false",
+                  "visible": "true"
+                },
+                "props": {
+                  "Content": {
+                    "w": "100%",
+                    "h": "70"
+                  },
+                  "Pos": {
+                    "relative": "LeftTop",
+                    "x": "0",
+                    "y": "60"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "1"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Scale9Sprite",
+                    "attrs": {
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Frame": {
+                        "file": "Res/UIPlay/k-scale.png"
+                      },
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "id": "idMidSprite"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/beijing-mid.png"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Content": {
+                    "w": "640",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "id": "idTitleSprite"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "59"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "1"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/beijing-title.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-12"
+                  },
+                  "Frame": {
+                    "file": "Res/UIDec/zs_diaojia.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idWinClose",
+                  "touchHandler": "idBack_OnTouch",
+                  "visible": "true"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-265",
+                    "y": "30"
+                  },
+                  "PreSize": {
+                    "w": "65",
+                    "h": "72"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/btn-back.png"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBackSelf",
+              "touchHandler": "idBackSelf_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idMainTitle",
+              "fntFile": "Res/UIFont/30haohan.fnt",
+              "text": "荣誉商店"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "5",
+                "y": "27"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "zOrder": "1"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-291",
+                "y": "-78"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/di2.png"
+              },
+              "PreSize": {
+                "w": "583",
+                "h": "50"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "fontSize": "25",
+                  "text": "拥有荣誉币：",
+                  "color": "FFEABD"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "20",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idBattleCoin",
+                      "fontSize": "25",
+                      "color": "9be651"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Left",
+                        "x": "150",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "LuaTableView",
+            "attrs": {
+              "id": "idItemView",
+              "direction": "1",
+              "fillOrder": "0",
+              "cellNum": "0",
+              "cellTemplate": "UIBattleShopCell",
+              "updateHandler": "Item_Update",
+              "cellTouchHandler": "Item_Touch",
+              "highlightHandler": "Item_HighLight",
+              "bounces": "true",
+              "scrollHandler": "Item_Scroll"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "30"
+              },
+              "ViewSize": {
+                "w": "640",
+                "h": "100%-120"
+              },
+              "CellSize": {
+                "w": "640",
+                "h": "128"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

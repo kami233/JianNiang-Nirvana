@@ -1,0 +1,260 @@
+{
+  "file": "assets/Model/Play/Shop/UIShop.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 798.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 340.0,
+        "w": 640.0,
+        "h": 798.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/LabelBMFont",
+      "id": "",
+      "tag": "LabelBMFont",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Button#idItem",
+      "id": "idItem",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 174.0,
+        "y": 550.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 259.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 44.5,
+        "y": 554.5,
+        "w": 259.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/Market/shop-nor.png",
+      "visible": "true",
+      "touchHandler": "idItem_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Button#idEnergy",
+      "id": "idEnergy",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 454.0,
+        "y": 550.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 259.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 324.5,
+        "y": 554.5,
+        "w": 259.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/Market/shop-nor.png",
+      "visible": "true",
+      "touchHandler": "idEnergy_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Button#idCardCapacity",
+      "id": "idCardCapacity",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 454.0,
+        "y": 420.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 259.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 324.5,
+        "y": 684.5,
+        "w": 259.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/Market/shop-nor.png",
+      "visible": "true",
+      "touchHandler": "idCardCapacity_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Button#idFabaoCapacity",
+      "id": "idFabaoCapacity",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 174.0,
+        "y": 420.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 259.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 44.5,
+        "y": 684.5,
+        "w": 259.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/Market/shop-nor.png",
+      "visible": "true",
+      "touchHandler": "idFabaoCapacity_OnTouch"
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 8,
+    "inferred_anchor_count": 7,
+    "unknown_size_count": 3,
+    "visual_node_count": 5,
+    "visual_unknown_size_count": 1,
+    "visual_unknown_size_ratio": 0.2
+  }
+}

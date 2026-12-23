@@ -1,0 +1,150 @@
+{
+  "source": "Model/Play/BattleRanking/UIBattleRankingCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UIBattleRankingCell"
+    },
+    "props": {
+      "Content": {
+        "w": "640",
+        "h": "48"
+      }
+    },
+    "children": [
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idLayer"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "48"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idBack"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di4.png"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "-30",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Content": {
+                "w": "549",
+                "h": "45"
+              },
+              "PreSize": {
+                "w": "549",
+                "h": "45"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idSortBack"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Scale": {
+                "x": "1",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "14%-5",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idSort",
+              "fntFile": "Res/UIFont/pai25haohan.fnt"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Scale": {
+                "x": "1",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "14%",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idName",
+              "fontSize": "25",
+              "color": "FFD15F"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "45%",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idHurt",
+              "fontSize": "25",
+              "color": "FFFBF0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "76%",
+                "y": "0"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

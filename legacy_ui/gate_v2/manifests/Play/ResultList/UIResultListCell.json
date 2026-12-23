@@ -1,0 +1,740 @@
+{
+  "file": "assets/Model/Play/ResultList/UIResultListCell.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell",
+      "id": "",
+      "tag": "TableViewCell",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 320.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 818.0,
+        "w": 640.0,
+        "h": 320.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer",
+      "id": "idLayer",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 320.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 818.0,
+        "w": 640.0,
+        "h": 320.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idBack",
+      "id": "idBack",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 978.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": "Res/UIPlay/ResultList/resultitem-nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Sprite#idSaodangBj",
+      "id": "idSaodangBj",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": -10.0,
+        "y": -45.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 316.0,
+        "h": 49.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 152.0,
+        "y": 838.5,
+        "w": 316.0,
+        "h": 49.0
+      },
+      "asset": "Res/UIPlay/FB/saodang_bj.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/LabelTTF#idName",
+      "id": "idName",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -45.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 863.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -40.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 550.0,
+        "h": 270.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 45.0,
+        "y": 858.0,
+        "w": 550.0,
+        "h": 270.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/LabelTTF#idExpLB",
+      "id": "idExpLB",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 55.0,
+        "y": 216.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 912.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/LabelTTF#idExpLB/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 80.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 36.0,
+        "h": 38.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 162.0,
+        "y": 893.0,
+        "w": 36.0,
+        "h": 38.0
+      },
+      "asset": "Res/UIPlay/exp.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/LabelTTF#idExpLB/LabelTTF#idExp",
+      "id": "idExp",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 110.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 210.0,
+        "y": 912.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/LabelTTF#idMoneyLB",
+      "id": "idMoneyLB",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 275.0,
+        "y": 216.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 912.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/LabelTTF#idMoneyLB/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 90.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 34.0,
+        "h": 25.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 393.0,
+        "y": 899.5,
+        "w": 34.0,
+        "h": 25.0
+      },
+      "asset": "Res/UIPlay/prop-money.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/LabelTTF#idMoneyLB/LabelTTF#idMoney",
+      "id": "idMoney",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 130.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 450.0,
+        "y": 912.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 50.0,
+        "y": 27.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 550.0,
+        "h": 270.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -180.0,
+        "y": 966.0,
+        "w": 550.0,
+        "h": 270.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem1",
+      "id": "idItem1",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 60.0,
+        "y": 121.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -120.0,
+        "y": 1114.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem2",
+      "id": "idItem2",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 170.0,
+        "y": 121.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -10.0,
+        "y": 1114.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem3",
+      "id": "idItem3",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 280.0,
+        "y": 121.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 1114.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem4",
+      "id": "idItem4",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 390.0,
+        "y": 121.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 210.0,
+        "y": 1114.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem5",
+      "id": "idItem5",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 60.0,
+        "y": 13.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -120.0,
+        "y": 1222.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem6",
+      "id": "idItem6",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 170.0,
+        "y": 13.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -10.0,
+        "y": 1222.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem7",
+      "id": "idItem7",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 280.0,
+        "y": 13.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 1222.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem8",
+      "id": "idItem8",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 390.0,
+        "y": 13.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 210.0,
+        "y": 1222.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem9",
+      "id": "idItem9",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 4330.0,
+        "y": 13.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 4150.0,
+        "y": 1222.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Layer#idLayer/Node/Menu/MenuItem#idItem10",
+      "id": "idItem10",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 4440.0,
+        "y": 13.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 4260.0,
+        "y": 1222.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 24,
+    "inferred_anchor_count": 17,
+    "unknown_size_count": 17,
+    "visual_node_count": 19,
+    "visual_unknown_size_count": 16,
+    "visual_unknown_size_ratio": 0.842105
+  }
+}

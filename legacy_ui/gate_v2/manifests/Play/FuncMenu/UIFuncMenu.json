@@ -1,0 +1,740 @@
+{
+  "file": "assets/Model/Play/FuncMenu/UIFuncMenu.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer",
+      "id": "idNeiRongLayer",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 84.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 522.0,
+        "h": 48.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1006.0,
+        "w": 522.0,
+        "h": 48.0
+      },
+      "asset": "Res/UIPlay/MainMenu/di2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList",
+      "id": "idMenuList",
+      "tag": "Layer",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -508.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 508.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Sprite#idMenuListBack",
+      "id": "idMenuListBack",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -96.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 604.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 29.0,
+        "h": 604.0
+      },
+      "asset": "Res/UIPlay/MainMenu/zuobian.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idFenJie",
+      "id": "idFenJie",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -90.0,
+        "y": 634.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 86.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 945.0,
+        "w": 86.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn-fenjie-nor.png",
+      "visible": "true",
+      "touchHandler": "idFenJie_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idBeiBao",
+      "id": "idBeiBao",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -90.0,
+        "y": 565.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 86.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1014.0,
+        "w": 86.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn_beibao_normal.png",
+      "visible": "true",
+      "touchHandler": "idBeiBao_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idBeiBao/NodeRGBA#idTagBackNotice",
+      "id": "idTagBackNotice",
+      "tag": "NodeRGBA",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1081.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idRenWu",
+      "id": "idRenWu",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -90.0,
+        "y": 496.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 86.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1083.0,
+        "w": 86.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn_rw_normal.png",
+      "visible": "true",
+      "touchHandler": "idRenWu_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idRenWu/NodeRGBA#idDailyTaskNotice",
+      "id": "idDailyTaskNotice",
+      "tag": "NodeRGBA",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1150.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idJiangLi",
+      "id": "idJiangLi",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -90.0,
+        "y": 427.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 86.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1152.0,
+        "w": 86.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn_jl_normal.png",
+      "visible": "true",
+      "touchHandler": "idJiangLi_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idJiangLi/NodeRGBA#idTaskNotice",
+      "id": "idTaskNotice",
+      "tag": "NodeRGBA",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1219.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idHaoYou",
+      "id": "idHaoYou",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -90.0,
+        "y": 358.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 86.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1221.0,
+        "w": 86.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn_friend_normal.png",
+      "visible": "true",
+      "touchHandler": "idHaoYou_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idTuJian",
+      "id": "idTuJian",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -90.0,
+        "y": 289.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 86.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1290.0,
+        "w": 86.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn-tujian-nor.png",
+      "visible": "true",
+      "touchHandler": "idTuJian_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Layer#idMenuList/Button#idGongLue",
+      "id": "idGongLue",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -90.0,
+        "y": 220.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 86.0,
+        "h": 67.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -90.0,
+        "y": 1359.0,
+        "w": 86.0,
+        "h": 67.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn_gl_normal.png",
+      "visible": "true",
+      "touchHandler": "idGongLue_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Sprite#idMoveChiLun",
+      "id": "idMoveChiLun",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 70.0,
+        "y": 135.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 70.0,
+        "y": 1003.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": "Res/UIPlay/MainMenu/chilun.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Sprite#idHouChi2",
+      "id": "idHouChi2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 95.0,
+        "y": 155.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 62.0,
+        "h": 63.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 64.0,
+        "y": 951.5,
+        "w": 62.0,
+        "h": 63.0
+      },
+      "asset": "Res/UIPlay/MainMenu/icon_gnzs_2.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Sprite#idHouChi1",
+      "id": "idHouChi1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 3.0,
+        "y": 190.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 51.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -22.5,
+        "y": 922.5,
+        "w": 51.0,
+        "h": 51.0
+      },
+      "asset": "Res/UIPlay/MainMenu/icon_gnzs_3.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Sprite#idFuncBack",
+      "id": "idFuncBack",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 38.0,
+        "y": 142.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 120.0,
+        "h": 120.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -22.0,
+        "y": 936.0,
+        "w": 120.0,
+        "h": 120.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn-gongneng2-nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 82.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 99.0,
+        "h": 120.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 936.0,
+        "w": 99.0,
+        "h": 120.0
+      },
+      "asset": "Res/UIPlay/MainMenu/btn-gongneng-nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Sprite/NodeRGBA#idTotalNum",
+      "id": "idTotalNum",
+      "tag": "NodeRGBA",
+      "depth": 4,
+      "relative": "RightTop",
+      "xml_pos": {
+        "x": -10.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 89.0,
+        "y": 936.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Button#idFuncBtn",
+      "id": "idFuncBtn",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 38.0,
+        "y": 142.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 120.0,
+        "h": 120.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -22.0,
+        "y": 936.0,
+        "w": 120.0,
+        "h": 120.0
+      },
+      "asset": "Res/UIPlay/1px.png",
+      "visible": "true",
+      "touchHandler": "idFuncBtn_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idNeiRongLayer/Sprite#idQianChi1",
+      "id": "idQianChi1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 8.5,
+        "y": 85.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 57.0,
+        "h": 57.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -20.0,
+        "y": 1024.5,
+        "w": 57.0,
+        "h": 57.0
+      },
+      "asset": "Res/UIPlay/MainMenu/icon_gnzs_1.png",
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 24,
+    "inferred_anchor_count": 7,
+    "unknown_size_count": 6,
+    "visual_node_count": 16,
+    "visual_unknown_size_count": 1,
+    "visual_unknown_size_ratio": 0.0625
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "version": "R0.10A8N.SOURCE_METHOD_EVIDENCE.v1",
+  "original_path": "assets/Model/Play/Master/SCBaseInfo.lua",
+  "original_file_sha256": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+  "verified_getters": 16,
+  "verified_mutators": 16,
+  "selected_methods": {
+    "GetLevel": {
+      "kind": "getter",
+      "field": "m_level",
+      "definition_count": 1,
+      "line": 376,
+      "sha256_normalized": "2669F8AB9D49DA3670074020BD8AEA35EF016A6CD9E455E0C3256F70B7A8FFE8",
+      "source": "function GetLevel(self)\n\treturn self.m_info.m_level;\nend\n"
+    },
+    "GetExp": {
+      "kind": "getter",
+      "field": "m_exp",
+      "definition_count": 1,
+      "line": 386,
+      "sha256_normalized": "125324269E975336265E5613AD72FE204239AC972293D9D8D5207442E4545325",
+      "source": "function GetExp(self)\n\treturn self.m_info.m_exp;\nend\n"
+    },
+    "GetMasterName": {
+      "kind": "getter",
+      "field": "m_name",
+      "definition_count": 1,
+      "line": 383,
+      "sha256_normalized": "AE1C71389E1369B68A8CA6E43F8CAA23F0D26148A65874759540398C62503A69",
+      "source": "function GetMasterName(self)\n\treturn self.m_info.m_name;\nend\n"
+    },
+    "GetGold": {
+      "kind": "getter",
+      "field": "m_gold",
+      "definition_count": 1,
+      "line": 389,
+      "sha256_normalized": "FF6832D65DD2940EB6247EDC4AE1A32FBAFFEC56640F627C65070332DE2A7A64",
+      "source": "function GetGold(self)\n\treturn self.m_info.m_gold;\nend\n"
+    },
+    "GetMoney": {
+      "kind": "getter",
+      "field": "m_money",
+      "definition_count": 1,
+      "line": 392,
+      "sha256_normalized": "C8E2980D942312097CEB0A0F24E8D0CC3321395CABC0287C1E9DB390BB42F18C",
+      "source": "function GetMoney(self)\n\treturn self.m_info.m_money;\nend\n"
+    },
+    "GetEnergy": {
+      "kind": "getter",
+      "field": "m_energy",
+      "definition_count": 1,
+      "line": 370,
+      "sha256_normalized": "2890DE5B0760C0E75050A4591C7AD53BCD0501DED01C676D0C20912D9060FD62",
+      "source": "function GetEnergy(self)\n\treturn self.m_info.m_energy; --当前购买燃料次数\nend\n"
+    },
+    "GetEnergyRestoreLeft": {
+      "kind": "getter",
+      "field": "m_energy_restore_seconds_left",
+      "definition_count": 1,
+      "line": 552,
+      "sha256_normalized": "4F4A831B70B28C40B07EB907CCE11BA972F6ED3C0CCB273960EC70250F995B5E",
+      "source": "function GetEnergyRestoreLeft(self)\n\treturn self.m_info.m_energy_restore_seconds_left\nend\n"
+    },
+    "GetRecharge": {
+      "kind": "getter",
+      "field": "m_total_gold_charged",
+      "definition_count": 1,
+      "line": 566,
+      "sha256_normalized": "32D982CC059BEFB13914E4CD9FE58B4A7B5AEEA9E031A85863788C279BA8BBF5",
+      "source": "function GetRecharge(self)\n\tif not self.m_info then\n\t\treturn 0\n\tend\n\treturn self.m_info.m_total_gold_charged\nend\n"
+    },
+    "GetPrestige": {
+      "kind": "getter",
+      "field": "m_prestige",
+      "definition_count": 2,
+      "line": 595,
+      "sha256_normalized": "0A4C7C8BBC65C44925DA7D457107DC00DFCEED8BCDF3D1C678016071B1E30354",
+      "source": "function GetPrestige(self)\n\treturn self.m_info.m_prestige\nend\n"
+    },
+    "GetRp": {
+      "kind": "getter",
+      "field": "m_rp",
+      "definition_count": 1,
+      "line": 395,
+      "sha256_normalized": "B54E8F1E41C4D26F6ED252FDF4F944F914890F8A4A7A7D5D27BC6D180900B941",
+      "source": "function GetRp(self)\n\treturn self.m_info.m_rp\nend\n"
+    },
+    "GetMapId": {
+      "kind": "getter",
+      "field": "m_map_id",
+      "definition_count": 1,
+      "line": 922,
+      "sha256_normalized": "D409BCB4EABF9DDA46711A564677E80F832B0AF8B8554F2E3831BC4CC4A83E91",
+      "source": "function GetMapId(self)\n\treturn self.m_info.m_map_id\nend\n"
+    },
+    "GetIcon": {
+      "kind": "getter",
+      "field": "m_icon",
+      "definition_count": 1,
+      "line": 929,
+      "sha256_normalized": "2C31BC0065D92BC724F074C7794B15C8D326E9BA9D445A977D86356810F23086",
+      "source": "function GetIcon(self)\n\treturn self.m_info.m_icon\nend\n"
+    },
+    "GetSignIn": {
+      "kind": "getter",
+      "field": "m_signed_in",
+      "definition_count": 1,
+      "line": 431,
+      "sha256_normalized": "41AEE6CC8BFE71992F1EC0C1CA2A754D59A54369617B1463D5A047A528CB064E",
+      "source": "function GetSignIn(self)\n\treturn self.m_info.m_signed_in\nend\n"
+    },
+    "GetSignInStep": {
+      "kind": "getter",
+      "field": "m_sign_in_step",
+      "definition_count": 1,
+      "line": 438,
+      "sha256_normalized": "3D0FF31D26225A4DEEAC702239A28047C44C352EE3F875E6D4B94EE47D712A3C",
+      "source": "function GetSignInStep(self)\n\treturn self.m_info.m_sign_in_step\nend\n"
+    },
+    "GetSearchTimes": {
+      "kind": "getter",
+      "field": "m_search_times",
+      "definition_count": 1,
+      "line": 1063,
+      "sha256_normalized": "121D5B80D2DE1D49674FF99B8E3B6847C61F57D70AA723454C852ABEF63DAB85",
+      "source": "function GetSearchTimes(self) -- 可探索的次数\n\tlocal tmp = self.m_info.m_search_times\n\treturn self.m_info.m_search_times\nend\n\n"
+    },
+    "GetVipLevel": {
+      "kind": "getter",
+      "field": "m_total_gold_charged",
+      "definition_count": 1,
+      "line": 964,
+      "sha256_normalized": "435AAFD9A39BD5F5A20208932982EB3348D469EFC40EE3B2638BF88279F63C42",
+      "source": "function GetVipLevel(self)\n\tlocal totalgold = GetRecharge(self)\n\tfor i=0,#Model.Config.Vip do\n\t\tif totalgold < Model.Config.Vip[i].gold_charged then\n\t\t\treturn i-1\n\t\tend\n\tend\n\treturn #Model.Config.Vip\nend\n"
+    },
+    "SetMoney": {
+      "kind": "mutator",
+      "field": "m_money",
+      "event": "Event_Money_Changed",
+      "dispatches_in_source": [
+        "Event_Money_Changed"
+      ],
+      "definition_count": 1,
+      "line": 740,
+      "sha256_normalized": "A9FA29B268B575AFC939DA774FFE6A838F5AA55E119321ABFFAFDF0CD8AD2E5A",
+      "source": "function SetMoney(self,n)\n\tself.m_info.m_money = n;\n\tself:DispatchEvent(\"Event_Money_Changed\")\nend\n"
+    },
+    "SetGold": {
+      "kind": "mutator",
+      "field": "m_gold",
+      "event": "Event_Gold_Changed",
+      "dispatches_in_source": [
+        "Event_Gold_Changed"
+      ],
+      "definition_count": 1,
+      "line": 756,
+      "sha256_normalized": "0A28B1C036B11481F643AF6BEC63FAF1E2AB10D02A8EB1B50DCB9292AD037F64",
+      "source": "function SetGold(self,n)\n\tself.m_info.m_gold = n;\n\tself:DispatchEvent(\"Event_Gold_Changed\")\nend\n"
+    },
+    "SetEnergy": {
+      "kind": "mutator",
+      "field": "m_energy",
+      "event": "Event_Energy_Changed",
+      "dispatches_in_source": [
+        "Event_Energy_Changed"
+      ],
+      "definition_count": 1,
+      "line": 826,
+      "sha256_normalized": "773C7202C769CDCD9147D8FCC5860D45C951398E37F84C627A5B31AAB46289F6",
+      "source": "function SetEnergy(self,n,addnum)\n\t-- if n < 0 then\n\t-- \tn = 0\n\t-- end\n\tself.m_info.m_energy = n;\n\tself:DispatchEvent(\"Event_Energy_Changed\")\n--\tif addnum>0 then\n--\t\tBrocast:ShowMessage(\"你获得了\"..addnum..\"点燃料，当前燃料为:\"..self.m_info.m_energy)\n--\telse\n--\t\tBrocast:ShowMessage(\"你消耗了\"..(0-addnum)..\"点燃料，当前燃料为:\"..self.m_info.m_energy)\n--\tend\nend\n"
+    },
+    "SetMasterName": {
+      "kind": "mutator",
+      "field": "m_name",
+      "event": "Event_Name_Changed",
+      "dispatches_in_source": [
+        "Event_Name_Changed"
+      ],
+      "definition_count": 1,
+      "line": 379,
+      "sha256_normalized": "55672EDFD7F473B7481797B75588C9797CFE840C680DE894CA721AF79733E201",
+      "source": "function SetMasterName(self,str)\n\tself.m_info.m_name = str;\n\tself:DispatchEvent(\"Event_Name_Changed\")\nend\n"
+    },
+    "SetRecharge": {
+      "kind": "mutator",
+      "field": "m_total_gold_charged",
+      "event": "Event_Recharge_Changed",
+      "dispatches_in_source": [
+        "Event_Recharge_Changed"
+      ],
+      "definition_count": 1,
+      "line": 576,
+      "sha256_normalized": "BBD0C7B209E382BBDAD4EE6DADA3F90D3B374E31459299C9C461A0FA1BBBAB3D",
+      "source": "function SetRecharge(self,n)\n\tself.m_info.m_total_gold_charged = n\n\tself:DispatchEvent(\"Event_Recharge_Changed\")\nend\n"
+    },
+    "SetEnergyRestorSecondsLeft": {
+      "kind": "mutator",
+      "field": "m_energy_restore_seconds_left",
+      "event": "Event_Energy_Changed",
+      "dispatches_in_source": [
+        "Event_Energy_Changed"
+      ],
+      "definition_count": 1,
+      "line": 555,
+      "sha256_normalized": "999A561A960BE62409A74C75E36381B217E139673C10F35C5C27D2497D32753D",
+      "source": "function SetEnergyRestorSecondsLeft(self,n)\n\tself.m_info.m_energy_restore_seconds_left = n\n\tself:DispatchEvent(\"Event_Energy_Changed\")\nend\n"
+    },
+    "SetSignIn": {
+      "kind": "mutator",
+      "field": "m_signed_in",
+      "event": "Event_SignIn_Changed",
+      "dispatches_in_source": [
+        "Event_SignIn_Changed"
+      ],
+      "definition_count": 1,
+      "line": 434,
+      "sha256_normalized": "352A0665D96E8EC3681CC8FF3B558FEA1209CFD805A7351CBC5F16D5E2A66A4B",
+      "source": "function SetSignIn(self,n)\n\tself.m_info.m_signed_in = n\n\tself:DispatchEvent(\"Event_SignIn_Changed\")\nend\n"
+    },
+    "SetIcon": {
+      "kind": "mutator",
+      "field": "m_icon",
+      "event": null,
+      "dispatches_in_source": [],
+      "definition_count": 1,
+      "line": 932,
+      "sha256_normalized": "919597C767CF3BB57081B54CD06626C1CA4B03B994F516E62F0B8D16FA0ADE58",
+      "source": "function SetIcon(self, itemId)\n\tself.m_info.m_icon = itemId\nend\n"
+    },
+    "SetMapId": {
+      "kind": "mutator",
+      "field": "m_map_id",
+      "event": "Event_MapId_Changed",
+      "dispatches_in_source": [
+        "Event_MapId_Changed"
+      ],
+      "definition_count": 1,
+      "line": 925,
+      "sha256_normalized": "3B1972937607097D241C14FC46BACA9C54A23945BF98CEED6537851E2251A659",
+      "source": "function SetMapId(self,n)\n\tself.m_info.m_map_id = n\n\tself:DispatchEvent(\"Event_MapId_Changed\")\nend\n"
+    },
+    "SetRp": {
+      "kind": "mutator",
+      "field": "m_rp",
+      "event": "Event_RP_Changed",
+      "dispatches_in_source": [
+        "Event_RP_Changed"
+      ],
+      "definition_count": 1,
+      "line": 398,
+      "sha256_normalized": "7AFADF81C04A5307F6B0CB2F204A4ECAD29916664BA1A8D2B7439AE58F3A303D",
+      "source": "function SetRp(self,n)\n\tself.m_info.m_rp = n\n\tself:DispatchEvent(\"Event_RP_Changed\")\nend\n"
+    },
+    "SetSearchTimes": {
+      "kind": "mutator",
+      "field": "m_search_times",
+      "event": "Event_SearchTimes_Changed",
+      "dispatches_in_source": [
+        "Event_SearchTimes_Changed"
+      ],
+      "definition_count": 1,
+      "line": 1068,
+      "sha256_normalized": "42D01D7F78DC53A3C92FD7AF6E0122FAD5AF9D69ABB7A7BE99C5CB896ED7F0E8",
+      "source": "function SetSearchTimes(self,n)\n\tself.m_info.m_search_times = n\n\tself:DispatchEvent(\"Event_SearchTimes_Changed\")\nend\n\n"
+    },
+    "AddMoney": {
+      "kind": "mutator",
+      "field": "m_money",
+      "event": "Event_Money_Changed",
+      "dispatches_in_source": [
+        "Event_Money_Changed"
+      ],
+      "definition_count": 1,
+      "line": 744,
+      "sha256_normalized": "308D445BB1EBACA9BC0C62E6FA9DD8097DAACC09FC3A5A53755A7E3BA97A7A74",
+      "source": "function AddMoney(self,n)\n\tif not n or n == 0 then\n\t\treturn\n\tend\n\tself.m_info.m_money = self.m_info.m_money + n;\n\tself:DispatchEvent(\"Event_Money_Changed\")\n--\tif n > 0 then\n--\t\tBrocast:ShowMessage(\"你获得了\"..n..\"金币，当前资源为:\"..self.m_info.m_money)\n--\telse\n--\t\tBrocast:ShowMessage(\"你失去了\"..(0-n)..\"金币，当前资源为:\"..self.m_info.m_money)\n--\tend\nend\n"
+    },
+    "AddRecharge": {
+      "kind": "mutator",
+      "field": "m_total_gold_charged",
+      "event": "Event_Recharge_Changed",
+      "dispatches_in_source": [
+        "Event_Recharge_Changed"
+      ],
+      "definition_count": 1,
+      "line": 572,
+      "sha256_normalized": "84A499F59AAC1750D81EDEAC63946C6B8753223A18F599C3189B390456B66F97",
+      "source": "function AddRecharge(self,n)\n\tself.m_info.m_total_gold_charged = self.m_info.m_total_gold_charged + n\n\tself:DispatchEvent(\"Event_Recharge_Changed\")\nend\n"
+    },
+    "AddSignInStep": {
+      "kind": "mutator",
+      "field": "m_sign_in_step",
+      "event": "Event_SignIn_Changed",
+      "dispatches_in_source": [
+        "Event_SignIn_Changed"
+      ],
+      "definition_count": 1,
+      "line": 441,
+      "sha256_normalized": "B5934A97C7230F321380FF62FFD9B7AF4D36438580F2BAE2A4F943C6E185677B",
+      "source": "function AddSignInStep(self,n)\n\tself.m_info.m_sign_in_step = self.m_info.m_sign_in_step + (n or 1)\n\tself:DispatchEvent(\"Event_SignIn_Changed\")\nend\n"
+    },
+    "AddEnergy": {
+      "kind": "mutator",
+      "field": "m_energy",
+      "event": "Event_Energy_Changed",
+      "dispatches_in_source": [
+        "Event_Energy_Changed"
+      ],
+      "definition_count": 1,
+      "line": 859,
+      "sha256_normalized": "6A369EA42D4D350094CC9E59D60C56F7F31481768788D7DBAC508169C10A8833",
+      "source": "function AddEnergy(self,n,bLimited)\n\tif not n or n == 0 then\n\t\treturn\n\tend\n\tif bLimited and self.m_info.m_energy >= 100 and n>0 then\n\t\treturn\n\tend\n\tif self.m_info.m_energy<=0 and n<0 then\n\t\treturn\n\tend\n\tself.m_info.m_energy = self.m_info.m_energy + n;\n\tif self.m_info.m_energy >= 255 then\n\t\tself.m_info.m_energy = 255\n\tend\n\t-- if self.m_info.m_energy < 0 then\n\t-- \tself.m_info.m_energy = 0\n\t-- end\n\tself:DispatchEvent(\"Event_Energy_Changed\")\nend\n"
+    },
+    "AddSearchTimes": {
+      "kind": "mutator",
+      "field": "m_search_times",
+      "event": "Event_SearchTimes_Changed",
+      "dispatches_in_source": [
+        "Event_SearchTimes_Changed",
+        "Event_Energy_Changed"
+      ],
+      "definition_count": 1,
+      "line": 1073,
+      "sha256_normalized": "4AAF451B702D92AFD224779B9F200F14E04E6C2E2A097F444C50CBD5F7E5B2EA",
+      "source": "function AddSearchTimes(self,n)\n\tif not n or n == 0 then\n\t\treturn\n\tend\n\tif self.m_info.m_search_times >= 30 and n>0 then\n\t\treturn\n\tend\n\tif self.m_info.m_search_times<=0 and n<0 then\n\t\treturn\n\tend\n\tself.m_info.m_search_times = self.m_info.m_search_times + n;\n\tif self.m_info.m_search_times >= 30 then\n\t\tself.m_info.m_search_times = 30\n\tend\n\tself:DispatchEvent(\"Event_SearchTimes_Changed\")\n\t--self:DispatchEvent(\"Event_Energy_Changed\")\nend\n\n"
+    }
+  },
+  "deliberately_blocked_cross_module_operations": [
+    "AddGold",
+    "SetLevel",
+    "AddLevel",
+    "AddExp",
+    "AddPrestige",
+    "DailyReset",
+    "UpdateTimer"
+  ],
+  "source_definition_count": 232,
+  "distinct_source_names": 229,
+  "effective_definition_rule": "Lua last function declaration with same name wins"
+}

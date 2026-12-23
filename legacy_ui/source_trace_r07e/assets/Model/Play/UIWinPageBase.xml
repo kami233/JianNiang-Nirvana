@@ -1,0 +1,46 @@
+<UI xmlns="http://tempuri.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://tempuri.org/
+C:\CCLReader.xsd">
+	<Node zOrder="1">
+		<Content w="100%" h="100%"></Content>
+		<Childs>		
+			<Sprite id="idPageSprite" visible="false"> <!--隐藏当前页面索引-->
+				<Pos relative="LeftBottom" x="27" y="-2"></Pos>
+				<Anchor x="0" y="0"></Anchor>
+				<Frame file="Res/UIPlay/CardList/page.png"></Frame>
+				<Childs>				
+					<LabelTTF id="idPage" fontSize="20" text="" color="cfa657">
+						<Anchor x="0.5" y="0.5"></Anchor>
+						<Pos relative="Center" x="0" y="0"></Pos>
+					</LabelTTF>
+				</Childs>
+			</Sprite>
+			<Sprite id="idCountSprite">
+				<Pos relative="LeftBottom" x="255" y="-2"></Pos>
+				<Anchor x="0" y="0"></Anchor>
+				<Frame file="Res/UIPlay/CardList/count.png"></Frame>
+				<Childs>				
+					<LabelTTF id="idTotalNum" fontSize="20" text="" color="cfa657">
+						<Anchor x="0.5" y="0.5"></Anchor>
+						<Pos relative="Center" x="0" y="0"></Pos>
+					</LabelTTF>
+				</Childs>
+			</Sprite>
+			<Button id="idPrePage"  touchHandler="idPrePage_OnTouch" visible="false">
+				<Pos relative="Center" x="-100" y="-350"></Pos>
+				<Normal text="idPre" fontSize="30"></Normal>
+			</Button>
+			<Button id="idNextPage"  touchHandler="idNextPage_OnTouch" visible="false">
+				<Pos relative="Center" x="100" y="-350"></Pos>
+				<Normal text="idNext" fontSize="30"></Normal>
+			</Button>
+			<Sprite id="idLeftArrow" visible="false">
+				<Pos relative="LeftBottom" x="14" y="50%"></Pos>
+				<Frame file="Res/UIPlay/arrow-left.png"></Frame>
+			</Sprite>
+			<Sprite id="idRightArrow" visible="false">
+				<Pos relative="LeftBottom" x="632" y="50%"></Pos>
+				<Frame file="Res/UIPlay/arrow-right.png"></Frame>
+			</Sprite>
+		</Childs>
+	</Node>
+</UI>

@@ -1,0 +1,236 @@
+{
+  "source": "Model/Play/Market/UIMarket.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIMarket",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "2"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "83"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-316"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idDescView"
+        },
+        "props": {},
+        "children": []
+      },
+      {
+        "tag": "Menu",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "90",
+            "y": "97"
+          },
+          "Scale": {
+            "x": "1",
+            "y": "1"
+          }
+        },
+        "children": [
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage1",
+              "norFile": "Res/UIPlay/tab-nor4.png",
+              "selFile": "Res/UIPlay/tab-sel4.png",
+              "tapHandler": "idPage1_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "120",
+                "y": "-65"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "fntFile": "Res/UIFont/35haohan.fnt",
+                  "text": "道具"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "5",
+                    "y": "-3"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage2",
+              "norFile": "Res/UIPlay/tab-nor4.png",
+              "selFile": "Res/UIPlay/tab-sel4.png",
+              "tapHandler": "idPage2_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "298",
+                "y": "-65"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "fntFile": "Res/UIFont/35haohan.fnt",
+                  "text": "礼包"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "5",
+                    "y": "-3"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "NodeRGBA",
+                "attrs": {
+                  "bind": "UINoticeBase",
+                  "opacityCC": "true",
+                  "id": "idVipGiftNum"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "RightTop",
+                    "x": "-20",
+                    "y": "-15"
+                  },
+                  "Content": {
+                    "w": "0",
+                    "h": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idShowAnimation",
+                      "visible": "true"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0.5",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "-36",
+                        "y": "-50"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idBack",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Frame": {
+                        "file": "Res/UIPlay/num-tip.png"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idNum",
+                      "fontSize": "18"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idPay",
+          "touchHandler": "idPay_OnTouch",
+          "zoomEnabled": "false",
+          "zOrder": "1",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "245",
+            "y": "32"
+          },
+          "PreSize": {
+            "w": "90",
+            "h": "90"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/Market/pay_btn_nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/Market/pay_btn_sel.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idClose",
+          "touchHandler": "idClose_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "-265",
+            "y": "30"
+          },
+          "PreSize": {
+            "w": "65",
+            "h": "72"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-back.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

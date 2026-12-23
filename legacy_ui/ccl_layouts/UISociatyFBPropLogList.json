@@ -1,0 +1,142 @@
+{
+  "source": "Model/Play/SociatyFBPropLogList/UISociatyFBPropLogList.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyFBPropLogList",
+      "passThrough": "false"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "70"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-316"
+      }
+    },
+    "children": [
+      {
+        "tag": "Layer",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "80"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-18"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di2.png"
+              },
+              "Content": {
+                "w": "90%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "visible": "true"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/kuang_1.png"
+              },
+              "Content": {
+                "w": "85%+1",
+                "h": "100%-30"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "-1",
+                "y": "-100%+17"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "ScrollView",
+            "attrs": {
+              "id": "idView",
+              "direction": "1",
+              "bounces": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "-4",
+                "y": "17"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%-8"
+              },
+              "ViewSize": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": [
+              {
+                "tag": "LuaTableView",
+                "attrs": {
+                  "id": "idItemView",
+                  "direction": "1",
+                  "cellTemplate": "UISociatyFBPropLogListCell",
+                  "updateHandler": "Item_Update",
+                  "cellTouchHandler": "Item_Touch",
+                  "highlightHandler": "Item_HighLight",
+                  "scrollHandler": "Item_Scroll",
+                  "bounces": "true"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "ViewSize": {
+                    "w": "640",
+                    "h": "96%"
+                  },
+                  "CellSize": {
+                    "w": "640",
+                    "h": "129"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

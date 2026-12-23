@@ -1,0 +1,272 @@
+{
+  "source": "Model/Play/SociatyFBList/UISociatyFBListCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UISociatyFBListCell"
+    },
+    "props": {
+      "Content": {
+        "w": "640",
+        "h": "131"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idBack",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Scale": {
+            "x": "1",
+            "y": "1"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/SociatyFB/sociatyFBBG.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idHeadCon",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-238.5",
+            "y": "1.0499999999999972"
+          },
+          "Scale": {
+            "x": "1",
+            "y": "1"
+          },
+          "Frame": {
+            "file": "Res/Cards/head/124401003.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idGo",
+          "touchEnabled": "true",
+          "swallowsTouches": "true",
+          "touchHandler": "Go_touchEvent"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "169.3",
+            "y": "-18.5"
+          },
+          "PreSize": {
+            "w": "105",
+            "h": "40"
+          },
+          "Normal": {
+            "fntFile": "Res/UIFont/25haohan.fnt",
+            "text": "前 往",
+            "file": "Res/UIPlay/btn-4-nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-4-sel.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/btn-4-dis.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idOpen",
+          "touchEnabled": "true",
+          "swallowsTouches": "true",
+          "touchHandler": "Open_touchEvent"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "169.3",
+            "y": "-18.5"
+          },
+          "PreSize": {
+            "w": "105",
+            "h": "40"
+          },
+          "Normal": {
+            "fntFile": "Res/UIFont/25haohan.fnt",
+            "text": "开 启",
+            "file": "Res/UIPlay/btn-4-nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-4-sel.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/btn-4-dis.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idReset",
+          "touchEnabled": "true",
+          "swallowsTouches": "true",
+          "touchHandler": "Reset_touchEvent"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "258.29999999999995",
+            "y": "0.5"
+          },
+          "PreSize": {
+            "w": "56",
+            "h": "114"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/SociatyFB/reset_nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/SociatyFB/reset_sel.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/SociatyFB/reset_dis.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "fontSize": "25",
+          "color": "ffffff",
+          "text": "零三章 看不见的敌人",
+          "id": "idTitleName"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "-144.05",
+            "y": "39.6"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "RichLabel",
+        "attrs": {
+          "id": "idOtherReward",
+          "fontSize": "20",
+          "lineSpace": "5",
+          "touchEnabled": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-91",
+            "y": "-69.15"
+          },
+          "Dim": {
+            "w": "189.95",
+            "h": "81.65"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "ProgressTimer",
+        "attrs": {
+          "id": "idProgress",
+          "progressType": "bar"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-141.65",
+            "y": "-15.850000000000001"
+          },
+          "MidPoint": {
+            "x": "0",
+            "y": "0"
+          },
+          "ChangeRate": {
+            "x": "0",
+            "y": "1"
+          },
+          "Rotation": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": [],
+        "sprite_child": {
+          "tag": "Sprite",
+          "attrs": {},
+          "props": {
+            "Frame": {
+              "file": "Res/UIPlay/SociatyFB/sociatyProgress.png"
+            }
+          },
+          "children": []
+        }
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idProgressNum",
+          "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt",
+          "text": "50%"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-145.25",
+            "y": "-16.650000000000002"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idBackgroundSel",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Scale": {
+            "x": "1",
+            "y": "1"
+          },
+          "Frame": {
+            "file": "Res/UICellBack/cellBack_sel_huang.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

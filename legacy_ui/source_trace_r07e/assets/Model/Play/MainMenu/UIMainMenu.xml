@@ -1,0 +1,358 @@
+<UI xmlns="http://tempuri.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://tempuri.org/
+C:\CCLReader.xsd">
+	<ScrollView bind="UIMainMenu" direction="0" bounces="false" passThrough="false" zOrder="-1">
+		<Pos relative="LeftBottom" x="0" y="0"></Pos>
+		<Content w="640" h="100%"></Content>
+		<Childs>
+			<Sprite id="idCloud1" visible="false">
+				<Pos relative="LeftBottom" x="0" y="0"></Pos>
+				<Frame file="Res/UIPlay/DeskTop/clouds/cloud1.png"></Frame>
+			</Sprite>
+			<Sprite id="idCloud2" visible="false">
+				<Pos relative="LeftBottom" x="0" y="0"></Pos>
+				<Frame file="Res/UIPlay/DeskTop/clouds/cloud2.png"></Frame>
+			</Sprite>
+			
+			
+			<Sprite id="idCover" opacity="0" visible="false">
+				<Pos relative="LeftBottom" x="0" y="0"></Pos>
+				<Scale x="110" y="200"></Scale>
+				<Frame file="Res/UIPlay/screencover.png"></Frame>
+			</Sprite>
+			<Node id="idBtns" zOrder="1">
+				<Pos relative="LeftBottom" x="45" y="30"></Pos>
+				<Content w="640" h="100%"></Content>
+				<Childs>
+						
+					
+					<Button id="idSelectForm" touchHandler="idSelectForm_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftBottom" x="100" y="218"></Pos>
+						<PreSize w="123" h="68"></PreSize>
+						<Childs>
+							<Node id="idTGUIDE_EQUIPFABAO_2">
+								<Content w="100%" h="100%"></Content>
+							</Node>
+							<Node id="idTGUIDE_EQUIPFABAO2_2">
+								<Content w="100%" h="100%"></Content>
+							</Node>
+						</Childs>
+						<Normal fntFile="Res/UIFont/30haohan.fnt" text="阵型" file="Res/UIPlay/btnmain-nor.png"></Normal>
+					</Button>	
+					<Button id="idMenuXianTu" touchHandler="idMenuXianTu_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftBottom" x="255" y="218"></Pos>
+						<PreSize w="123" h="68"></PreSize>
+						<Childs>
+							<Node id="idTGUIDE_EATCARD_3">
+								<Content w="100%" h="100%"></Content>
+							</Node>
+							<Node id="idTGUIDE_EATNEXTCARD_3">
+								<Content w="100%" h="100%"></Content>
+							</Node>
+						</Childs>
+						<Normal fntFile="Res/UIFont/30haohan.fnt" text="舰娘" file="Res/UIPlay/btnmain-nor.png"></Normal>
+					</Button>
+					<Button id="idMenuFabao" touchHandler="idMenuFabao_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftBottom" x="417" y="218"></Pos>
+						<PreSize w="123" h="68"></PreSize>
+						<Childs>
+							<Node id="idTGUIDE_FABAOCREATE_2">
+								<Content w="100%" h="100%"></Content>
+							</Node>
+						</Childs>
+						<Normal fntFile="Res/UIFont/30haohan.fnt" text="宝库" file="Res/UIPlay/btnmain-nor.png"></Normal>
+					</Button>
+					<Button id="idBaoGuo" touchHandler="idBaoGuo_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftBottom" x="417" y="218"></Pos>
+						<PreSize w="123" h="68"></PreSize>
+						<Childs>
+							<NodeRGBA id="idItemNotice" inherit="/Model/Play/UINoticeBase">
+								<Pos relative="RightTop" x="-10" y="-10"></Pos>
+							</NodeRGBA>
+						</Childs>
+						<Normal fntFile="Res/UIFont/30haohan.fnt" text="仙囊" file="Res/UIPlay/btnmain-nor.png"></Normal>
+					</Button>
+					<Button id="idFriend" touchHandler="idFriend_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftBottom" x="179" y="118"></Pos>
+						<PreSize w="123" h="68"></PreSize>
+						<Childs>
+							<NodeRGBA id="idFriendNotice" inherit="/Model/Play/UINoticeBase">
+								<Pos relative="RightTop" x="-10" y="-10"></Pos>
+							</NodeRGBA>
+						</Childs>
+						<Normal fntFile="Res/UIFont/30haohan.fnt" text="好友" file="Res/UIPlay/btnmain-nor.png"></Normal>
+					</Button>
+					<Button id="idDecompose" touchHandler="idDecompose_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftBottom" x="338" y="118"></Pos>
+						<PreSize w="123" h="68"></PreSize>
+						<Normal fntFile="Res/UIFont/30haohan.fnt" text="兵解" file="Res/UIPlay/btnmain-nor.png"></Normal>
+					</Button>
+					<Button id="idLib" touchHandler="idLib_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftBottom" x="497" y="118"></Pos>
+						<PreSize w="123" h="68"></PreSize>
+						<Normal fntFile="Res/UIFont/30haohan.fnt" text="图鉴" file="Res/UIPlay/btnmain-nor.png"></Normal>
+					</Button>
+					<!--<Button id="idRenWu" touchHandler="idRenWu_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftTop" x="0" y="-200"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idTaskNotice" inherit="/Model/Play/UINoticeBase">
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/MainMenu/btn-mail-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-mail-select.png"></Active>
+					</Button>-->
+					<Button id="idShenZhi" touchHandler="idShenZhi_OnTouch" zoomEnabled="true" visible="false"><!--神职-->
+						<Pos relative="LeftTop" x="100" y="-270"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idShenZiNotice" inherit="/Model/Play/UINoticeBase" visible="false">								
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-shenzhi-nor.png"></Normal>
+					</Button>
+					<Button id="idChange" touchHandler="idChange_OnTouch" zoomEnabled="true" visible="false"><!--魂魄-->
+						<Pos relative="LeftTop" x="100" y="-270"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idChangeNotice" inherit="/Model/Play/UINoticeBase">
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-change-nor.png"></Normal>
+					</Button>
+					
+				<!--	<Button id="idDuiHuan" touchHandler="idDuiHuan_OnTouch" zoomEnabled="true">招财
+						<Pos relative="LeftTop" x="100" y="-270"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Normal  file="Res/UIPlay/DeskTop/btn-duihuan-nor.png"></Normal>
+					</Button> -->
+					
+					<Button id="idMail" touchHandler="idMail_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="200" y="-270"></Pos>
+						<PreSize w="94" h="94"></PreSize>
+						<Childs>
+							<NodeRGBA id="idMailNotice" inherit="/Model/Play/UINoticeBase">
+								<Pos relative="RightTop" x="-10" y="0"></Pos>
+							</NodeRGBA>
+						<!--	<Sprite id="idMailSprite" zOrder="-1">
+								<Pos relative="Center" x="0" y="0"></Pos>
+								<Frame file="Res/UIPlay/DeskTop/mail-bk.png"></Frame>
+							</Sprite>-->
+						</Childs>
+						<Normal  file="Res/UIPlay/MainMenu/btn-mail-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-mail-select.png"></Active>
+					</Button>
+					
+				<!--	<Button id="idGongLue" touchHandler="idGongLue_OnTouch" zoomEnabled="true">
+						<Pos relative="LeftTop" x="500" y="-270"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Normal  file="Res/UIPlay/DeskTop/btn-gonglue-nor.png"></Normal>
+					</Button>-->
+					
+					<Button id="idChenkIn" touchHandler="idChenkIn_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="300" y="-270"></Pos>
+						<PreSize w="94" h="94"></PreSize>
+						<Childs>
+							<NodeRGBA id="idSignInNotice" inherit="/Model/Play/UINoticeBase">
+								<Pos relative="RightTop" x="-10" y="0"></Pos>
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/MainMenu/btn-checkin-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-checkin-select.png"></Active>
+					</Button>
+					
+				<!--	<Button id="idLevelUp" touchHandler="idLevelUp_OnTouch" zoomEnabled="true" visible="true">
+						<Pos relative="LeftTop" x="400" y="-270"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idLevelUpNotice" inherit="/Model/Play/UINoticeBase">
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-levelup-nor.png"></Normal>
+					</Button> -->
+				<!--	<Button id="idVip" touchHandler="idVip_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftTop" x="600" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idVipNotice" inherit="/Model/Play/UINoticeBase">
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-gonglue-nor.png"></Normal>
+					</Button>-->
+					
+					
+				<!--	<Button id="idXunBao" touchHandler="idXunBao_OnTouch" zoomEnabled="true">
+						<Pos relative="LeftTop" x="100" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idXunBaoNotice" inherit="/Model/Play/UINoticeBase">
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-xunbao-nor.png"></Normal>
+					</Button>
+					
+					<Button id="idDailyTask" touchHandler="idDailyTask_OnTouch" zoomEnabled="true">
+						<Pos relative="LeftTop" x="100" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idDailyTaskNotice" inherit="/Model/Play/UINoticeBase">
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-dailytask-nor.png"></Normal>
+					</Button>
+					<Button id="idYouQian" touchHandler="idYouQian_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftTop" x="0" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idYouQianNotice" inherit="/Model/Play/UINoticeBase">								
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-youqian-nor.png"></Normal>
+					</Button>
+					<Button id="idYouTao" touchHandler="idYouTao_OnTouch" zoomEnabled="true" visible="false">
+						<Pos relative="LeftTop" x="100" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idYouTaoNotice" inherit="/Model/Play/UINoticeBase">
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-youtao-nor.png"></Normal>
+					</Button>-->
+				<!--	<Button id="idZhaoXian" touchHandler="idZhaoXian_OnTouch" zoomEnabled="true">
+						<Pos relative="LeftTop" x="200" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Childs>
+							<NodeRGBA id="idZhaoXianNotice" inherit="/Model/Play/UINoticeBase">
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/DeskTop/btn-zhaoxian-nor.png"></Normal>
+					</Button>-->
+					<Button id="idShouChong" touchHandler="idShouChong_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="300" y="-370"></Pos>
+						<PreSize w="94" h="94"></PreSize>
+						<Childs>
+							<NodeRGBA id="idMarketNumPay" inherit="/Model/Play/UINoticeBase">
+								<Pos relative="RightTop" x="-10" y="0"></Pos>
+							</NodeRGBA>					
+						</Childs>
+						<Normal  file="Res/UIPlay/MainMenu/btn-chongzhi-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-chongzhi-select.png"></Active>
+					</Button>
+					<Button id="idShouChong1" touchHandler="idShouChong1_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="400" y="-370"></Pos>
+						<PreSize w="112" h="122"></PreSize>
+						<Childs>
+							<NodeRGBA id="idShouChongPay" inherit="/Model/Play/UINoticeBase">
+								<Pos relative="RightTop" x="-10" y="0"></Pos>
+							</NodeRGBA>					
+						</Childs>
+						<Normal  file="Res/UIPlay/MainMenu/btn-shouchong-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-shouchong-sel.png"></Active>
+					</Button>
+
+					<Button id="idLanguage" touchHandler="idLanguage_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="400" y="-370"></Pos>
+						<PreSize w="94" h="100"></PreSize>
+						<Normal  file="Res/UIPlay/MainMenu/btn-shengyou-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-shengyou-sel.png"></Active>
+					</Button>
+
+					<Button id="idSociaty" touchHandler="idSociaty_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="400" y="-370"></Pos>
+						<PreSize w="94" h="94"></PreSize>
+						<Normal  file="Res/UIPlay/MainMenu/btn-gonghui-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-gonghui-sel.png"></Active>
+					</Button>
+					<Button id="idChristmas" touchHandler="idChristmas_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="400" y="-370"></Pos>
+						<PreSize w="94" h="94"></PreSize>
+						<Normal  file="Res/UIPlay/ChristmasActivity/sd_nor.png"></Normal>
+						<Active  file="Res/UIPlay/ChristmasActivity/sd_pre.png"></Active>
+					</Button>
+
+					
+				<!--	<Button id="idGetEnergy" touchHandler="idGetEnergy_OnTouch" zoomEnabled="true">
+						<Pos relative="LeftTop" x="300" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Normal  file="Res/UIPlay/DeskTop/btn-shouchong-nor.png"></Normal>
+					</Button>
+					<Button id="idTimedShop" touchHandler="idTimedShop_OnTouch" zoomEnabled="true">
+						<Pos relative="LeftTop" x="300" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Normal  file="Res/UIPlay/DeskTop/btn-timedshop-nor.png"></Normal>
+					</Button>-->
+					<Button id="idJuBaoPen" touchHandler="idJuBaoPen_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="300" y="-370"></Pos>
+						<PreSize w="94" h="94"></PreSize>
+						<Childs>
+							<NodeRGBA id="idHuoDongNum" inherit="/Model/Play/UINoticeBase">
+								<Pos relative="RightTop" x="-10" y="0"></Pos>
+							</NodeRGBA>
+						</Childs>
+						<Normal  file="Res/UIPlay/MainMenu/btn-huodong-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-huodong-select.png"></Active>
+					</Button>
+
+					<Button id="idLianXuChongZhi" touchHandler="idLianXuChongZhi_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="300" y="-370"></Pos>
+						<PreSize w="94" h="94"></PreSize>
+						<Childs>
+							<Sprite id="idLianXuChongZhiSprite" zOrder="10">
+								<Pos relative="Center" x="0" y="0"/>
+							</Sprite>
+						</Childs>
+						<Normal  file="Res/UIPlay/MainMenu/btn-lianxuchongzhi-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-lianxuchongzhi-sel.png"></Active>
+					</Button>
+					
+					<Button id="idLevelReward" touchHandler="idLevelReward_OnTouch" zoomEnabled="false">
+						<Pos relative="LeftTop" x="400" y="-370"></Pos>
+						<PreSize w="94" h="104"></PreSize>
+						<Childs>
+							<NodeRGBA id="idRewardNum" inherit="/Model/Play/UINoticeBase">
+								<Pos relative="RightTop" x="-10" y="0"></Pos>
+							</NodeRGBA>					
+						</Childs>
+						<Normal  file="Res/UIPlay/MainMenu/btn-levelReward-nor.png"></Normal>
+						<Active  file="Res/UIPlay/MainMenu/btn-levelReward-sel.png"></Active>
+					</Button>
+					<!--<Button id="idChargeGift" touchHandler="idChargeGift_OnTouch" zoomEnabled="true">
+						<Childs>
+							<Sprite id="idChargeGiftBack" visible="false">
+								<Pos relative="Center" x="0" y="-50"></Pos>
+								<Frame file="Res/UIPlay/DeskTop/text-back.png"></Frame>
+							</Sprite>
+							<LabelTTF id="idChargeGiftLeftTime" fontSize="20" color="FF0000">
+								<Anchor x="0.5" y="0.5"></Anchor>
+								<Pos relative="Center" x="0" y="-50"></Pos>
+							</LabelTTF>
+						</Childs>
+						<Pos relative="LeftTop" x="300" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Normal  file="Res/UIPlay/MainMenu/btn-huodong-select.png"></Normal>
+					</Button> 
+					<Button id="idChargeRanking" touchHandler="idChargeRanking_OnTouch" zoomEnabled="true">
+						<Childs>
+							<Sprite id="idChargeRankingBack" visible="false">
+								<Pos relative="Center" x="0" y="-50"></Pos>
+								<Frame file="Res/UIPlay/DeskTop/text-back.png"></Frame>
+							</Sprite>
+							<LabelTTF id="idChargeRankingLeftTime" fontSize="20" color="FF0000">
+								<Anchor x="0.5" y="0.5"></Anchor>
+								<Pos relative="Center" x="0" y="-50"></Pos>
+							</LabelTTF>
+						</Childs>
+						<Pos relative="LeftTop" x="300" y="-370"></Pos>
+						<PreSize w="78" h="78"></PreSize>
+						<Normal  file="Res/UIPlay/DeskTop/btn-ranking-nor.png"></Normal>
+					</Button>-->
+				</Childs>
+			</Node>
+			<Menu id="idMenu">
+				<Pos relative="LeftBottom" x="0" y="-85"></Pos>
+				<Childs>									
+				</Childs>
+			</Menu>			
+		</Childs>
+		<ViewSize w="640" h="100%"></ViewSize>
+	</ScrollView>
+</UI>

@@ -1,0 +1,800 @@
+{
+  "file": "assets/Model/Play/UIFabaoBase.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem",
+      "id": "",
+      "tag": "MenuItem",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 110.0,
+        "h": 110.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -55.0,
+        "y": 1083.0,
+        "w": 110.0,
+        "h": 110.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idBack",
+      "id": "idBack",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 105.0,
+        "h": 105.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -52.5,
+        "y": 1085.5,
+        "w": 105.0,
+        "h": 105.0
+      },
+      "asset": "Res/UIPlay/110x110card.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idGround",
+      "id": "idGround",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idHeadImage",
+      "id": "idHeadImage",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/LabelTTF#idOpenLevel",
+      "id": "idOpenLevel",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -35.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1173.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idSelect",
+      "id": "idSelect",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 100.0,
+        "h": 100.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -50.0,
+        "y": 1088.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "asset": "Res/UIPlay/110x110cover.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/LabelTTF#idRound",
+      "id": "idRound",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -70.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -55.0,
+        "y": 1208.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/LabelTTF#idEffect",
+      "id": "idEffect",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -85.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -55.0,
+        "y": 1223.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idAdd",
+      "id": "idAdd",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 39.0,
+        "h": 39.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -19.5,
+        "y": 1118.5,
+        "w": 39.0,
+        "h": 39.0
+      },
+      "asset": "Res/UIPlay/DeskTop/add.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idLock",
+      "id": "idLock",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 60.0,
+        "h": 60.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -30.0,
+        "y": 1108.0,
+        "w": 60.0,
+        "h": 60.0
+      },
+      "asset": "Res/UIIcon/icon_protected.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idKaiFaLevelDi",
+      "id": "idKaiFaLevelDi",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 5.0,
+        "y": 30.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 11.0,
+        "h": 68.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -50.0,
+        "y": 1095.0,
+        "w": 11.0,
+        "h": 68.0
+      },
+      "asset": "Res/UIIcon/kf_level_di.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idKaiFaLevelDi/Sprite#idKaiFaLevel1",
+      "id": "idKaiFaLevel1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 11.0,
+        "h": 12.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -50.0,
+        "y": 1151.0,
+        "w": 11.0,
+        "h": 12.0
+      },
+      "asset": "Res/UIIcon/kf_level_star.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idKaiFaLevelDi/Sprite#idKaiFaLevel2",
+      "id": "idKaiFaLevel2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 12.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 11.0,
+        "h": 12.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -50.0,
+        "y": 1139.0,
+        "w": 11.0,
+        "h": 12.0
+      },
+      "asset": "Res/UIIcon/kf_level_star.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idKaiFaLevelDi/Sprite#idKaiFaLevel3",
+      "id": "idKaiFaLevel3",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 24.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 11.0,
+        "h": 12.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -50.0,
+        "y": 1127.0,
+        "w": 11.0,
+        "h": 12.0
+      },
+      "asset": "Res/UIIcon/kf_level_star.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idKaiFaLevelDi/Sprite#idKaiFaLevel4",
+      "id": "idKaiFaLevel4",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 36.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 11.0,
+        "h": 12.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -50.0,
+        "y": 1115.0,
+        "w": 11.0,
+        "h": 12.0
+      },
+      "asset": "Res/UIIcon/kf_level_star.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idKaiFaLevelDi/Sprite#idKaiFaLevel5",
+      "id": "idKaiFaLevel5",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 48.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 11.0,
+        "h": 12.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -50.0,
+        "y": 1103.0,
+        "w": 11.0,
+        "h": 12.0
+      },
+      "asset": "Res/UIIcon/kf_level_star.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idKaiFaLevelDi/Sprite#idKaiFaLevel6",
+      "id": "idKaiFaLevel6",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 60.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 11.0,
+        "h": 12.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -50.0,
+        "y": 1091.0,
+        "w": 11.0,
+        "h": 12.0
+      },
+      "asset": "Res/UIIcon/kf_level_star.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idColor",
+      "id": "idColor",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idType",
+      "id": "idType",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "RightTop",
+      "xml_pos": {
+        "x": -3.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 52.0,
+        "y": 1086.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idSpecial",
+      "id": "idSpecial",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 134.0,
+        "h": 134.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -67.0,
+        "y": 1071.0,
+        "w": 134.0,
+        "h": 134.0
+      },
+      "asset": "Res/UIPlay/110x110special.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idSlotType",
+      "id": "idSlotType",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 95.0,
+        "y": 93.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 40.0,
+        "y": 1100.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/LabelBMFont#idLevel",
+      "id": "idLevel",
+      "tag": "LabelBMFont",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 18.0,
+        "y": 14.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -37.0,
+        "y": 1179.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/LabelBMFont#idGaiZaoLevel",
+      "id": "idGaiZaoLevel",
+      "tag": "LabelBMFont",
+      "depth": 2,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": -5.0,
+        "y": 14.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 60.0,
+        "y": 1179.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idElemActive",
+      "id": "idElemActive",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/MenuItem/Sprite#idCanDo",
+      "id": "idCanDo",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "RightTop",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 24.0,
+        "h": 24.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 43.0,
+        "y": 1071.0,
+        "w": 24.0,
+        "h": 24.0
+      },
+      "asset": "Res/UIPlay/num-tip.png",
+      "visible": "false",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 26,
+    "inferred_anchor_count": 13,
+    "unknown_size_count": 12,
+    "visual_node_count": 25,
+    "visual_unknown_size_count": 11,
+    "visual_unknown_size_ratio": 0.44
+  }
+}

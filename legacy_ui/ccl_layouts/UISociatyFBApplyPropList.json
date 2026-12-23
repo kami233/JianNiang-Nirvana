@@ -1,0 +1,631 @@
+{
+  "source": "Model/Play/SociatyFBApplyPropList/UISociatyFBApplyPropList.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyFBApplyPropList",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "Content": {
+        "w": "100%",
+        "h": "100%"
+      },
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0.5",
+        "y": "0.5"
+      }
+    },
+    "children": [
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/screencover.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Content": {
+            "w": "640",
+            "h": "65%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/kb-scale.png"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idBottomBack"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "16"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/biaotidikuang.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "fntFile": "Res/UIFont/30haohan.fnt",
+                  "text": "申请队列"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di4.png"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-30"
+              },
+              "Content": {
+                "w": "508",
+                "h": "100%-170"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LuaTableView",
+            "attrs": {
+              "id": "idItemView",
+              "direction": "1",
+              "cellTemplate": "UISociatyFBApplyPropListCell",
+              "updateHandler": "Item_Update",
+              "cellTouchHandler": "Item_Touch",
+              "highlightHandler": "Item_HighLight",
+              "scrollHandler": "Item_Scroll",
+              "bounces": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "145"
+              },
+              "ViewSize": {
+                "w": "640",
+                "h": "100%-180"
+              },
+              "CellSize": {
+                "w": "640",
+                "h": "75"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "MenuItem",
+            "attrs": {
+              "bind": "UISimpleItemBase",
+              "tapHandler": "UISimpleItemBase_OnTap",
+              "id": "idItem"
+            },
+            "props": {
+              "Content": {
+                "w": "110",
+                "h": "110"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "125",
+                "y": "70"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idBack",
+                  "visible": "true"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/110x110card.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idGround"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idRecipeBg",
+                      "visible": "false",
+                      "zOrder": "1"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "10"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idHeadImage"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idGod",
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/110x110cover.png"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idColor"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idRecipe"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "6.5",
+                    "y": "8.5"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idName",
+                  "fontSize": "24",
+                  "visible": "false",
+                  "color": "FECD93"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "-70"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idCount",
+                  "text": "",
+                  "fontSize": "29",
+                  "visible": "false",
+                  "color": "FFFFFF"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "RightBottom",
+                    "x": "-10",
+                    "y": "11"
+                  },
+                  "Anchor": {
+                    "x": "1",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idNum",
+                  "text": "",
+                  "fontSize": "20",
+                  "visible": "true",
+                  "color": "FFFFFF"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "RightBottom",
+                    "x": "-10",
+                    "y": "5"
+                  },
+                  "Anchor": {
+                    "x": "1",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idItemQuantity",
+                  "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt",
+                  "visible": "false",
+                  "text": "0",
+                  "zOrder": "1"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "1",
+                    "y": "0"
+                  },
+                  "Pos": {
+                    "relative": "RightBottom",
+                    "x": "-7",
+                    "y": "4"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idQuantity",
+                  "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt",
+                  "visible": "false",
+                  "text": "0",
+                  "zOrder": "1"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "1",
+                    "y": "0"
+                  },
+                  "Pos": {
+                    "relative": "RightBottom",
+                    "x": "-7",
+                    "y": "4"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idItemLevel",
+              "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt",
+              "text": "999"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "90",
+                "y": "35"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idCountConst",
+              "fontSize": "25",
+              "color": "ffe28a",
+              "text": "待分配："
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "190",
+                "y": "70"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idCountNum",
+              "fontSize": "25",
+              "color": "ffffff",
+              "text": "0个"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "290",
+                "y": "70"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idRankConst",
+              "fontSize": "25",
+              "color": "ffe28a",
+              "text": "当前排名：",
+              "visible": "true"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "190",
+                "y": "105"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idRankNum",
+              "fontSize": "25",
+              "color": "ffffff",
+              "text": "第9999名",
+              "visible": "true"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "320",
+                "y": "105"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTimeNum",
+              "fontSize": "25",
+              "color": "ffffff",
+              "text": "58分钟",
+              "visible": "true"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "190",
+                "y": "35"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTimeConst",
+              "fontSize": "25",
+              "color": "ffe28a",
+              "text": "后自动分配",
+              "visible": "true"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "290",
+                "y": "35"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idApply",
+              "touchEnabled": "true",
+              "swallowsTouches": "true",
+              "touchHandler": "ApplyEvent"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "510",
+                "y": "70"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "未申请",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idClose",
+              "touchHandler": "idClose_OnTouch",
+              "visible": "true",
+              "zOrder": "1001"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "275",
+                "y": "-5"
+              },
+              "PreSize": {
+                "w": "75",
+                "h": "77"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-closedlg.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-closedlg.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-closedlg.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

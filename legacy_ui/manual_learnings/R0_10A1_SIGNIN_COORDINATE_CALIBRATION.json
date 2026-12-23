@@ -1,0 +1,126 @@
+{
+  "phase": "R0.10A1",
+  "route": "MainMenu/签到 -> SignIn/UISignIn",
+  "scope": "coordinate calibration only; no reward data; no route expansion",
+  "source_truth": {
+    "UISignIn.xml": {
+      "layer_pos": [
+        0,
+        83
+      ],
+      "layer_content": [
+        640,
+        "100%-316"
+      ],
+      "inner_content": [
+        590,
+        "100%-50"
+      ],
+      "table_view": [
+        640,
+        "100%-70"
+      ]
+    },
+    "UISignInCell.xml": {
+      "table_cell_size": [
+        640,
+        116
+      ],
+      "cell_content": [
+        666,
+        116
+      ],
+      "item_centers": [
+        [
+          94,
+          62
+        ],
+        [
+          210,
+          62
+        ],
+        [
+          326,
+          62
+        ],
+        [
+          442,
+          62
+        ],
+        [
+          558,
+          62
+        ]
+      ]
+    }
+  },
+  "corrected_semantics": {
+    "percent_reference_stage": [
+      640,
+      960
+    ],
+    "reason": "Original 640x960 proof screenshot and XML arithmetic agree: Layer h=960-316=644; inner h=594; table h=574. Godot shell CANVAS_H=1138 must not be substituted for Cocos percentage design height.",
+    "outer_layer": {
+      "godot_top": 233,
+      "size": [
+        640,
+        644
+      ],
+      "bottom": 877
+    },
+    "inner_scale9": {
+      "godot_rect": [
+        26,
+        263,
+        590,
+        594
+      ]
+    },
+    "table_view": {
+      "godot_rect": [
+        -3,
+        273,
+        640,
+        574
+      ],
+      "cell_size": [
+        640,
+        116
+      ]
+    },
+    "cell_overflow": {
+      "content_w": 666,
+      "viewport_w": 640,
+      "x_offset": -13,
+      "formula": "(viewport_w - content_w) / 2",
+      "policy": "shift the whole 666px row content node, preserving child-local XML coordinates"
+    },
+    "item_centers_after_viewport_projection": [
+      [
+        81,
+        62
+      ],
+      [
+        197,
+        62
+      ],
+      [
+        313,
+        62
+      ],
+      [
+        429,
+        62
+      ],
+      [
+        545,
+        62
+      ]
+    ]
+  },
+  "translator_deposit": [
+    "Percentage dimensions in legacy Cocos XML are evaluated against the source design stage, not the Godot host canvas.",
+    "When TableViewCell Content is wider than CellSize/ViewSize, preserve child coordinates inside the content node and center the overflowing content node in the viewport.",
+    "Do not fix such drift by independently nudging each child; fix the parent coordinate semantic."
+  ]
+}

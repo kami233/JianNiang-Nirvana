@@ -1,0 +1,3399 @@
+{
+  "contract_version": "R0.10A8M.original-brain.kernel.v1",
+  "mode": "UNBOUND_KERNEL_NO_SERVER_PACKET_NO_GM_NO_HUD",
+  "source_hashes": {
+    "assets/Model/Play/Master/SCMaster.lua": "41ADCEBF3BD90C563EBFEDB5DC36CEE7115C5E0AA9F298F2231A88459CFD8D0E",
+    "assets/Model/Play/Master/SSGetMyPlayer.lua": "B68F7DA9ACB8F41720396A3360C8C0EC9266BBF77ABBE53E3E9C7093696AFFDE",
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+    "assets/Model/Play/Master/Master.xml": "CD2B1241E199134BF8425212B7F558A2140835A160100C869F3D132DEAF18D29",
+    "assets/Model/Base/EventDispatcher.lua": "5052CC97199D636A8AC7B48EDABB27ED13EFF294B62FC0AF6C42AAEA6F0F793E",
+    "assets/Model/Base/SCBase.lua": "BE3A46E5E07080350701181898CAC0E1CADB292CF84BADD1D22E5FFF9D85297C",
+    "assets/Model/Play/HeadInfo/SCHeadInfo.lua": "502B70B68F725FD90A98F62B7DFA466C165A36712DA1F21712C974C06C77178D",
+    "assets/Model/Play/HeadInfo/UIHeadInfo.lua": "1A3EEDC6FDF3E28F7C2662EA68D9F5BF11E13B1378FB1CD7C7677A0A7562D796",
+    "assets/Model/Play/HeadInfo/HeadInfo.xml": "2BA4D60E5643A2247B552BC6AF169F5396790E9F79EB26D07B664F27DFDB9934",
+    "assets/Model/Play/HeadInfo/UIHeadInfo.xml": "B6D087712B393398610080817DC6BCABCBA98A0059C2E6F247A0C6B0992C37BE",
+    "assets/Model/Play/Play.xml": "B89CDD6FC509132E2564405091D7900B96671B1277B88A75D592324A7A1BB0E3",
+    "assets/Model/Base/SSBase.lua": "31BA04DDFDD9D5CE96C5AA11805DDD78B943B43C06BADD73601FB298BEBEABBD"
+  },
+  "protocol": {
+    "constants": {
+      "m_codeSend": 1050,
+      "m_codeMyPlayerInfo": 9002001,
+      "m_codeOpNg": 2,
+      "m_dest": 122
+    },
+    "root_field_count": 112,
+    "root_fields_in_parser_order": [
+      "m_server_guide_step",
+      "m_client_guide_step",
+      "m_client_guide_data",
+      "m_disable_say",
+      "m_name",
+      "m_icon",
+      "m_camp",
+      "m_card_id_creation",
+      "m_level",
+      "m_exp",
+      "m_activity",
+      "m_money",
+      "m_gold",
+      "m_energy",
+      "m_speed",
+      "m_prestige",
+      "m_priesthood",
+      "m_exploit",
+      "m_reputation",
+      "m_total_gold_charged",
+      "m_first_time_charge",
+      "m_rp",
+      "m_ongoing_copy_map_id",
+      "m_ongoing_fight_idx",
+      "m_level2_ongoing_copy_map_id",
+      "m_level2_ongoing_fight_idx",
+      "m_num_card_slots",
+      "m_num_fabao_slots",
+      "m_buy_card_slot_times",
+      "m_buy_fabao_slot_times",
+      "m_energy_restore_seconds_left",
+      "m_energy_buy_times",
+      "m_copy_map_reset_times",
+      "m_copy_map_reset_cost",
+      "m_camp_war_pve_points",
+      "m_camp_war_pvp_points",
+      "m_camp_war_pve_restore_seconds_left",
+      "m_camp_war_pvp_restore_seconds_left",
+      "m_continue_login_days",
+      "m_level3_roll_burst_left",
+      "m_level2_roll_card_cd",
+      "m_level3_roll_card_cd",
+      "m_first_time_level2_roll_card",
+      "m_first_time_level3_roll_card",
+      "m_order_num",
+      "m_month_card_used",
+      "m_month_card_times_left",
+      "m_priesthood_rewards_received",
+      "m_energy_sent_times",
+      "m_energy_recv_times",
+      "m_jing_ji_times",
+      "m_dynamic_shop_queried",
+      "m_free_dynamic_shop_refresh_times",
+      "m_dynamic_shop_refresh_times",
+      "m_sign_in_step",
+      "m_signed_in",
+      "m_batch_fight_times",
+      "m_money_buy_times",
+      "m_money_buy_cost",
+      "m_has_daily_or_weekly_rewards",
+      "m_timed_shop_seconds_left",
+      "m_ju_bao_pen_seconds_left",
+      "m_ju_bao_pen_step",
+      "m_energy_taken",
+      "m_charge_ranking_list_seconds_left",
+      "m_card_set",
+      "m_fabao_set",
+      "m_form_set",
+      "m_fight_counter_set",
+      "m_other_item_set",
+      "m_offline_item_set",
+      "m_task_set",
+      "m_first_card_id",
+      "m_card_book",
+      "m_first_fabao_id",
+      "m_fabao_book",
+      "m_mail_box",
+      "m_copy_map_stars",
+      "m_copy_map_rewards_taken_flags",
+      "m_level2_copy_map_stars",
+      "m_level2_copy_map_rewards_taken_flags",
+      "m_recipe_set",
+      "m_activity_set",
+      "m_vip_gift_taken_set",
+      "m_maintain_data",
+      "m_waitmaintain_data",
+      "m_cardbook_damagestatus",
+      "m_search_times",
+      "m_search_times_restore_left",
+      "m_reset_search_times",
+      "m_GetGoldMask",
+      "m_rob_times",
+      "m_rob_times_restore_left",
+      "m_continuecharge_num",
+      "m_continuecharge_info",
+      "m_get_vip_card",
+      "m_is_get_today_gold",
+      "m_continue_charge_begin_time",
+      "m_continue_charge_end_time",
+      "m_explition_rob_times",
+      "m_next_explition_card_type",
+      "m_MyExplitionInfo",
+      "m_yuanzhengbi",
+      "m_country_fight_times",
+      "m_country_fight_map_stars",
+      "m_trade_infos",
+      "m_MyId",
+      "m_hatch_info",
+      "m_icon_list",
+      "m_christmas_begin_time",
+      "m_christmas_end_time",
+      "m_christmas_mask"
+    ],
+    "root_primitive_types": {
+      "m_server_guide_step": "EMGNDT_UCHAR",
+      "m_client_guide_step": "EMGNDT_UCHAR",
+      "m_client_guide_data": "EMGNDT_STRING",
+      "m_disable_say": "EMGNDT_BOOL",
+      "m_name": "EMGNDT_STRING",
+      "m_icon": "EMGNDT_UINT",
+      "m_camp": "EMGNDT_UCHAR",
+      "m_card_id_creation": "EMGNDT_UINT",
+      "m_level": "EMGNDT_USHORT",
+      "m_exp": "EMGNDT_UINT",
+      "m_activity": "EMGNDT_UINT",
+      "m_money": "EMGNDT_UINT",
+      "m_gold": "EMGNDT_UINT",
+      "m_energy": "EMGNDT_UCHAR",
+      "m_speed": "EMGNDT_USHORT",
+      "m_prestige": "EMGNDT_UCHAR",
+      "m_priesthood": "EMGNDT_UCHAR",
+      "m_exploit": "EMGNDT_UINT",
+      "m_reputation": "EMGNDT_UINT",
+      "m_total_gold_charged": "EMGNDT_UINT",
+      "m_first_time_charge": "EMGNDT_BOOL",
+      "m_rp": "EMGNDT_USHORT",
+      "m_ongoing_copy_map_id": "EMGNDT_USHORT",
+      "m_ongoing_fight_idx": "EMGNDT_UCHAR",
+      "m_level2_ongoing_copy_map_id": "EMGNDT_USHORT",
+      "m_level2_ongoing_fight_idx": "EMGNDT_UCHAR",
+      "m_num_card_slots": "EMGNDT_USHORT",
+      "m_num_fabao_slots": "EMGNDT_USHORT",
+      "m_buy_card_slot_times": "EMGNDT_UCHAR",
+      "m_buy_fabao_slot_times": "EMGNDT_UCHAR",
+      "m_energy_restore_seconds_left": "EMGNDT_UINT",
+      "m_energy_buy_times": "EMGNDT_UCHAR",
+      "m_copy_map_reset_times": "EMGNDT_UCHAR",
+      "m_copy_map_reset_cost": "EMGNDT_USHORT",
+      "m_camp_war_pve_points": "EMGNDT_UCHAR",
+      "m_camp_war_pvp_points": "EMGNDT_UCHAR",
+      "m_camp_war_pve_restore_seconds_left": "EMGNDT_UINT",
+      "m_camp_war_pvp_restore_seconds_left": "EMGNDT_UINT",
+      "m_continue_login_days": "EMGNDT_UCHAR",
+      "m_level3_roll_burst_left": "EMGNDT_UCHAR",
+      "m_level2_roll_card_cd": "EMGNDT_UINT",
+      "m_level3_roll_card_cd": "EMGNDT_UINT",
+      "m_first_time_level2_roll_card": "EMGNDT_BOOL",
+      "m_first_time_level3_roll_card": "EMGNDT_BOOL",
+      "m_order_num": "EMGNDT_STRING",
+      "m_month_card_used": "EMGNDT_BOOL",
+      "m_month_card_times_left": "EMGNDT_UCHAR",
+      "m_priesthood_rewards_received": "EMGNDT_BOOL",
+      "m_energy_sent_times": "EMGNDT_UCHAR",
+      "m_energy_recv_times": "EMGNDT_UCHAR",
+      "m_jing_ji_times": "EMGNDT_UCHAR",
+      "m_dynamic_shop_queried": "EMGNDT_BOOL",
+      "m_free_dynamic_shop_refresh_times": "EMGNDT_UCHAR",
+      "m_dynamic_shop_refresh_times": "EMGNDT_UCHAR",
+      "m_sign_in_step": "EMGNDT_UCHAR",
+      "m_signed_in": "EMGNDT_BOOL",
+      "m_batch_fight_times": "EMGNDT_USHORT",
+      "m_money_buy_times": "EMGNDT_UCHAR",
+      "m_money_buy_cost": "EMGNDT_USHORT",
+      "m_has_daily_or_weekly_rewards": "EMGNDT_BOOL",
+      "m_timed_shop_seconds_left": "EMGNDT_UINT",
+      "m_ju_bao_pen_seconds_left": "EMGNDT_UINT",
+      "m_ju_bao_pen_step": "EMGNDT_UCHAR",
+      "m_energy_taken": "EMGNDT_BOOL",
+      "m_charge_ranking_list_seconds_left": "EMGNDT_UINT",
+      "m_first_card_id": "EMGNDT_UINT",
+      "m_first_fabao_id": "EMGNDT_UINT",
+      "m_search_times": "EMGNDT_UINT",
+      "m_search_times_restore_left": "EMGNDT_UINT",
+      "m_reset_search_times": "EMGNDT_UINT",
+      "m_GetGoldMask": "EMGNDT_UINT",
+      "m_rob_times": "EMGNDT_UINT",
+      "m_rob_times_restore_left": "EMGNDT_UINT",
+      "m_continuecharge_num": "EMGNDT_UINT",
+      "m_get_vip_card": "EMGNDT_BOOL",
+      "m_is_get_today_gold": "EMGNDT_BOOL",
+      "m_continue_charge_begin_time": "EMGNDT_STRING",
+      "m_continue_charge_end_time": "EMGNDT_STRING",
+      "m_explition_rob_times": "EMGNDT_UINT",
+      "m_next_explition_card_type": "EMGNDT_STRING",
+      "m_yuanzhengbi": "EMGNDT_UINT",
+      "m_country_fight_times": "EMGNDT_UINT",
+      "m_MyId": "EMGNDT_UINT",
+      "m_christmas_begin_time": "EMGNDT_STRING",
+      "m_christmas_end_time": "EMGNDT_STRING"
+    },
+    "all_primitive_read_bindings": [
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_server_guide_step",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_client_guide_step",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_client_guide_data",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_disable_say",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_name",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_icon",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_camp",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_card_id_creation",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_level",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 5
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_exp",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_activity",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_money",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_gold",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_energy",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_speed",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_prestige",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_priesthood",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_exploit",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 6
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_reputation",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_total_gold_charged",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_first_time_charge",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_rp",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_ongoing_copy_map_id",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_ongoing_fight_idx",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_level2_ongoing_copy_map_id",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_level2_ongoing_fight_idx",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_num_card_slots",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 7
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_num_fabao_slots",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_buy_card_slot_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_buy_fabao_slot_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_energy_restore_seconds_left",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_energy_buy_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_copy_map_reset_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_copy_map_reset_cost",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_camp_war_pve_points",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_camp_war_pvp_points",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 8
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_camp_war_pve_restore_seconds_left",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_camp_war_pvp_restore_seconds_left",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_continue_login_days",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_level3_roll_burst_left",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_level2_roll_card_cd",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_level3_roll_card_cd",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_first_time_level2_roll_card",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_first_time_level3_roll_card",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_order_num",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 9
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_month_card_used",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_month_card_times_left",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_priesthood_rewards_received",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_energy_sent_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_energy_recv_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_jing_ji_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_dynamic_shop_queried",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_free_dynamic_shop_refresh_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_dynamic_shop_refresh_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 10
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_sign_in_step",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_signed_in",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_batch_fight_times",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_money_buy_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_money_buy_cost",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_has_daily_or_weekly_rewards",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_timed_shop_seconds_left",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_ju_bao_pen_seconds_left",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_ju_bao_pen_step",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 11
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_energy_taken",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 12
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_charge_ranking_list_seconds_left",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 12
+      },
+      {
+        "container": "_cards",
+        "field": "m_card_inst_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 22
+      },
+      {
+        "container": "_cards",
+        "field": "m_card_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 22
+      },
+      {
+        "container": "_cards",
+        "field": "m_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 22
+      },
+      {
+        "container": "_cards",
+        "field": "m_bt_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 22
+      },
+      {
+        "container": "_cards",
+        "field": "m_exp",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 22
+      },
+      {
+        "container": "_cards",
+        "field": "m_protected",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 22
+      },
+      {
+        "container": "_cards",
+        "field": "m_NowHp",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 22
+      },
+      {
+        "container": "_cards",
+        "field": "m_NowDamagedState",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 22
+      },
+      {
+        "container": "_cards",
+        "field": "m_NowMaxHp",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 22
+      },
+      {
+        "container": "_slots",
+        "field": "m_slot_idx",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 29
+      },
+      {
+        "container": "_fabao",
+        "field": "m_fabao_inst_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 33
+      },
+      {
+        "container": "_fabao",
+        "field": "m_fabao_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 33
+      },
+      {
+        "container": "_fabao",
+        "field": "m_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 33
+      },
+      {
+        "container": "_fabao",
+        "field": "m_enchant_exp",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 33
+      },
+      {
+        "container": "_fabao",
+        "field": "m_enchant_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 33
+      },
+      {
+        "container": "_fabao",
+        "field": "m_enchant_prop_id1",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 33
+      },
+      {
+        "container": "_fabao",
+        "field": "m_enchant_prop_id2",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 33
+      },
+      {
+        "container": "_fabao",
+        "field": "m_enchant_prop_id3",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 33
+      },
+      {
+        "container": "_fabaos",
+        "field": "m_fabao_inst_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 53
+      },
+      {
+        "container": "_fabaos",
+        "field": "m_fabao_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 53
+      },
+      {
+        "container": "_fabaos",
+        "field": "m_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 53
+      },
+      {
+        "container": "_fabaos",
+        "field": "m_enchant_exp",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 53
+      },
+      {
+        "container": "_fabaos",
+        "field": "m_enchant_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 53
+      },
+      {
+        "container": "_fabaos",
+        "field": "m_enchant_prop_id1",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 53
+      },
+      {
+        "container": "_fabaos",
+        "field": "m_enchant_prop_id2",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 53
+      },
+      {
+        "container": "_fabaos",
+        "field": "m_enchant_prop_id3",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 53
+      },
+      {
+        "container": "_forms",
+        "field": "m_form_idx",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 68
+      },
+      {
+        "container": "_slots",
+        "field": "m_pos",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 75
+      },
+      {
+        "container": "_slots",
+        "field": "m_card_inst_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 75
+      },
+      {
+        "container": "_fight_counters",
+        "field": "m_scene_id",
+        "protocol_type": "EMGNDT_SHORT",
+        "parser_line": 93
+      },
+      {
+        "container": "_fight_counters",
+        "field": "m_fight_idx",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 93
+      },
+      {
+        "container": "_fight_counters",
+        "field": "m_fight_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 93
+      },
+      {
+        "container": "_fight_counters",
+        "field": "m_reset_times",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 93
+      },
+      {
+        "container": "_items",
+        "field": "m_item_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 108
+      },
+      {
+        "container": "_items",
+        "field": "m_quantity",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 108
+      },
+      {
+        "container": "_items",
+        "field": "m_item_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 123
+      },
+      {
+        "container": "_items",
+        "field": "m_quantity",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 123
+      },
+      {
+        "container": "_tasks",
+        "field": "m_task_id",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 138
+      },
+      {
+        "container": "_tasks",
+        "field": "m_ongoing_step",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 138
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_first_card_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 144
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_first_fabao_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 147
+      },
+      {
+        "container": "_mails",
+        "field": "m_msg_id",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 159
+      },
+      {
+        "container": "_mails",
+        "field": "m_sender_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 159
+      },
+      {
+        "container": "_mails",
+        "field": "m_sender_icon",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 159
+      },
+      {
+        "container": "_mails",
+        "field": "m_quantity",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 159
+      },
+      {
+        "container": "_mails",
+        "field": "m_content",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 159
+      },
+      {
+        "container": "_mails",
+        "field": "m_send_time",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 159
+      },
+      {
+        "container": "_mails",
+        "field": "m_read_time",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 159
+      },
+      {
+        "container": "_mails",
+        "field": "m_taken",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 159
+      },
+      {
+        "container": "_mails",
+        "field": "m_item_list",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 159
+      },
+      {
+        "container": "_activities",
+        "field": "m_activity_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 189
+      },
+      {
+        "container": "_activities",
+        "field": "m_activity_data",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 189
+      },
+      {
+        "container": "_cards",
+        "field": "m_card_inst_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 211
+      },
+      {
+        "container": "_cards",
+        "field": "m_remain_second",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 211
+      },
+      {
+        "container": "_cards",
+        "field": "m_Hp_Init_",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 211
+      },
+      {
+        "container": "_cards",
+        "field": "m_slot",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 211
+      },
+      {
+        "container": "_cards",
+        "field": "m_card_inst_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 226
+      },
+      {
+        "container": "_cards",
+        "field": "m_slot_opened",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 226
+      },
+      {
+        "container": "_cards",
+        "field": "m_idx",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 226
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_search_times",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 234
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_search_times_restore_left",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 234
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_reset_search_times",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 234
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_GetGoldMask",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 234
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_rob_times",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 234
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_rob_times_restore_left",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 234
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_continuecharge_num",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 234
+      },
+      {
+        "container": "_continuecharge_info",
+        "field": "m_continuecharge_num",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 238
+      },
+      {
+        "container": "_chargeinfo",
+        "field": "m_charged_num",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 245
+      },
+      {
+        "container": "_continuecharge_info",
+        "field": "m_cur_day",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 251
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_get_vip_card",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 254
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_is_get_today_gold",
+        "protocol_type": "EMGNDT_BOOL",
+        "parser_line": 254
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_continue_charge_begin_time",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 254
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_continue_charge_end_time",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 254
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_explition_rob_times",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 254
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_next_explition_card_type",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 254
+      },
+      {
+        "container": "_info",
+        "field": "m_explition_left_time",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 264
+      },
+      {
+        "container": "_info",
+        "field": "m_robed_times",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 264
+      },
+      {
+        "container": "_info",
+        "field": "m_card_type",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 264
+      },
+      {
+        "container": "_info",
+        "field": "m_form_idx",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 264
+      },
+      {
+        "container": "_info",
+        "field": "m_fight_cap",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 264
+      },
+      {
+        "container": "_target_cards",
+        "field": "m_pos",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 271
+      },
+      {
+        "container": "_target_cards",
+        "field": "m_inst_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 271
+      },
+      {
+        "container": "_target_cards",
+        "field": "m_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 271
+      },
+      {
+        "container": "_target_cards",
+        "field": "m_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 271
+      },
+      {
+        "container": "_target_cards",
+        "field": "m_bt_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 271
+      },
+      {
+        "container": "_target_fabaos",
+        "field": "m_pos",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 278
+      },
+      {
+        "container": "_target_fabaos",
+        "field": "m_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 278
+      },
+      {
+        "container": "_target_fabaos",
+        "field": "m_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 278
+      },
+      {
+        "container": "_target_fabaos",
+        "field": "m_enchant_level",
+        "protocol_type": "EMGNDT_UCHAR",
+        "parser_line": 278
+      },
+      {
+        "container": "_target_fabaos",
+        "field": "m_enchant_prop_id1",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 278
+      },
+      {
+        "container": "_target_fabaos",
+        "field": "m_enchant_prop_id2",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 278
+      },
+      {
+        "container": "_target_fabaos",
+        "field": "m_enchant_prop_id3",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 278
+      },
+      {
+        "container": "_info",
+        "field": "m_add_gold",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 285
+      },
+      {
+        "container": "_info",
+        "field": "m_add_money",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 285
+      },
+      {
+        "container": "_info",
+        "field": "m_add_yuanzhengbi",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 285
+      },
+      {
+        "container": "_info",
+        "field": "m_sea_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 285
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_yuanzhengbi",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 291
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_country_fight_times",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 291
+      },
+      {
+        "container": "_country_map_stars",
+        "field": "m_scene_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 301
+      },
+      {
+        "container": "_trade_info",
+        "field": "m_trade_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 318
+      },
+      {
+        "container": "_info",
+        "field": "m_idx",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 325
+      },
+      {
+        "container": "_info",
+        "field": "m_times",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 325
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_MyId",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 334
+      },
+      {
+        "container": "_hatch_info",
+        "field": "m_target_item_id",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 338
+      },
+      {
+        "container": "_hatch_info",
+        "field": "m_quantity",
+        "protocol_type": "EMGNDT_USHORT",
+        "parser_line": 338
+      },
+      {
+        "container": "_hatch_info",
+        "field": "m_begin_time",
+        "protocol_type": "EMGNDT_UINT",
+        "parser_line": 338
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_christmas_begin_time",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 343
+      },
+      {
+        "container": "_packetMyPlayerInfo",
+        "field": "m_christmas_end_time",
+        "protocol_type": "EMGNDT_STRING",
+        "parser_line": 343
+      }
+    ]
+  },
+  "master": {
+    "xml_declared_components": [
+      "SCBaseInfo",
+      "SCItem",
+      "SCFabao",
+      "SCCard",
+      "SCForm",
+      "SCTask",
+      "SCActive",
+      "SCBook",
+      "SCChip",
+      "SCRecipe",
+      "SCFightStar",
+      "SCMail",
+      "SCFightCounter",
+      "SCSelectLimitedBattle",
+      "SCFriend",
+      "SCBattle",
+      "SCRepair",
+      "SCSociatyInfo",
+      "SCIconList",
+      "SCMaster"
+    ],
+    "onget_onloaded_active": [
+      {
+        "component": "SCBaseInfo",
+        "line_in_OnGetMyPlayer": 32,
+        "source": "self:GetComponent(\"SCBaseInfo\"):OnLoaded()"
+      },
+      {
+        "component": "SCItem",
+        "line_in_OnGetMyPlayer": 92,
+        "source": "self:GetComponent(\"SCItem\"):OnLoaded()"
+      },
+      {
+        "component": "SCChip",
+        "line_in_OnGetMyPlayer": 95,
+        "source": "self:GetComponent(\"SCChip\"):OnLoaded()"
+      },
+      {
+        "component": "SCRecipe",
+        "line_in_OnGetMyPlayer": 98,
+        "source": "self:GetComponent(\"SCRecipe\"):OnLoaded()"
+      },
+      {
+        "component": "SCFightCounter",
+        "line_in_OnGetMyPlayer": 111,
+        "source": "self:GetComponent(\"SCFightCounter\"):OnLoaded()"
+      },
+      {
+        "component": "SCFightStar",
+        "line_in_OnGetMyPlayer": 121,
+        "source": "self:GetComponent(\"SCFightStar\"):OnLoaded()"
+      },
+      {
+        "component": "SCCard",
+        "line_in_OnGetMyPlayer": 124,
+        "source": "self:GetComponent(\"SCCard\"):OnLoaded()"
+      },
+      {
+        "component": "SCFabao",
+        "line_in_OnGetMyPlayer": 128,
+        "source": "self:GetComponent(\"SCFabao\"):OnLoaded()"
+      },
+      {
+        "component": "SCForm",
+        "line_in_OnGetMyPlayer": 131,
+        "source": "self:GetComponent(\"SCForm\"):OnLoaded()"
+      },
+      {
+        "component": "SCTask",
+        "line_in_OnGetMyPlayer": 136,
+        "source": "self:GetComponent(\"SCTask\"):OnLoaded()"
+      },
+      {
+        "component": "SCMail",
+        "line_in_OnGetMyPlayer": 139,
+        "source": "self:GetComponent(\"SCMail\"):OnLoaded()"
+      },
+      {
+        "component": "SCActive",
+        "line_in_OnGetMyPlayer": 143,
+        "source": "self:GetComponent(\"SCActive\"):OnLoaded()"
+      },
+      {
+        "component": "SCBook",
+        "line_in_OnGetMyPlayer": 153,
+        "source": "self:GetComponent(\"SCBook\"):OnLoaded()"
+      },
+      {
+        "component": "SCBattle",
+        "line_in_OnGetMyPlayer": 159,
+        "source": "self:GetComponent(\"SCBattle\"):OnLoaded()"
+      }
+    ],
+    "onget_onloaded_commented": [
+      {
+        "component": "SCOffLineItem",
+        "line_in_OnGetMyPlayer": 101,
+        "source": "--\t\tself:GetComponent(\"SCOffLineItem\"):OnLoaded()"
+      }
+    ],
+    "baseinfo_packet_binding": "self:GetComponent(\"SCBaseInfo\").m_info = ss.m_packetMyPlayerInfo",
+    "baseinfo_icon_before_onloaded": true,
+    "success_branch_ret_code": 9002001
+  },
+  "headinfo": {
+    "listener_add": [
+      {
+        "event": "Event_BaseInfo_Changed",
+        "line": 33
+      },
+      {
+        "event": "Event_Money_Changed",
+        "line": 34
+      },
+      {
+        "event": "Event_Exp_Changed",
+        "line": 35
+      },
+      {
+        "event": "Event_Gold_Changed",
+        "line": 36
+      },
+      {
+        "event": "Event_Energy_Changed",
+        "line": 37
+      },
+      {
+        "event": "Event_Level_Changed",
+        "line": 38
+      },
+      {
+        "event": "Event_Location_Changed",
+        "line": 39
+      },
+      {
+        "event": "Event_Recharge_Changed",
+        "line": 40
+      }
+    ],
+    "listener_remove": [
+      {
+        "event": "Event_BaseInfo_Changed",
+        "line": 65
+      },
+      {
+        "event": "Event_Money_Changed",
+        "line": 66
+      },
+      {
+        "event": "Event_Exp_Changed",
+        "line": 67
+      },
+      {
+        "event": "Event_Gold_Changed",
+        "line": 68
+      },
+      {
+        "event": "Event_Energy_Changed",
+        "line": 69
+      },
+      {
+        "event": "Event_Level_Changed",
+        "line": 70
+      },
+      {
+        "event": "Event_Location_Changed",
+        "line": 71
+      },
+      {
+        "event": "Event_Recharge_Changed",
+        "line": 72
+      }
+    ],
+    "matching_event_sets": true
+  },
+  "baseinfo_api_manifest": [
+    {
+      "name": "OnActivate",
+      "line": 83,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "OnDeactivate",
+      "line": 90,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "OnLoaded",
+      "line": 96,
+      "fields_read_write": [
+        "m_level",
+        "m_name"
+      ],
+      "events_dispatched": [
+        "Event_BaseInfo_Changed"
+      ]
+    },
+    {
+      "name": "UpdateTimer",
+      "line": 113,
+      "fields_read_write": [
+        "m_camp_war_pve_restore_seconds_left",
+        "m_camp_war_pvp_restore_seconds_left",
+        "m_charge_ranking_list_seconds_left",
+        "m_ju_bao_pen_seconds_left",
+        "m_level2_roll_card_cd",
+        "m_level3_roll_card_cd",
+        "m_onlineTime",
+        "m_timed_shop_seconds_left"
+      ],
+      "events_dispatched": [
+        "Event_CardRoll_Changed",
+        "Event_JuBaoPen_Changed",
+        "Event_PlunderTimes_Changed",
+        "Event_RankingCharge_Changed",
+        "Event_TimedShop_Changed"
+      ]
+    },
+    {
+      "name": "DailyReset",
+      "line": 205,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetReputation",
+      "line": 229,
+      "fields_read_write": [
+        "m_reputation"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddReputation",
+      "line": 232,
+      "fields_read_write": [
+        "m_reputation"
+      ],
+      "events_dispatched": [
+        "Event_Reputation_Changed"
+      ]
+    },
+    {
+      "name": "GetOnlineTime",
+      "line": 236,
+      "fields_read_write": [
+        "m_onlineTime"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetActivity",
+      "line": 243,
+      "fields_read_write": [
+        "m_activity"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetActivity",
+      "line": 246,
+      "fields_read_write": [
+        "m_activity"
+      ],
+      "events_dispatched": [
+        "Event_Activity_Changed"
+      ]
+    },
+    {
+      "name": "GetJuBaoPenSecondsLeft",
+      "line": 250,
+      "fields_read_write": [
+        "m_ju_bao_pen_seconds_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetJuBaoPenStep",
+      "line": 257,
+      "fields_read_write": [
+        "m_ju_bao_pen_step"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddJuBaoPenStep",
+      "line": 260,
+      "fields_read_write": [
+        "m_ju_bao_pen_step"
+      ],
+      "events_dispatched": [
+        "Event_JuBaoPen_Changed"
+      ]
+    },
+    {
+      "name": "GetDynamicShopRefreshTime",
+      "line": 264,
+      "fields_read_write": [
+        "m_dynamic_shop_refresh_time"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetDynamicShopQueried",
+      "line": 267,
+      "fields_read_write": [
+        "m_dynamic_shop_queried"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetDynamicShopQueried",
+      "line": 270,
+      "fields_read_write": [
+        "m_dynamic_shop_queried"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetDynamicShopInfo",
+      "line": 273,
+      "fields_read_write": [
+        "m_dynamic_shop"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetDynamicShopInfo",
+      "line": 276,
+      "fields_read_write": [
+        "m_dynamic_shop"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMoneyBuyTimes",
+      "line": 279,
+      "fields_read_write": [
+        "m_money_buy_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddMoneyBuyTimes",
+      "line": 282,
+      "fields_read_write": [
+        "m_money_buy_times"
+      ],
+      "events_dispatched": [
+        "Event_MoneyBuyTimes_Changed"
+      ]
+    },
+    {
+      "name": "SetMoneyBuyCost",
+      "line": 286,
+      "fields_read_write": [
+        "m_money_buy_cost"
+      ],
+      "events_dispatched": [
+        "Event_MoneyBuyTimes_Changed"
+      ]
+    },
+    {
+      "name": "GetMoneyBuyCost",
+      "line": 290,
+      "fields_read_write": [
+        "m_money_buy_cost"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetMoneyBuyTimes",
+      "line": 293,
+      "fields_read_write": [
+        "m_money_buy_times"
+      ],
+      "events_dispatched": [
+        "Event_MoneyBuyTimes_Changed"
+      ]
+    },
+    {
+      "name": "GetMoneyBuyTimesLeft",
+      "line": 297,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMoneyBuyTimesMax",
+      "line": 300,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetAntAddiction",
+      "line": 303,
+      "fields_read_write": [
+        "m_antAddiction"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetAntAddiction",
+      "line": 308,
+      "fields_read_write": [
+        "m_antAddiction"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddActivity",
+      "line": 315,
+      "fields_read_write": [
+        "m_activity"
+      ],
+      "events_dispatched": [
+        "Event_Activity_Changed"
+      ]
+    },
+    {
+      "name": "GetLevel3RollBurstLeft",
+      "line": 319,
+      "fields_read_write": [
+        "m_level3_roll_burst_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddLevel3RollBurstLeft",
+      "line": 322,
+      "fields_read_write": [
+        "m_level3_roll_burst_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetOrderNum",
+      "line": 328,
+      "fields_read_write": [
+        "m_order_num"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetOrderNum",
+      "line": 331,
+      "fields_read_write": [
+        "m_order_num"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCreateCardId",
+      "line": 334,
+      "fields_read_write": [
+        "m_card_id_creation"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetClientGuide",
+      "line": 337,
+      "fields_read_write": [
+        "m_client_guide_step"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetClientGuideData",
+      "line": 343,
+      "fields_read_write": [
+        "m_client_guide_data"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetClientGuide",
+      "line": 349,
+      "fields_read_write": [
+        "m_client_guide_data"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetClientGuide",
+      "line": 352,
+      "fields_read_write": [
+        "m_client_guide_step"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddClientGuide",
+      "line": 355,
+      "fields_read_write": [
+        "m_client_guide_step"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetServerGuide",
+      "line": 358,
+      "fields_read_write": [
+        "m_server_guide_step"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddServerGuide",
+      "line": 361,
+      "fields_read_write": [
+        "m_server_guide_step"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMap",
+      "line": 364,
+      "fields_read_write": [
+        "m_map_id"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetMap",
+      "line": 367,
+      "fields_read_write": [
+        "m_map_id"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetEnergy",
+      "line": 370,
+      "fields_read_write": [
+        "m_energy"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetPrestige",
+      "line": 373,
+      "fields_read_write": [
+        "m_prestige"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetLevel",
+      "line": 376,
+      "fields_read_write": [
+        "m_level"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetMasterName",
+      "line": 379,
+      "fields_read_write": [
+        "m_name"
+      ],
+      "events_dispatched": [
+        "Event_Name_Changed"
+      ]
+    },
+    {
+      "name": "GetMasterName",
+      "line": 383,
+      "fields_read_write": [
+        "m_name"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetExp",
+      "line": 386,
+      "fields_read_write": [
+        "m_exp"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetGold",
+      "line": 389,
+      "fields_read_write": [
+        "m_gold"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMoney",
+      "line": 392,
+      "fields_read_write": [
+        "m_money"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRp",
+      "line": 395,
+      "fields_read_write": [
+        "m_rp"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetRp",
+      "line": 398,
+      "fields_read_write": [
+        "m_rp"
+      ],
+      "events_dispatched": [
+        "Event_RP_Changed"
+      ]
+    },
+    {
+      "name": "GetMonthCardUsed",
+      "line": 402,
+      "fields_read_write": [
+        "m_month_card_used"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetMonthCardUsed",
+      "line": 405,
+      "fields_read_write": [
+        "m_month_card_used"
+      ],
+      "events_dispatched": [
+        "Event_MonthCardUsed_Changed"
+      ]
+    },
+    {
+      "name": "GetMonthCardLeftTimes",
+      "line": 409,
+      "fields_read_write": [
+        "m_month_card_times_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetBatchFightTimes",
+      "line": 412,
+      "fields_read_write": [
+        "m_batch_fight_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetBatchFightLeftTimes",
+      "line": 415,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetBatchFightTimes",
+      "line": 423,
+      "fields_read_write": [
+        "m_batch_fight_times"
+      ],
+      "events_dispatched": [
+        "Event_BatchFightTimes_Changed"
+      ]
+    },
+    {
+      "name": "AddBatchFightTimes",
+      "line": 427,
+      "fields_read_write": [
+        "m_batch_fight_times"
+      ],
+      "events_dispatched": [
+        "Event_BatchFightTimes_Changed"
+      ]
+    },
+    {
+      "name": "GetSignIn",
+      "line": 431,
+      "fields_read_write": [
+        "m_signed_in"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetSignIn",
+      "line": 434,
+      "fields_read_write": [
+        "m_signed_in"
+      ],
+      "events_dispatched": [
+        "Event_SignIn_Changed"
+      ]
+    },
+    {
+      "name": "GetSignInStep",
+      "line": 438,
+      "fields_read_write": [
+        "m_sign_in_step"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddSignInStep",
+      "line": 441,
+      "fields_read_write": [
+        "m_sign_in_step"
+      ],
+      "events_dispatched": [
+        "Event_SignIn_Changed"
+      ]
+    },
+    {
+      "name": "AddMonthCardLeftTimes",
+      "line": 445,
+      "fields_read_write": [
+        "m_month_card_times_left"
+      ],
+      "events_dispatched": [
+        "Event_MonthCardUsed_Changed"
+      ]
+    },
+    {
+      "name": "GetResetCopyMapTimes",
+      "line": 449,
+      "fields_read_write": [
+        "m_copy_map_reset_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetResetCopyMapTimes",
+      "line": 452,
+      "fields_read_write": [
+        "m_copy_map_reset_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddResetCopyMapTimes",
+      "line": 455,
+      "fields_read_write": [
+        "m_copy_map_reset_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetEnergyTimeTable",
+      "line": 458,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetEnergyTaken",
+      "line": 467,
+      "fields_read_write": [
+        "m_energy_taken",
+        "m_energy_taken_time"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetEnergyTakenTime",
+      "line": 495,
+      "fields_read_write": [
+        "m_energy_taken_time"
+      ],
+      "events_dispatched": [
+        "Event_EnergyTaken_Changed"
+      ]
+    },
+    {
+      "name": "GetEnergyTakenTime",
+      "line": 499,
+      "fields_read_write": [
+        "m_energy_taken_time"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetRollCardLevel2",
+      "line": 504,
+      "fields_read_write": [
+        "m_roll_card_level2"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRollCardLevel2",
+      "line": 507,
+      "fields_read_write": [
+        "m_roll_card_level2"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetRollCardLevel3",
+      "line": 511,
+      "fields_read_write": [
+        "m_roll_card_level3"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRollCardLevel3",
+      "line": 514,
+      "fields_read_write": [
+        "m_roll_card_level3"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetBuyItemInshop",
+      "line": 518,
+      "fields_read_write": [
+        "m_buy_item_inshop"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetBuyItemInshop",
+      "line": 521,
+      "fields_read_write": [
+        "m_buy_item_inshop"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "ReceiveNTSyncMyPlayerDataNotify",
+      "line": 526,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "OnNTSyncMyPlayerDataNotify",
+      "line": 532,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetJingJiLeftTimes",
+      "line": 541,
+      "fields_read_write": [
+        "m_jing_ji_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddJingJiTimes",
+      "line": 548,
+      "fields_read_write": [
+        "m_jing_ji_times"
+      ],
+      "events_dispatched": [
+        "Event_JingJi_Left_Times_Changed"
+      ]
+    },
+    {
+      "name": "GetEnergyRestoreLeft",
+      "line": 552,
+      "fields_read_write": [
+        "m_energy_restore_seconds_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetEnergyRestorSecondsLeft",
+      "line": 555,
+      "fields_read_write": [
+        "m_energy_restore_seconds_left"
+      ],
+      "events_dispatched": [
+        "Event_Energy_Changed"
+      ]
+    },
+    {
+      "name": "IsFirstPay",
+      "line": 559,
+      "fields_read_write": [
+        "m_first_time_charge"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetFirstPay",
+      "line": 562,
+      "fields_read_write": [
+        "m_first_time_charge"
+      ],
+      "events_dispatched": [
+        "Event_Recharge_Changed"
+      ]
+    },
+    {
+      "name": "GetRecharge",
+      "line": 566,
+      "fields_read_write": [
+        "m_total_gold_charged"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddRecharge",
+      "line": 572,
+      "fields_read_write": [
+        "m_total_gold_charged"
+      ],
+      "events_dispatched": [
+        "Event_Recharge_Changed"
+      ]
+    },
+    {
+      "name": "SetRecharge",
+      "line": 576,
+      "fields_read_write": [
+        "m_total_gold_charged"
+      ],
+      "events_dispatched": [
+        "Event_Recharge_Changed"
+      ]
+    },
+    {
+      "name": "GetPriesthood",
+      "line": 580,
+      "fields_read_write": [
+        "m_priesthood"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddPriesthood",
+      "line": 583,
+      "fields_read_write": [
+        "m_priesthood"
+      ],
+      "events_dispatched": [
+        "Event_Priesthood_Changed"
+      ]
+    },
+    {
+      "name": "GetPriesthoodReward",
+      "line": 588,
+      "fields_read_write": [
+        "m_priesthood_rewards_received"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetPriesthoodReward",
+      "line": 591,
+      "fields_read_write": [
+        "m_priesthood_rewards_received"
+      ],
+      "events_dispatched": [
+        "Event_PriesthoodReward_Changed"
+      ]
+    },
+    {
+      "name": "GetPrestige",
+      "line": 595,
+      "fields_read_write": [
+        "m_prestige"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetBuyCardSlotTimes",
+      "line": 598,
+      "fields_read_write": [
+        "m_buy_card_slot_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddBuyCardSlotTimes",
+      "line": 601,
+      "fields_read_write": [
+        "m_buy_card_slot_times"
+      ],
+      "events_dispatched": [
+        "Event_BuySlotsTimes_Changed"
+      ]
+    },
+    {
+      "name": "GetBuyFabaoSlotTimes",
+      "line": 605,
+      "fields_read_write": [
+        "m_buy_fabao_slot_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddBuyFabaoSlotTimes",
+      "line": 608,
+      "fields_read_write": [
+        "m_buy_fabao_slot_times"
+      ],
+      "events_dispatched": [
+        "Event_BuySlotsTimes_Changed"
+      ]
+    },
+    {
+      "name": "GetCardCapacity",
+      "line": 612,
+      "fields_read_write": [
+        "m_num_card_slots"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddCardCapacity",
+      "line": 616,
+      "fields_read_write": [
+        "m_num_card_slots"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetFabaoCapacity",
+      "line": 627,
+      "fields_read_write": [
+        "m_num_fabao_slots"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMailCapacity",
+      "line": 630,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddFabaoCapacity",
+      "line": 633,
+      "fields_read_write": [
+        "m_num_card_slots",
+        "m_num_fabao_slots"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCamp",
+      "line": 644,
+      "fields_read_write": [
+        "m_camp"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCampStr",
+      "line": 647,
+      "fields_read_write": [
+        "m_camp"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "ChangeCamp",
+      "line": 655,
+      "fields_read_write": [
+        "m_camp"
+      ],
+      "events_dispatched": [
+        "Event_Camp_Changed"
+      ]
+    },
+    {
+      "name": "GetExploit",
+      "line": 659,
+      "fields_read_write": [
+        "m_exploit"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetDisableSay",
+      "line": 662,
+      "fields_read_write": [
+        "m_disable_say"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddExploit",
+      "line": 665,
+      "fields_read_write": [
+        "m_exploit"
+      ],
+      "events_dispatched": [
+        "Event_Exploit_Changed"
+      ]
+    },
+    {
+      "name": "GetEnergySentTimes",
+      "line": 669,
+      "fields_read_write": [
+        "m_energy_sent_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetEnergySentTimesLeft",
+      "line": 672,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddEnergySentTimes",
+      "line": 675,
+      "fields_read_write": [
+        "m_energy_sent_times"
+      ],
+      "events_dispatched": [
+        "Event_FriendEneryTimes_Changed"
+      ]
+    },
+    {
+      "name": "GetEnergyRecvTimes",
+      "line": 679,
+      "fields_read_write": [
+        "m_energy_recv_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetEneryRecvTimesLeft",
+      "line": 682,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddEnergyRecvTimes",
+      "line": 685,
+      "fields_read_write": [
+        "m_energy_sent_times"
+      ],
+      "events_dispatched": [
+        "Event_FriendEneryTimes_Changed"
+      ]
+    },
+    {
+      "name": "GetMapPos",
+      "line": 689,
+      "fields_read_write": [
+        "m_x",
+        "m_y"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetContinueLoginDays",
+      "line": 692,
+      "fields_read_write": [
+        "m_continue_login_days"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddContinueLoginDay",
+      "line": 695,
+      "fields_read_write": [
+        "m_continue_login_days"
+      ],
+      "events_dispatched": [
+        "Event_ContinueLogin_Changed"
+      ]
+    },
+    {
+      "name": "GetFBProcess",
+      "line": 699,
+      "fields_read_write": [
+        "m_ongoing_copy_map_id",
+        "m_ongoing_fight_idx"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetFBExProcess",
+      "line": 702,
+      "fields_read_write": [
+        "m_level2_ongoing_copy_map_id",
+        "m_level2_ongoing_fight_idx"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "StepFBProcess",
+      "line": 705,
+      "fields_read_write": [
+        "m_ongoing_copy_map_id",
+        "m_ongoing_fight_idx"
+      ],
+      "events_dispatched": [
+        "Event_FBProcess_Changed"
+      ]
+    },
+    {
+      "name": "StepFBExProcess",
+      "line": 719,
+      "fields_read_write": [
+        "m_level2_ongoing_copy_map_id",
+        "m_level2_ongoing_fight_idx"
+      ],
+      "events_dispatched": [
+        "Event_FBExProcess_Changed"
+      ]
+    },
+    {
+      "name": "SetZZStoreProducts",
+      "line": 733,
+      "fields_read_write": [
+        "m_pProducts",
+        "m_pProductsRef"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetZZStoreProducts",
+      "line": 737,
+      "fields_read_write": [
+        "m_pProducts"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetMoney",
+      "line": 740,
+      "fields_read_write": [
+        "m_money"
+      ],
+      "events_dispatched": [
+        "Event_Money_Changed"
+      ]
+    },
+    {
+      "name": "AddMoney",
+      "line": 744,
+      "fields_read_write": [
+        "m_money"
+      ],
+      "events_dispatched": [
+        "Event_Money_Changed"
+      ]
+    },
+    {
+      "name": "SetGold",
+      "line": 756,
+      "fields_read_write": [
+        "m_gold"
+      ],
+      "events_dispatched": [
+        "Event_Gold_Changed"
+      ]
+    },
+    {
+      "name": "AddGold",
+      "line": 760,
+      "fields_read_write": [
+        "m_gold"
+      ],
+      "events_dispatched": [
+        "Event_Gold_Changed"
+      ]
+    },
+    {
+      "name": "AddExploit",
+      "line": 806,
+      "fields_read_write": [
+        "m_exploit"
+      ],
+      "events_dispatched": [
+        "Event_Gold_Changed"
+      ]
+    },
+    {
+      "name": "AddPrestige",
+      "line": 819,
+      "fields_read_write": [
+        "m_prestige"
+      ],
+      "events_dispatched": [
+        "Event_Prestige_Changed"
+      ]
+    },
+    {
+      "name": "SetEnergy",
+      "line": 826,
+      "fields_read_write": [
+        "m_energy"
+      ],
+      "events_dispatched": [
+        "Event_Energy_Changed"
+      ]
+    },
+    {
+      "name": "GetEnergyBuyTimes",
+      "line": 838,
+      "fields_read_write": [
+        "m_energy_buy_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetEnergyBuyLeftTimes",
+      "line": 842,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRankingChargeLeftTime",
+      "line": 845,
+      "fields_read_write": [
+        "m_charge_ranking_list_seconds_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetRankingChargeLeftTime",
+      "line": 848,
+      "fields_read_write": [
+        "m_charge_ranking_list_seconds_left"
+      ],
+      "events_dispatched": [
+        "Event_RankingCharge_Changed"
+      ]
+    },
+    {
+      "name": "AddEnergyBuyTimes",
+      "line": 852,
+      "fields_read_write": [
+        "m_energy_buy_times"
+      ],
+      "events_dispatched": [
+        "Event_BugEnergy_Changed"
+      ]
+    },
+    {
+      "name": "SetEnergyBuyTimes",
+      "line": 856,
+      "fields_read_write": [
+        "m_energy_buy_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddEnergy",
+      "line": 859,
+      "fields_read_write": [
+        "m_energy"
+      ],
+      "events_dispatched": [
+        "Event_Energy_Changed"
+      ]
+    },
+    {
+      "name": "SetLevel",
+      "line": 878,
+      "fields_read_write": [
+        "m_level"
+      ],
+      "events_dispatched": [
+        "Event_Level_Changed"
+      ]
+    },
+    {
+      "name": "AddLevel",
+      "line": 884,
+      "fields_read_write": [
+        "m_level"
+      ],
+      "events_dispatched": [
+        "Event_Level_Changed"
+      ]
+    },
+    {
+      "name": "AddExp",
+      "line": 900,
+      "fields_read_write": [
+        "m_exp"
+      ],
+      "events_dispatched": [
+        "Event_Exp_Changed"
+      ]
+    },
+    {
+      "name": "isLevelUP",
+      "line": 911,
+      "fields_read_write": [
+        "m_exp"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMapId",
+      "line": 922,
+      "fields_read_write": [
+        "m_map_id"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetMapId",
+      "line": 925,
+      "fields_read_write": [
+        "m_map_id"
+      ],
+      "events_dispatched": [
+        "Event_MapId_Changed"
+      ]
+    },
+    {
+      "name": "GetIcon",
+      "line": 929,
+      "fields_read_write": [
+        "m_icon"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetIcon",
+      "line": 932,
+      "fields_read_write": [
+        "m_icon"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetVipGiftTakenSet",
+      "line": 935,
+      "fields_read_write": [
+        "m_vip_gift_taken_set"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddVipGiftTakenSet",
+      "line": 938,
+      "fields_read_write": [
+        "m_vip_gift_taken_set"
+      ],
+      "events_dispatched": [
+        "Event_VipGift_Changed"
+      ]
+    },
+    {
+      "name": "IsGiftTaken",
+      "line": 942,
+      "fields_read_write": [
+        "m_vip_gift_taken_set"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetAddTroopTimesLeft",
+      "line": 951,
+      "fields_read_write": [
+        "m_num_add_troop_times_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SubAddTroopTimes",
+      "line": 954,
+      "fields_read_write": [
+        "m_num_add_troop_times",
+        "m_num_add_troop_times_left"
+      ],
+      "events_dispatched": [
+        "Event_AddTroopTimes_Changed"
+      ]
+    },
+    {
+      "name": "DispatchConfigChangeEvent",
+      "line": 958,
+      "fields_read_write": [],
+      "events_dispatched": [
+        "Event_GameConfig_Changed"
+      ]
+    },
+    {
+      "name": "ClearRollOutCard",
+      "line": 961,
+      "fields_read_write": [
+        "m_card_ids_roll_out"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetVipLevel",
+      "line": 964,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetVipNextNeedMoney",
+      "line": 973,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetLevel2RollCardCD",
+      "line": 976,
+      "fields_read_write": [
+        "m_level2_roll_card_cd"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetLevel2RollCardCD",
+      "line": 980,
+      "fields_read_write": [
+        "m_level2_roll_card_cd"
+      ],
+      "events_dispatched": [
+        "Event_CardRoll_Changed"
+      ]
+    },
+    {
+      "name": "ResetLevel2RollCardCD",
+      "line": 984,
+      "fields_read_write": [
+        "m_level2_roll_card_cd"
+      ],
+      "events_dispatched": [
+        "Event_CardRoll_Changed"
+      ]
+    },
+    {
+      "name": "GetLevel3RollCardCD",
+      "line": 988,
+      "fields_read_write": [
+        "m_level3_roll_card_cd"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetLevel3RollCardCD",
+      "line": 991,
+      "fields_read_write": [
+        "m_level3_roll_card_cd"
+      ],
+      "events_dispatched": [
+        "Event_CardRoll_Changed"
+      ]
+    },
+    {
+      "name": "ResetLevel3RollCardCD",
+      "line": 995,
+      "fields_read_write": [
+        "m_level3_roll_card_cd"
+      ],
+      "events_dispatched": [
+        "Event_CardRoll_Changed"
+      ]
+    },
+    {
+      "name": "IsFirstTimeLevel2RollCard",
+      "line": 999,
+      "fields_read_write": [
+        "m_first_time_level2_roll_card"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "IsFirstTimeLevel3RollCard",
+      "line": 1002,
+      "fields_read_write": [
+        "m_first_time_level3_roll_card"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetFirstTimeLevel2RollCard",
+      "line": 1005,
+      "fields_read_write": [
+        "m_first_time_level2_roll_card"
+      ],
+      "events_dispatched": [
+        "Event_CardRoll_Changed"
+      ]
+    },
+    {
+      "name": "SetFirstTimeLevel3RollCard",
+      "line": 1009,
+      "fields_read_write": [
+        "m_first_time_level3_roll_card"
+      ],
+      "events_dispatched": [
+        "Event_CardRoll_Changed"
+      ]
+    },
+    {
+      "name": "HasDailyOrWeeklyRewards",
+      "line": 1014,
+      "fields_read_write": [
+        "m_has_daily_or_weekly_rewards"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetDailyOrWeeklyRewards",
+      "line": 1018,
+      "fields_read_write": [
+        "m_has_daily_or_weekly_rewards"
+      ],
+      "events_dispatched": [
+        "Event_HasDailyRewards_Enter"
+      ]
+    },
+    {
+      "name": "SetTaskNotify",
+      "line": 1023,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "ReceiveEnterResetPointNotify",
+      "line": 1049,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "OnEnterResetPointNotify",
+      "line": 1054,
+      "fields_read_write": [],
+      "events_dispatched": [
+        "Event_ResetPoint_Enter"
+      ]
+    },
+    {
+      "name": "GetSearchTimes",
+      "line": 1063,
+      "fields_read_write": [
+        "m_search_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetSearchTimes",
+      "line": 1068,
+      "fields_read_write": [
+        "m_search_times"
+      ],
+      "events_dispatched": [
+        "Event_SearchTimes_Changed"
+      ]
+    },
+    {
+      "name": "AddSearchTimes",
+      "line": 1073,
+      "fields_read_write": [
+        "m_search_times"
+      ],
+      "events_dispatched": [
+        "Event_Energy_Changed",
+        "Event_SearchTimes_Changed"
+      ]
+    },
+    {
+      "name": "GetSearchTimesRestoreLeft",
+      "line": 1091,
+      "fields_read_write": [
+        "m_search_times_restore_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetSearchTimesRestoreLeft",
+      "line": 1095,
+      "fields_read_write": [
+        "m_search_times_restore_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetResetSearchTimes",
+      "line": 1100,
+      "fields_read_write": [
+        "m_reset_search_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetResetSearchTimes",
+      "line": 1104,
+      "fields_read_write": [
+        "m_reset_search_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCampWarPVEPoints",
+      "line": 1109,
+      "fields_read_write": [
+        "m_camp_war_pve_points"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddCampWarPVEPoints",
+      "line": 1112,
+      "fields_read_write": [
+        "m_camp_war_pve_points",
+        "m_camp_war_pve_restore_seconds_left"
+      ],
+      "events_dispatched": [
+        "Event_PVEPoints_Changed"
+      ]
+    },
+    {
+      "name": "SetCampWarPVEPoints",
+      "line": 1122,
+      "fields_read_write": [
+        "m_camp_war_pve_points"
+      ],
+      "events_dispatched": [
+        "Event_PVEPoints_Changed"
+      ]
+    },
+    {
+      "name": "GetCampWarPVERestoreSecondsLeft",
+      "line": 1126,
+      "fields_read_write": [
+        "m_camp_war_pve_restore_seconds_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetCampWarPVERestoreSecondsLeft",
+      "line": 1129,
+      "fields_read_write": [
+        "m_camp_war_pve_restore_seconds_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCampWarMaxPVEPoints",
+      "line": 1132,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCampWarMaxPVERestoreTime",
+      "line": 1135,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCampWarPVPPoints",
+      "line": 1140,
+      "fields_read_write": [
+        "m_camp_war_pvp_points"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "AddCampWarPVPPoints",
+      "line": 1143,
+      "fields_read_write": [
+        "m_camp_war_pvp_points",
+        "m_camp_war_pvp_restore_seconds_left"
+      ],
+      "events_dispatched": [
+        "Event_PVPPoints_Changed"
+      ]
+    },
+    {
+      "name": "SetCampWarPVPPoints",
+      "line": 1153,
+      "fields_read_write": [
+        "m_camp_war_pvp_points"
+      ],
+      "events_dispatched": [
+        "Event_PVPPoints_Changed"
+      ]
+    },
+    {
+      "name": "GetCampWarPVPRestoreSecondsLeft",
+      "line": 1157,
+      "fields_read_write": [
+        "m_camp_war_pvp_restore_seconds_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetCampWarPVPRestoreSecondsLeft",
+      "line": 1160,
+      "fields_read_write": [
+        "m_camp_war_pvp_restore_seconds_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCampWarMaxPVPPoints",
+      "line": 1163,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCampWarMaxPVPRestoreTime",
+      "line": 1166,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetFBListPosY",
+      "line": 1170,
+      "fields_read_write": [
+        "m_fblistY"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetFBExListPosY",
+      "line": 1173,
+      "fields_read_write": [
+        "m_fbexlistY"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetSociatyFBListPosY",
+      "line": 1176,
+      "fields_read_write": [
+        "m_sociatyfblistY"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetFBListPosY",
+      "line": 1179,
+      "fields_read_write": [
+        "m_fblistY"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetFBExListPosY",
+      "line": 1182,
+      "fields_read_write": [
+        "m_fbexlistY"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetSociatyFBListPosY",
+      "line": 1185,
+      "fields_read_write": [
+        "m_sociatyfblistY"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMaxVipLevel",
+      "line": 1188,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMaxFabaoLevel",
+      "line": 1191,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetBuyEnergyCost",
+      "line": 1194,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetBuyCardSlotCost",
+      "line": 1205,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetSoulShopList",
+      "line": 1216,
+      "fields_read_write": [
+        "m_soulshop_list"
+      ],
+      "events_dispatched": [
+        "Event_SoulShopList_Changed"
+      ]
+    },
+    {
+      "name": "GetSoulShopList",
+      "line": 1221,
+      "fields_read_write": [
+        "m_soulshop_list"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetTimedShopList",
+      "line": 1225,
+      "fields_read_write": [
+        "m_timedshop_list"
+      ],
+      "events_dispatched": [
+        "Event_TimedShop_Changed"
+      ]
+    },
+    {
+      "name": "GetTimedShopList",
+      "line": 1230,
+      "fields_read_write": [
+        "m_timedshop_list"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetTimedShopLeftTime",
+      "line": 1233,
+      "fields_read_write": [
+        "m_timed_shop_seconds_left"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetTimedShopLeftTime",
+      "line": 1239,
+      "fields_read_write": [
+        "m_timed_shop_seconds_left"
+      ],
+      "events_dispatched": [
+        "Event_TimedShop_Changed"
+      ]
+    },
+    {
+      "name": "GetRefreshTimedShopCost",
+      "line": 1244,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetTimedShopVipLevel",
+      "line": 1247,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetCallTimedShopCost",
+      "line": 1250,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRefreshDynamicShopFreeTimes",
+      "line": 1254,
+      "fields_read_write": [
+        "m_free_dynamic_shop_refresh_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRefreshDynamicShopFreeTimesLeft",
+      "line": 1257,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRefreshDynamicShopFreeTimesMax",
+      "line": 1260,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetRefreshDynamicShopFreeTimes",
+      "line": 1263,
+      "fields_read_write": [
+        "m_free_dynamic_shop_refresh_times"
+      ],
+      "events_dispatched": [
+        "Event_SoulShopList_Changed"
+      ]
+    },
+    {
+      "name": "GetRefreshDynamicShopTimes",
+      "line": 1269,
+      "fields_read_write": [
+        "m_dynamic_shop_refresh_times"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRefreshDynamicShopTimesLeft",
+      "line": 1272,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetRefreshDynamicShopTimesMax",
+      "line": 1275,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetRefreshDynamicShopTimes",
+      "line": 1278,
+      "fields_read_write": [
+        "m_dynamic_shop_refresh_times"
+      ],
+      "events_dispatched": [
+        "Event_SoulShopList_Changed"
+      ]
+    },
+    {
+      "name": "GetBuyFabaoSlotCost",
+      "line": 1284,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetResetCopyMapCost",
+      "line": 1295,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetEnergyBuyMaxTimes",
+      "line": 1306,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetAutoFight",
+      "line": 1310,
+      "fields_read_write": [
+        "m_auto_fight"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetDayEndTime",
+      "line": 1317,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetServerTime",
+      "line": 1320,
+      "fields_read_write": [
+        "m_diff_time",
+        "m_server_time"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetServerOsTime",
+      "line": 1324,
+      "fields_read_write": [
+        "m_diff_time"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "CheckDiffTime",
+      "line": 1330,
+      "fields_read_write": [
+        "m_diff_time"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetAutoFight",
+      "line": 1333,
+      "fields_read_write": [
+        "m_auto_fight"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetFightSpeed",
+      "line": 1336,
+      "fields_read_write": [
+        "m_speed_fight"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetFightSpeed",
+      "line": 1344,
+      "fields_read_write": [
+        "m_speed_fight"
+      ],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetMyId",
+      "line": 1354,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetMyId",
+      "line": 1358,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "SetChristmasTreeExp",
+      "line": 1362,
+      "fields_read_write": [],
+      "events_dispatched": []
+    },
+    {
+      "name": "GetChristmasTreeExp",
+      "line": 1365,
+      "fields_read_write": [],
+      "events_dispatched": []
+    }
+  ],
+  "event_dispatcher": {
+    "same_priority_order": "stable original order",
+    "same_event_reentrancy": "reject",
+    "remove_current_during_dispatch": "move iterator to previous node",
+    "listener_return": "unique token",
+    "event_source_sha256": "5052CC97199D636A8AC7B48EDABB27ED13EFF294B62FC0AF6C42AAEA6F0F793E"
+  },
+  "not_implemented": [
+    "CCLReader network stream binary reader",
+    "SCMaster all module OnLoaded sequence execution",
+    "SCBaseInfo all Getter/Setter effects",
+    "original SDK/pay/account analytics side effects",
+    "HeadInfo event listeners and UI",
+    "GM and persistence"
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "file": "assets/Model/Login/AccLogin/UIAccLogin.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 463.0,
+        "h": 288.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -231.5,
+        "y": 994.0,
+        "w": 463.0,
+        "h": 288.0
+      },
+      "asset": "Res/UILogin/infoBG.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/EditBox#idAccNameEdit",
+      "id": "idAccNameEdit",
+      "tag": "EditBox",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 30.0,
+        "y": 55.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 295.0,
+        "h": 50.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 30.0,
+        "y": 1033.0,
+        "w": 295.0,
+        "h": 50.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/EditBox#idAccPswEdit",
+      "id": "idAccPswEdit",
+      "tag": "EditBox",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 30.0,
+        "y": -35.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 295.0,
+        "h": 50.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 30.0,
+        "y": 1123.0,
+        "w": 295.0,
+        "h": 50.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Button#idDengLuBtn",
+      "id": "idDengLuBtn",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 440.0,
+        "h": 240.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -220.0,
+        "y": 1018.0,
+        "w": 440.0,
+        "h": 240.0
+      },
+      "asset": "Res/UILogin/denglu-nor.png",
+      "visible": "true",
+      "touchHandler": "idDengLuBtn_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer/Button#idBackBtn",
+      "id": "idBackBtn",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 152.0,
+        "h": 58.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -76.0,
+        "y": 1109.0,
+        "w": 152.0,
+        "h": 58.0
+      },
+      "asset": "Res/UILogin/backBtn.png",
+      "visible": "true",
+      "touchHandler": "idBackBtn_OnTouch"
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [
+      {
+        "tag": "Pos",
+        "attr": "y",
+        "value": "14%"
+      },
+      {
+        "tag": "Pos",
+        "attr": "y",
+        "value": "5%"
+      }
+    ],
+    "node_count": 8,
+    "inferred_anchor_count": 7,
+    "unknown_size_count": 3,
+    "visual_node_count": 3,
+    "visual_unknown_size_count": 0,
+    "visual_unknown_size_ratio": 0.0
+  }
+}

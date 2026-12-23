@@ -1,0 +1,327 @@
+<UI xmlns="http://tempuri.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://tempuri.org/
+C:\game\extensions\CCLReader\CCLReader.xsd">
+	<Layer bind="UIPlayerInfo" passThrough="false" visible="true" zOrder="11">
+		<Pos relative="LeftBottom" x="0" y="0"/>
+		<Anchor x="0.5" y="0.5"></Anchor>
+		<Content w="100%" h="100%"></Content>
+		<Childs>
+			<Scale9Sprite id="srceencoverbg" visible="false">
+				<Frame file="Res/UIPlay/tmp1.png"></Frame>
+				<Content w="100%" h="100%-36"></Content>
+				<Pos relative="LeftBottom" x="-2" y="0"></Pos>
+			</Scale9Sprite>
+			
+			<Layer id="idButtonsLayer" zOrder="11">
+				<Content w="580" h="200"></Content>
+				<Pos relative="Top" x="-300" y="-53"></Pos>
+				<Childs>
+				  <Button id="idButtonsLayer1" touchEnabled="true" tag="1" enabled="true" swallowsTouches="true" passThrough="false" touchHandler="idButtonsLayer1_OnTouch">
+					<Pos relative="LeftBottom" x="568" y="0"></Pos>
+					<PreSize w="50" h="30"></PreSize>
+					<Normal file="Res/UIPlay/1px.png"></Normal>      
+				  </Button>
+				  <Button id="idButtonsLayer2" touchEnabled="true" tag="2" enabled="true" swallowsTouches="true" passThrough="false" touchHandler="idButtonsLayer2_OnTouch">
+					<Pos relative="LeftBottom" x="300" y="-52"></Pos>
+					<PreSize w="50" h="30"></PreSize>
+					<Normal file="Res/UIPlay/1px.png"></Normal>      
+				  </Button>
+				  <Button id="idButtonsLayer3" touchEnabled="true" tag="3" enabled="true" swallowsTouches="true" passThrough="false" touchHandler="idButtonsLayer3_OnTouch">
+					<Pos relative="LeftBottom" x="550" y="-52"></Pos>
+					<PreSize w="50" h="30"></PreSize>
+					<Normal file="Res/UIPlay/1px.png"></Normal>      
+				  </Button>    
+				</Childs>
+          </Layer>
+
+			<Layer passThrough="false" touchEnabled="true" zOrder="10">
+			    <Pos relative="LeftTop" x="0" y="-589"/>
+			    <Anchor x="0" y="0"></Anchor>
+			    <Content w="640" h="689"></Content>
+			    <Childs>
+					<!-- new -->
+					<Node>			
+						<Anchor x="0.5" y="0"></Anchor>
+						<Content w="583" h="589"></Content>
+						<Pos relative="Bottom" x="0" y="-147"></Pos>
+						<Childs>
+
+							<!-- 显示框 -->		
+							<Sprite>
+								<Pos relative="LeftBottom" x="0" y="0"></Pos>
+								<Anchor x="0" y="0"></Anchor>
+								<Frame 	file="Res/UIPlay/PlayerInfo/xinxidiban.png"/>
+							</Sprite>
+
+							<!-- 显示的昵称 -->
+							<LabelTTF id="idName"  fontSize="25" color="fffbf0">
+								<Anchor x="0" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="300" y="446"></Pos>
+							</LabelTTF>
+
+							<!-- 资源 -->
+							<Node id="idMoney" inherit="UIPropItemEx">
+								<Pos relative="LeftBottom" x="300" y="362"></Pos>
+							</Node>	
+
+							<!-- 钻石 -->
+							<Node id="idGold" inherit="UIPropItemEx">
+								<Pos relative="LeftBottom" x="300" y="317"></Pos>
+							</Node>
+
+							<!-- 公会 -->
+							<LabelTTF id="idSociatyName"  fontSize="25" color="539188">
+								<Anchor x="0" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="300" y="273"></Pos>
+							</LabelTTF>
+
+							<!-- 经验 -->
+							<LabelTTF id="idExp" fontSize="25" color="fffbf0">	
+								<Pos relative="LeftBottom" x="245" y="190"></Pos>		
+								<Anchor x="0" y="0.5"></Anchor>				
+							</LabelTTF>
+
+							<!-- 经验条 -->
+							<ProgressTimer id="idExpProgress" progressType="bar" visible="true">
+								<Pos relative="LeftBottom" x="320" y="221"></Pos>
+								<Childs>					
+									<!-- <LabelTTF id="idExpText" fontSize="18" color="FECD93">	
+										<Pos relative="Left" x="0" y="0"></Pos>		
+										<Anchor x="0" y="0.5"></Anchor>				
+									</LabelTTF> -->
+									<!-- <Sprite zOrder="-1">
+										<Pos relative="LeftBottom" x="0" y="0"></Pos>
+										<Anchor x="0" y="0.5"></Anchor>
+										<Frame 	file="Res/UIPlay/PlayerInfo/exp_bar.png"/>
+									</Sprite>  -->
+								</Childs>
+								<MidPoint x="0" y="1"/>
+								<ChangeRate x="1" y="0"/>				
+								<Sprite>
+									<Frame file="Res/UIPlay/PlayerInfo/exp_bar.png"></Frame>
+								</Sprite>				
+							</ProgressTimer>
+
+							<!-- 燃料 -->
+							<LabelTTF id="idEnergy" fontSize="25" text="" color="fffbf0">
+								<Anchor x="1" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="60" y="120"></Pos>
+							</LabelTTF>
+
+							<!-- 燃料条 -->
+							<ProgressTimer id="idEnergyProgress" progressType="bar" visible="true">
+								<Pos relative="LeftBottom" x="320" y="158"></Pos>
+								<Childs>					
+									<!-- <LabelTTF id="idExpText" fontSize="18" color="FECD93">	
+										<Pos relative="Left" x="0" y="0"></Pos>		
+										<Anchor x="0" y="0.5"></Anchor>				
+									</LabelTTF> -->
+									<!-- <Sprite zOrder="-1">
+										<Pos relative="LeftBottom" x="0" y="0"></Pos>
+										<Anchor x="0" y="0.5"></Anchor>
+										<Frame 	file="Res/UIPlay/PlayerInfo/exp_bar.png"/>
+									</Sprite>  -->
+								</Childs>
+								<MidPoint x="0" y="1"/>
+								<ChangeRate x="1" y="0"/>				
+								<Sprite>
+									<Frame file="Res/UIPlay/PlayerInfo/energy_bar.png"></Frame>
+								</Sprite>				
+							</ProgressTimer>
+
+							<!-- 下次燃料回复时间 -->
+							<LabelTTF id="idTimeText" text="00:00" fontSize="25" color="ffffff">
+								<Anchor x="0" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="175" y="127"></Pos>
+							</LabelTTF>
+
+							<!-- 恢复燃料时间 -->
+							<LabelTTF fontSize="20" text="(恢复燃料总时间：              )" color="ffffff">
+								<Anchor x="0" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="240" y="128"></Pos>
+								<Childs>		
+									<LabelTTF id="idAllResText" text="00:00:00" fontSize="20" color="fffbf0">
+										<Anchor x="0" y="0.5"></Anchor>
+										<Pos relative="Left" x="160" y="-1"></Pos>
+									</LabelTTF>
+								</Childs>
+							</LabelTTF>	
+
+							<!-- 等级 -->
+							<LabelBMFont id="idLv" fntFile="Res/UIFont/zhujiemiantili20haowei.fnt" text="1">
+								<Anchor x="0.5" y="0"></Anchor>
+								<Pos relative="LeftBottom" x="150" y="309"></Pos>
+							</LabelBMFont>
+
+							<!-- 头像 -->
+							<Sprite id="idMasterHead">				
+								<Pos relative="LeftBottom" x="149" y="340"></Pos>
+								<Anchor x="0.5" y="0"></Anchor>
+							</Sprite>
+
+							<!-- 系统时间 -->
+							<LabelTTF id="idServerTime" fontSize="25" text="" color="fff5e1" visible="false">
+								<Anchor x="1" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="250" y="147"></Pos>
+							</LabelTTF>	
+							
+							<!-- test -->
+							<Sprite id="idContioner_sec">				
+								<Pos relative="LeftBottom" x="188" y="51"></Pos>
+								<Anchor x="0" y="0"></Anchor>
+							</Sprite>
+
+							<Sprite id="idContioner_min">				
+								<Pos relative="LeftBottom" x="129" y="51"></Pos>
+								<Anchor x="0" y="0"></Anchor>
+							</Sprite>
+
+							<Sprite id="idContioner_hour">				
+								<Pos relative="LeftBottom" x="62" y="51"></Pos>
+								<Anchor x="0" y="0"></Anchor>
+							</Sprite>
+
+							<!-- 时间分隔符 -->
+							<Sprite id="idTimeOperate">				
+								<Pos relative="LeftBottom" x="120" y="50"></Pos>
+								<Frame file="Res/UIPlay/PlayerInfo/time_operate.png"></Frame>
+							</Sprite>	
+
+							<!-- btn 我知道了 -->
+							<Button id="idOk" touchHandler="idOk_OnTouch">				
+								<Pos relative="LeftBottom" x="402" y="28"></Pos>
+								<Anchor x="0" y="0"></Anchor>
+								<PreSize w="153" h="43"></PreSize>
+								<Normal  file="Res/UIPlay/PlayerInfo/btn_ok_normal.png"></Normal>
+								<Active  file="Res/UIPlay/PlayerInfo/btn_ok_disable.png"></Active>
+								<Disable file="Res/UIPlay/PlayerInfo/btn_ok_disable.png"></Disable>	
+							</Button>
+							
+							<!-- btn 更改昵称 -->
+							<Button id="idChangeCamp" touchHandler="idChangeCamp_OnTouch" visible="true">				
+								<Pos relative="LeftBottom" x="400" y="405"></Pos>
+								<PreSize w="114" h="38"></PreSize>
+								<Normal fntFile="Res/UIFont/20haohan.fnt" text="更换昵称" file="Res/UIPlay/btn-2-nor.png"></Normal>
+								<Active  file="Res/UIPlay/btn-2-sel.png"></Active>
+								<Disable file="Res/UIPlay/btn-2-dis.png"></Disable>	
+							</Button>
+
+							<!-- btn 更换头像 -->
+							<Button id="idChangeHead" touchHandler="idChangeHead_OnTouch" visible="true">				
+								<Pos relative="LeftBottom" x="150" y="273"></Pos>
+								<PreSize w="114" h="38"></PreSize>
+								<Normal fntFile="Res/UIFont/20haohan.fnt" text="更换头像" file="Res/UIPlay/btn-2-nor.png"></Normal>
+								<Active  file="Res/UIPlay/btn-2-sel.png"></Active>
+								<Disable file="Res/UIPlay/btn-2-dis.png"></Disable>	
+							</Button>
+
+
+						</Childs>
+					</Node>
+			
+					<Node>			
+						<Anchor x="0.5" y="1"></Anchor>
+						<Content w="88%" h="18%"></Content>
+						<Pos relative="Top" x="-10" y="-23%"></Pos>
+						<Childs>		
+			
+						</Childs>
+					</Node>
+					
+					<Node>			
+						<Anchor x="0.5" y="1"></Anchor>
+						<Content w="88%" h="15%"></Content>
+						<Pos relative="Top" x="-10" y="-43%"></Pos>
+						<Childs>		
+							<Node id="idPriesthood" inherit="UIPropItem" visible="false">
+								<Pos relative="LeftBottom" x="50" y="75%"></Pos>
+							</Node>					
+							<Node id="idExploit" inherit="UIPropItem" visible="false">
+								<Pos relative="LeftBottom" x="50" y="25%"></Pos>
+							</Node>				
+						</Childs>
+					</Node>
+		
+					<Node>			
+						<Anchor x="0.5" y="1"></Anchor>
+						<Content w="88%" h="13%"></Content>
+						<Pos relative="Top" x="-110" y="-123%"></Pos>
+						<Childs>		
+							<!-- <Node id="idEnergy" inherit="UIPropItem">
+								<Pos relative="LeftBottom" x="50" y="70%"></Pos>
+							</Node> -->		
+							<!-- <LabelTTF fontSize="25" text="下次燃料回复：" color="ffd15f">
+								<Anchor x="0" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="78" y="25%"></Pos>
+								<Childs>		
+									<LabelTTF id="idTimeText" text="00:00:00" fontSize="25" color="fffbf0">
+										<Anchor x="0" y="0.5"></Anchor>
+										<Pos relative="Left" x="180" y="-1"></Pos>
+									</LabelTTF>
+								</Childs>
+							</LabelTTF> -->		
+							
+							<!-- <LabelTTF fontSize="25" text="恢复全部燃料：" color="ffd15f">
+								<Anchor x="0" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="78" y="-20%"></Pos>
+								<Childs>		
+									<LabelTTF id="idAllResText" text="00:00:00" fontSize="25" color="fffbf0">
+										<Anchor x="0" y="0.5"></Anchor>
+										<Pos relative="Left" x="180" y="-1"></Pos>
+									</LabelTTF>
+								</Childs>
+							</LabelTTF>	 -->
+							
+
+							<!-- 策划需求去掉 -->
+							<!-- <LabelTTF fontSize="25" text="恢复时间间隔：" color="ffd15f">
+								<Anchor x="0" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="78" y="-65%"></Pos>
+								<Childs>		
+									<LabelTTF id="idIntervalText" text="6分钟" fontSize="25" color="fffbf0">
+										<Anchor x="0" y="0.5"></Anchor>
+										<Pos relative="Left" x="180" y="-1"></Pos>
+									</LabelTTF>
+								</Childs>
+							</LabelTTF> -->	
+							
+							<!-- 策划需求去掉 -->
+							<!-- <LabelTTF fontSize="25" text="已买燃料次数：" color="ffd15f">
+								<Anchor x="0" y="0.5"></Anchor>
+								<Pos relative="LeftBottom" x="78" y="-110%"></Pos>
+								<Childs>		
+									<LabelTTF id="idBuyTimeText" text="" fontSize="25" color="fffbf0">
+										<Anchor x="0" y="0.5"></Anchor>
+										<Pos relative="Left" x="180" y="-1"></Pos>
+									</LabelTTF>
+								</Childs>
+							</LabelTTF>	 -->
+							
+							<!-- 策划需求去掉 -->
+							<!-- <Button id="idBuy" touchHandler="idBuy_OnTouch">				
+								<Pos relative="LeftBottom" x="488" y="-109%"></Pos>
+								<PreSize w="114" h="38"></PreSize>
+								<Normal fntFile="Res/UIFont/20haohan.fnt" text="马上购买" file="Res/UIPlay/btn-2-nor.png"></Normal>
+								<Active  file="Res/UIPlay/btn-2-sel.png"></Active>
+								<Disable file="Res/UIPlay/btn-2-dis.png"></Disable>	
+							</Button> -->
+						</Childs>
+					</Node>			
+						
+					<!-- <LabelTTF id="idServerTime" fontSize="25" text="" color="fff5e1">
+						<Anchor x="1" y="0.5"></Anchor>
+						<Pos relative="LeftTop" x="350" y="-42"></Pos>
+					</LabelTTF>	 -->
+
+					<!-- <Button id="idClose" touchHandler="idBack_OnTouch">				
+						<Pos relative="Bottom" x="0" y="7%"></Pos>
+						<PreSize w="153" h="43"></PreSize>
+						<Normal  file="Res/UIPlay/PlayerInfo/btn_ok_normal.png"></Normal>
+						<Active  file="Res/UIPlay/PlayerInfo/btn_ok_disable.png"></Active>
+						<Disable file="Res/UIPlay/PlayerInfo/btn_ok_disable.png"></Disable>	
+					</Button> -->
+
+			    </Childs>
+			</Layer>
+		</Childs>
+	</Layer>
+</UI>

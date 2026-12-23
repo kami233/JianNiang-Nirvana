@@ -1,0 +1,470 @@
+{
+  "file": "assets/Model/Brocast/UIBrocast.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 1,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 220.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 349.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Scale9Sprite#errorSp",
+      "id": "errorSp",
+      "tag": "Scale9Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -200.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 566.0,
+        "h": 230.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 37.0,
+        "y": 434.0,
+        "w": 566.0,
+        "h": 230.0
+      },
+      "asset": "Res/UIPlay/kb-scale.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Scale9Sprite#errorSp/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -120.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 1000.0,
+        "h": 2480.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -83.0,
+        "y": -576.0,
+        "w": 1000.0,
+        "h": 2480.0
+      },
+      "asset": "Res/UIPlay/screencover.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Scale9Sprite#errorSp/Sprite#errorBg",
+      "id": "errorBg",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 120.0,
+        "y": 260.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 160.0,
+        "h": 184.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 77.0,
+        "y": 312.0,
+        "w": 160.0,
+        "h": 184.0
+      },
+      "asset": "Res/UILogin/systemError.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Scale9Sprite#errorSp/LabelTTF#idBrocastLabel9",
+      "id": "idBrocastLabel9",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 290.0,
+        "y": 130.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 327.0,
+        "y": 534.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Scale9Sprite#errorSp/Button#idClose_Btn",
+      "id": "idClose_Btn",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 292.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 174.0,
+        "h": 68.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 242.0,
+        "y": 580.0,
+        "w": 174.0,
+        "h": 68.0
+      },
+      "asset": "Res/UIPlay/btn-1-nor.png",
+      "visible": "true",
+      "touchHandler": "idClose_OnTouch"
+    },
+    {
+      "path": "UI/Node/Sprite#idBack1",
+      "id": "idBack1",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 596.0,
+        "h": 45.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 22.0,
+        "y": 326.5,
+        "w": 596.0,
+        "h": 45.0
+      },
+      "asset": "Res/UIPlay/brocast.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Sprite#idBack2",
+      "id": "idBack2",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 596.0,
+        "h": 45.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 22.0,
+        "y": 326.5,
+        "w": 596.0,
+        "h": 45.0
+      },
+      "asset": "Res/UIPlay/brocast.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Sprite#idBack3",
+      "id": "idBack3",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 596.0,
+        "h": 45.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 22.0,
+        "y": 326.5,
+        "w": 596.0,
+        "h": 45.0
+      },
+      "asset": "Res/UIPlay/brocast.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Sprite#idBack4",
+      "id": "idBack4",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 596.0,
+        "h": 45.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 22.0,
+        "y": 326.5,
+        "w": 596.0,
+        "h": 45.0
+      },
+      "asset": "Res/UIPlay/brocast.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/LabelTTF#idBrocastLabel1",
+      "id": "idBrocastLabel1",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 349.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/LabelTTF#idBrocastLabel2",
+      "id": "idBrocastLabel2",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 349.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/LabelTTF#idBrocastLabel3",
+      "id": "idBrocastLabel3",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 349.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/LabelTTF#idBrocastLabel4",
+      "id": "idBrocastLabel4",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 349.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 15,
+    "inferred_anchor_count": 4,
+    "unknown_size_count": 7,
+    "visual_node_count": 13,
+    "visual_unknown_size_count": 5,
+    "visual_unknown_size_ratio": 0.384615
+  }
+}

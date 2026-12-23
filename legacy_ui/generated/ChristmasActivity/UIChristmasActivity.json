@@ -1,0 +1,4544 @@
+{
+  "file": "assets/Model/Play/ChristmasActivity/UIChristmasActivity.xml",
+  "encoding": "utf-8-sig",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "runtime_offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "root_coordinate_space"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "root_fixed"
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": true,
+        "reason": "CCLayer_ignoreAnchorPointForPosition"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Sprite#idHandbookBack",
+      "id": "idHandbookBack",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 569.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/BG.jpg",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Sprite#idCTitle",
+      "id": "idCTitle",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -45.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 320.0,
+        "y": 1092.5
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 1092.5
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 45.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 45.5
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/biaoti.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Button#idClose",
+      "id": "idClose",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": -265.0,
+        "y": -40.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 75.0,
+        "h": 77.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 17.5,
+        "y": 1059.5
+      },
+      "cocos_world_anchor": {
+        "x": 55.0,
+        "y": 1098.0
+      },
+      "godot_rect": {
+        "x": 17.5,
+        "y": 1.5,
+        "w": 75.0,
+        "h": 77.0
+      },
+      "godot_anchor": {
+        "x": 55.0,
+        "y": 40.0
+      },
+      "asset": "Res/UIPlay/btn-back.png",
+      "visible": "true",
+      "touchHandler": "idClose_OnTouch",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Sprite#idTreeTX",
+      "id": "idTreeTX",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 569.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Sprite#idTree",
+      "id": "idTree",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -75.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 245.0,
+        "y": 569.0
+      },
+      "cocos_world_anchor": {
+        "x": 245.0,
+        "y": 569.0
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": 569.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 245.0,
+        "y": 569.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/tree.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer",
+      "id": "ChristmasLayer",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": true,
+        "reason": "CCLayer_ignoreAnchorPointForPosition"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_1",
+      "id": "idDeng_1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -75.0,
+        "y": -245.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 245.0,
+        "y": 324.0
+      },
+      "cocos_world_anchor": {
+        "x": 245.0,
+        "y": 324.0
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": 814.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 245.0,
+        "y": 814.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_1/Sprite#idDengTX_1",
+      "id": "idDengTX_1",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 245.0,
+        "y": 324.0
+      },
+      "cocos_world_anchor": {
+        "x": 245.0,
+        "y": 324.0
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": 814.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 245.0,
+        "y": 814.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_2",
+      "id": "idDeng_2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -125.0,
+        "y": -230.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 195.0,
+        "y": 339.0
+      },
+      "cocos_world_anchor": {
+        "x": 195.0,
+        "y": 339.0
+      },
+      "godot_rect": {
+        "x": 195.0,
+        "y": 799.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 195.0,
+        "y": 799.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_2/Sprite#idDengTX_2",
+      "id": "idDengTX_2",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 195.0,
+        "y": 339.0
+      },
+      "cocos_world_anchor": {
+        "x": 195.0,
+        "y": 339.0
+      },
+      "godot_rect": {
+        "x": 195.0,
+        "y": 799.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 195.0,
+        "y": 799.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_3",
+      "id": "idDeng_3",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -167.0,
+        "y": -210.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 153.0,
+        "y": 359.0
+      },
+      "cocos_world_anchor": {
+        "x": 153.0,
+        "y": 359.0
+      },
+      "godot_rect": {
+        "x": 153.0,
+        "y": 779.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 153.0,
+        "y": 779.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_3/Sprite#idDengTX_3",
+      "id": "idDengTX_3",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 153.0,
+        "y": 359.0
+      },
+      "cocos_world_anchor": {
+        "x": 153.0,
+        "y": 359.0
+      },
+      "godot_rect": {
+        "x": 153.0,
+        "y": 779.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 153.0,
+        "y": 779.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_4",
+      "id": "idDeng_4",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 18.0,
+        "y": -203.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 338.0,
+        "y": 366.0
+      },
+      "cocos_world_anchor": {
+        "x": 338.0,
+        "y": 366.0
+      },
+      "godot_rect": {
+        "x": 338.0,
+        "y": 772.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 338.0,
+        "y": 772.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_4/Sprite#idDengTX_4",
+      "id": "idDengTX_4",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 338.0,
+        "y": 366.0
+      },
+      "cocos_world_anchor": {
+        "x": 338.0,
+        "y": 366.0
+      },
+      "godot_rect": {
+        "x": 338.0,
+        "y": 772.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 338.0,
+        "y": 772.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_5",
+      "id": "idDeng_5",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -42.0,
+        "y": -190.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 278.0,
+        "y": 379.0
+      },
+      "cocos_world_anchor": {
+        "x": 278.0,
+        "y": 379.0
+      },
+      "godot_rect": {
+        "x": 278.0,
+        "y": 759.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 278.0,
+        "y": 759.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_5/Sprite#idDengTX_5",
+      "id": "idDengTX_5",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 278.0,
+        "y": 379.0
+      },
+      "cocos_world_anchor": {
+        "x": 278.0,
+        "y": 379.0
+      },
+      "godot_rect": {
+        "x": 278.0,
+        "y": 759.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 278.0,
+        "y": 759.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_6",
+      "id": "idDeng_6",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -95.0,
+        "y": -175.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 225.0,
+        "y": 394.0
+      },
+      "cocos_world_anchor": {
+        "x": 225.0,
+        "y": 394.0
+      },
+      "godot_rect": {
+        "x": 225.0,
+        "y": 744.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 225.0,
+        "y": 744.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_6/Sprite#idDengTX_6",
+      "id": "idDengTX_6",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 225.0,
+        "y": 394.0
+      },
+      "cocos_world_anchor": {
+        "x": 225.0,
+        "y": 394.0
+      },
+      "godot_rect": {
+        "x": 225.0,
+        "y": 744.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 225.0,
+        "y": 744.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_7",
+      "id": "idDeng_7",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -135.0,
+        "y": -158.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 185.0,
+        "y": 411.0
+      },
+      "cocos_world_anchor": {
+        "x": 185.0,
+        "y": 411.0
+      },
+      "godot_rect": {
+        "x": 185.0,
+        "y": 727.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 185.0,
+        "y": 727.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_7/Sprite#idDengTX_7",
+      "id": "idDengTX_7",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 185.0,
+        "y": 411.0
+      },
+      "cocos_world_anchor": {
+        "x": 185.0,
+        "y": 411.0
+      },
+      "godot_rect": {
+        "x": 185.0,
+        "y": 727.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 185.0,
+        "y": 727.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_8",
+      "id": "idDeng_8",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 35.0,
+        "y": -124.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 355.0,
+        "y": 445.0
+      },
+      "cocos_world_anchor": {
+        "x": 355.0,
+        "y": 445.0
+      },
+      "godot_rect": {
+        "x": 355.0,
+        "y": 693.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 355.0,
+        "y": 693.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_8/Sprite#idDengTX_8",
+      "id": "idDengTX_8",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 355.0,
+        "y": 445.0
+      },
+      "cocos_world_anchor": {
+        "x": 355.0,
+        "y": 445.0
+      },
+      "godot_rect": {
+        "x": 355.0,
+        "y": 693.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 355.0,
+        "y": 693.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_9",
+      "id": "idDeng_9",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -108.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 320.0,
+        "y": 461.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 461.0
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 677.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 677.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_9/Sprite#idDengTX_9",
+      "id": "idDengTX_9",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 320.0,
+        "y": 461.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 461.0
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 677.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 677.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_10",
+      "id": "idDeng_10",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -29.0,
+        "y": -98.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 291.0,
+        "y": 471.0
+      },
+      "cocos_world_anchor": {
+        "x": 291.0,
+        "y": 471.0
+      },
+      "godot_rect": {
+        "x": 291.0,
+        "y": 667.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 291.0,
+        "y": 667.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_10/Sprite#idDengTX_10",
+      "id": "idDengTX_10",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 291.0,
+        "y": 471.0
+      },
+      "cocos_world_anchor": {
+        "x": 291.0,
+        "y": 471.0
+      },
+      "godot_rect": {
+        "x": 291.0,
+        "y": 667.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 291.0,
+        "y": 667.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_11",
+      "id": "idDeng_11",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -65.0,
+        "y": -84.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 255.0,
+        "y": 485.0
+      },
+      "cocos_world_anchor": {
+        "x": 255.0,
+        "y": 485.0
+      },
+      "godot_rect": {
+        "x": 255.0,
+        "y": 653.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 255.0,
+        "y": 653.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_11/Sprite#idDengTX_11",
+      "id": "idDengTX_11",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 255.0,
+        "y": 485.0
+      },
+      "cocos_world_anchor": {
+        "x": 255.0,
+        "y": 485.0
+      },
+      "godot_rect": {
+        "x": 255.0,
+        "y": 653.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 255.0,
+        "y": 653.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_12",
+      "id": "idDeng_12",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -94.0,
+        "y": -74.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 226.0,
+        "y": 495.0
+      },
+      "cocos_world_anchor": {
+        "x": 226.0,
+        "y": 495.0
+      },
+      "godot_rect": {
+        "x": 226.0,
+        "y": 643.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 226.0,
+        "y": 643.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_12/Sprite#idDengTX_12",
+      "id": "idDengTX_12",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 226.0,
+        "y": 495.0
+      },
+      "cocos_world_anchor": {
+        "x": 226.0,
+        "y": 495.0
+      },
+      "godot_rect": {
+        "x": 226.0,
+        "y": 643.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 226.0,
+        "y": 643.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_13",
+      "id": "idDeng_13",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -128.0,
+        "y": -55.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 192.0,
+        "y": 514.0
+      },
+      "cocos_world_anchor": {
+        "x": 192.0,
+        "y": 514.0
+      },
+      "godot_rect": {
+        "x": 192.0,
+        "y": 624.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 192.0,
+        "y": 624.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_13/Sprite#idDengTX_13",
+      "id": "idDengTX_13",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 192.0,
+        "y": 514.0
+      },
+      "cocos_world_anchor": {
+        "x": 192.0,
+        "y": 514.0
+      },
+      "godot_rect": {
+        "x": 192.0,
+        "y": 624.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 192.0,
+        "y": 624.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_14",
+      "id": "idDeng_14",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -157.0,
+        "y": -26.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 163.0,
+        "y": 543.0
+      },
+      "cocos_world_anchor": {
+        "x": 163.0,
+        "y": 543.0
+      },
+      "godot_rect": {
+        "x": 163.0,
+        "y": 595.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 163.0,
+        "y": 595.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_14/Sprite#idDengTX_14",
+      "id": "idDengTX_14",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 163.0,
+        "y": 543.0
+      },
+      "cocos_world_anchor": {
+        "x": 163.0,
+        "y": 543.0
+      },
+      "godot_rect": {
+        "x": 163.0,
+        "y": 595.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 163.0,
+        "y": 595.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_15",
+      "id": "idDeng_15",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -40.0,
+        "y": 12.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 280.0,
+        "y": 581.0
+      },
+      "cocos_world_anchor": {
+        "x": 280.0,
+        "y": 581.0
+      },
+      "godot_rect": {
+        "x": 280.0,
+        "y": 557.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 280.0,
+        "y": 557.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_15/Sprite#idDengTX_15",
+      "id": "idDengTX_15",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 280.0,
+        "y": 581.0
+      },
+      "cocos_world_anchor": {
+        "x": 280.0,
+        "y": 581.0
+      },
+      "godot_rect": {
+        "x": 280.0,
+        "y": 557.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 280.0,
+        "y": 557.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_16",
+      "id": "idDeng_16",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -95.0,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 225.0,
+        "y": 616.0
+      },
+      "cocos_world_anchor": {
+        "x": 225.0,
+        "y": 616.0
+      },
+      "godot_rect": {
+        "x": 225.0,
+        "y": 522.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 225.0,
+        "y": 522.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_16/Sprite#idDengTX_16",
+      "id": "idDengTX_16",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 225.0,
+        "y": 616.0
+      },
+      "cocos_world_anchor": {
+        "x": 225.0,
+        "y": 616.0
+      },
+      "godot_rect": {
+        "x": 225.0,
+        "y": 522.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 225.0,
+        "y": 522.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_17",
+      "id": "idDeng_17",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -120.0,
+        "y": 72.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 200.0,
+        "y": 641.0
+      },
+      "cocos_world_anchor": {
+        "x": 200.0,
+        "y": 641.0
+      },
+      "godot_rect": {
+        "x": 200.0,
+        "y": 497.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 200.0,
+        "y": 497.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_17/Sprite#idDengTX_17",
+      "id": "idDengTX_17",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 200.0,
+        "y": 641.0
+      },
+      "cocos_world_anchor": {
+        "x": 200.0,
+        "y": 641.0
+      },
+      "godot_rect": {
+        "x": 200.0,
+        "y": 497.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 200.0,
+        "y": 497.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_18",
+      "id": "idDeng_18",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -20.0,
+        "y": 98.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 300.0,
+        "y": 667.0
+      },
+      "cocos_world_anchor": {
+        "x": 300.0,
+        "y": 667.0
+      },
+      "godot_rect": {
+        "x": 300.0,
+        "y": 471.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 300.0,
+        "y": 471.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_18/Sprite#idDengTX_18",
+      "id": "idDengTX_18",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 300.0,
+        "y": 667.0
+      },
+      "cocos_world_anchor": {
+        "x": 300.0,
+        "y": 667.0
+      },
+      "godot_rect": {
+        "x": 300.0,
+        "y": 471.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 300.0,
+        "y": 471.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_19",
+      "id": "idDeng_19",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -40.0,
+        "y": 110.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 280.0,
+        "y": 679.0
+      },
+      "cocos_world_anchor": {
+        "x": 280.0,
+        "y": 679.0
+      },
+      "godot_rect": {
+        "x": 280.0,
+        "y": 459.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 280.0,
+        "y": 459.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_19/Sprite#idDengTX_19",
+      "id": "idDengTX_19",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 280.0,
+        "y": 679.0
+      },
+      "cocos_world_anchor": {
+        "x": 280.0,
+        "y": 679.0
+      },
+      "godot_rect": {
+        "x": 280.0,
+        "y": 459.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 280.0,
+        "y": 459.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_20",
+      "id": "idDeng_20",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -62.0,
+        "y": 123.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 258.0,
+        "y": 692.0
+      },
+      "cocos_world_anchor": {
+        "x": 258.0,
+        "y": 692.0
+      },
+      "godot_rect": {
+        "x": 258.0,
+        "y": 446.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 258.0,
+        "y": 446.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_20/Sprite#idDengTX_20",
+      "id": "idDengTX_20",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 258.0,
+        "y": 692.0
+      },
+      "cocos_world_anchor": {
+        "x": 258.0,
+        "y": 692.0
+      },
+      "godot_rect": {
+        "x": 258.0,
+        "y": 446.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 258.0,
+        "y": 446.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_21",
+      "id": "idDeng_21",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -102.0,
+        "y": 163.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 218.0,
+        "y": 732.0
+      },
+      "cocos_world_anchor": {
+        "x": 218.0,
+        "y": 732.0
+      },
+      "godot_rect": {
+        "x": 218.0,
+        "y": 406.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 218.0,
+        "y": 406.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/deng_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idDeng_21/Sprite#idDengTX_21",
+      "id": "idDengTX_21",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 218.0,
+        "y": 732.0
+      },
+      "cocos_world_anchor": {
+        "x": 218.0,
+        "y": 732.0
+      },
+      "godot_rect": {
+        "x": 218.0,
+        "y": 406.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 218.0,
+        "y": 406.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idXingXing",
+      "id": "idXingXing",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -80.0,
+        "y": 298.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 240.0,
+        "y": 867.0
+      },
+      "cocos_world_anchor": {
+        "x": 240.0,
+        "y": 867.0
+      },
+      "godot_rect": {
+        "x": 240.0,
+        "y": 271.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 240.0,
+        "y": 271.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/sdxx_02.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idWaZiSprite_1",
+      "id": "idWaZiSprite_1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -220.0,
+        "y": -117.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 100.0,
+        "y": 452.0
+      },
+      "cocos_world_anchor": {
+        "x": 100.0,
+        "y": 452.0
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 686.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 100.0,
+        "y": 686.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/waziB_01.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idWaZiSprite_2",
+      "id": "idWaZiSprite_2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 10.0,
+        "y": -20.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 330.0,
+        "y": 549.0
+      },
+      "cocos_world_anchor": {
+        "x": 330.0,
+        "y": 549.0
+      },
+      "godot_rect": {
+        "x": 330.0,
+        "y": 589.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 330.0,
+        "y": 589.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/waziB_01.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idWaZiSprite_3",
+      "id": "idWaZiSprite_3",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -74.0,
+        "y": 210.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 246.0,
+        "y": 779.0
+      },
+      "cocos_world_anchor": {
+        "x": 246.0,
+        "y": 779.0
+      },
+      "godot_rect": {
+        "x": 246.0,
+        "y": 359.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 246.0,
+        "y": 359.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/waziB_01.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idWaZiTX_1",
+      "id": "idWaZiTX_1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -220.0,
+        "y": -117.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 100.0,
+        "y": 452.0
+      },
+      "cocos_world_anchor": {
+        "x": 100.0,
+        "y": 452.0
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 686.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 100.0,
+        "y": 686.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idWaZiTX_2",
+      "id": "idWaZiTX_2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 10.0,
+        "y": -20.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 330.0,
+        "y": 549.0
+      },
+      "cocos_world_anchor": {
+        "x": 330.0,
+        "y": 549.0
+      },
+      "godot_rect": {
+        "x": 330.0,
+        "y": 589.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 330.0,
+        "y": 589.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idWaZiTX_3",
+      "id": "idWaZiTX_3",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -74.0,
+        "y": 210.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 246.0,
+        "y": 779.0
+      },
+      "cocos_world_anchor": {
+        "x": 246.0,
+        "y": 779.0
+      },
+      "godot_rect": {
+        "x": 246.0,
+        "y": 359.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 246.0,
+        "y": 359.0
+      },
+      "asset": "",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu#WaZi",
+      "id": "WaZi",
+      "tag": "Menu",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 569.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 569.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu#WaZi/MenuItemImage#idWaZi_1",
+      "id": "idWaZi_1",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -220.0,
+        "y": -117.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 101.0,
+        "h": 136.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 100.0,
+        "y": 452.0
+      },
+      "cocos_world_anchor": {
+        "x": 100.0,
+        "y": 452.0
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 550.0,
+        "w": 101.0,
+        "h": 136.0
+      },
+      "godot_anchor": {
+        "x": 100.0,
+        "y": 686.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu#WaZi/MenuItemImage#idWaZi_2",
+      "id": "idWaZi_2",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 10.0,
+        "y": -20.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 101.0,
+        "h": 136.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 330.0,
+        "y": 549.0
+      },
+      "cocos_world_anchor": {
+        "x": 330.0,
+        "y": 549.0
+      },
+      "godot_rect": {
+        "x": 330.0,
+        "y": 453.0,
+        "w": 101.0,
+        "h": 136.0
+      },
+      "godot_anchor": {
+        "x": 330.0,
+        "y": 589.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu#WaZi/MenuItemImage#idWaZi_3",
+      "id": "idWaZi_3",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -74.0,
+        "y": 210.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 101.0,
+        "h": 136.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 246.0,
+        "y": 779.0
+      },
+      "cocos_world_anchor": {
+        "x": 246.0,
+        "y": 779.0
+      },
+      "godot_rect": {
+        "x": 246.0,
+        "y": 223.0,
+        "w": 101.0,
+        "h": 136.0
+      },
+      "godot_anchor": {
+        "x": 246.0,
+        "y": 359.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 300.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 640.0,
+        "y": 869.0
+      },
+      "cocos_world_anchor": {
+        "x": 640.0,
+        "y": 869.0
+      },
+      "godot_rect": {
+        "x": 640.0,
+        "y": 269.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 640.0,
+        "y": 269.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/tubiaokuang.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 170.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 640.0,
+        "y": 739.0
+      },
+      "cocos_world_anchor": {
+        "x": 640.0,
+        "y": 739.0
+      },
+      "godot_rect": {
+        "x": 640.0,
+        "y": 399.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 640.0,
+        "y": 399.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/tubiaokuang.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 40.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 640.0,
+        "y": 609.0
+      },
+      "cocos_world_anchor": {
+        "x": 640.0,
+        "y": 609.0
+      },
+      "godot_rect": {
+        "x": 640.0,
+        "y": 529.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 640.0,
+        "y": 529.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/tubiaokuang.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -90.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 640.0,
+        "y": 479.0
+      },
+      "cocos_world_anchor": {
+        "x": 640.0,
+        "y": 479.0
+      },
+      "godot_rect": {
+        "x": 640.0,
+        "y": 659.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 640.0,
+        "y": 659.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/tubiaokuang.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -220.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 1.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 640.0,
+        "y": 349.0
+      },
+      "cocos_world_anchor": {
+        "x": 640.0,
+        "y": 349.0
+      },
+      "godot_rect": {
+        "x": 640.0,
+        "y": 789.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 640.0,
+        "y": 789.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/tubiaokuang.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idSprite_1",
+      "id": "idSprite_1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -107.0,
+        "y": 300.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 869.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 869.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 269.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 269.0
+      },
+      "asset": "Res/Items/MiniItems/200012.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idSprite_2",
+      "id": "idSprite_2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -107.0,
+        "y": 170.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 739.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 739.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 399.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 399.0
+      },
+      "asset": "Res/Items/MiniItems/200013.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idSprite_3",
+      "id": "idSprite_3",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -107.0,
+        "y": 40.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 609.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 609.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 529.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 529.0
+      },
+      "asset": "Res/Items/MiniItems/200014.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idSprite_4",
+      "id": "idSprite_4",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -107.0,
+        "y": -90.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 479.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 479.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 659.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 659.0
+      },
+      "asset": "Res/Items/MiniItems/200015.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Sprite#idSprite_5",
+      "id": "idSprite_5",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -107.0,
+        "y": -220.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 349.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 349.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 789.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 789.0
+      },
+      "asset": "Res/Items/MiniItems/200016.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 640.0,
+        "y": 569.0
+      },
+      "cocos_world_anchor": {
+        "x": 640.0,
+        "y": 569.0
+      },
+      "godot_rect": {
+        "x": 640.0,
+        "y": 569.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 640.0,
+        "y": 569.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_1",
+      "id": "idItemSprite_1",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -107.0,
+        "y": 300.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 869.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 869.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 174.0,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 269.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_1/LabelTTF#idSpriteText_1",
+      "id": "idSpriteText_1",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 38.0,
+        "y": 34.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 618.5,
+        "y": 950.5
+      },
+      "cocos_world_anchor": {
+        "x": 618.5,
+        "y": 950.5
+      },
+      "godot_rect": {
+        "x": 618.5,
+        "y": 187.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 618.5,
+        "y": 187.5
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_2",
+      "id": "idItemSprite_2",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -107.0,
+        "y": 170.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 739.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 739.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 304.0,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 399.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_2/LabelTTF#idSpriteText_2",
+      "id": "idSpriteText_2",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 38.0,
+        "y": 34.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 618.5,
+        "y": 820.5
+      },
+      "cocos_world_anchor": {
+        "x": 618.5,
+        "y": 820.5
+      },
+      "godot_rect": {
+        "x": 618.5,
+        "y": 317.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 618.5,
+        "y": 317.5
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_3",
+      "id": "idItemSprite_3",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -107.0,
+        "y": 40.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 609.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 609.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 434.0,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 529.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_3/LabelTTF#idSpriteText_3",
+      "id": "idSpriteText_3",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 38.0,
+        "y": 34.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 618.5,
+        "y": 690.5
+      },
+      "cocos_world_anchor": {
+        "x": 618.5,
+        "y": 690.5
+      },
+      "godot_rect": {
+        "x": 618.5,
+        "y": 447.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 618.5,
+        "y": 447.5
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_4",
+      "id": "idItemSprite_4",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -107.0,
+        "y": -90.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 479.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 479.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 564.0,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 659.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_4/LabelTTF#idSpriteText_4",
+      "id": "idSpriteText_4",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 38.0,
+        "y": 34.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 618.5,
+        "y": 560.5
+      },
+      "cocos_world_anchor": {
+        "x": 618.5,
+        "y": 560.5
+      },
+      "godot_rect": {
+        "x": 618.5,
+        "y": 577.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 618.5,
+        "y": 577.5
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_5",
+      "id": "idItemSprite_5",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -107.0,
+        "y": -220.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 95.0,
+        "h": 95.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 533.0,
+        "y": 349.0
+      },
+      "cocos_world_anchor": {
+        "x": 533.0,
+        "y": 349.0
+      },
+      "godot_rect": {
+        "x": 533.0,
+        "y": 694.0,
+        "w": 95.0,
+        "h": 95.0
+      },
+      "godot_anchor": {
+        "x": 533.0,
+        "y": 789.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Menu/MenuItemImage#idItemSprite_5/LabelTTF#idSpriteText_5",
+      "id": "idSpriteText_5",
+      "tag": "LabelTTF",
+      "depth": 5,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 38.0,
+        "y": 34.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 618.5,
+        "y": 430.5
+      },
+      "cocos_world_anchor": {
+        "x": 618.5,
+        "y": 430.5
+      },
+      "godot_rect": {
+        "x": 618.5,
+        "y": 707.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 618.5,
+        "y": 707.5
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Button#idDecorate_1",
+      "id": "idDecorate_1",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -27.0,
+        "y": 300.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 54.0,
+        "h": 98.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 586.0,
+        "y": 820.0
+      },
+      "cocos_world_anchor": {
+        "x": 613.0,
+        "y": 869.0
+      },
+      "godot_rect": {
+        "x": 586.0,
+        "y": 220.0,
+        "w": 54.0,
+        "h": 98.0
+      },
+      "godot_anchor": {
+        "x": 613.0,
+        "y": 269.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/zs_nor.png",
+      "visible": "true",
+      "touchHandler": "idDecorate_OnTouch_1",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Button#idDecorate_2",
+      "id": "idDecorate_2",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -27.0,
+        "y": 170.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 54.0,
+        "h": 98.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 586.0,
+        "y": 690.0
+      },
+      "cocos_world_anchor": {
+        "x": 613.0,
+        "y": 739.0
+      },
+      "godot_rect": {
+        "x": 586.0,
+        "y": 350.0,
+        "w": 54.0,
+        "h": 98.0
+      },
+      "godot_anchor": {
+        "x": 613.0,
+        "y": 399.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/zs_nor.png",
+      "visible": "true",
+      "touchHandler": "idDecorate_OnTouch_2",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Button#idDecorate_3",
+      "id": "idDecorate_3",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -27.0,
+        "y": 40.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 54.0,
+        "h": 98.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 586.0,
+        "y": 560.0
+      },
+      "cocos_world_anchor": {
+        "x": 613.0,
+        "y": 609.0
+      },
+      "godot_rect": {
+        "x": 586.0,
+        "y": 480.0,
+        "w": 54.0,
+        "h": 98.0
+      },
+      "godot_anchor": {
+        "x": 613.0,
+        "y": 529.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/zs_nor.png",
+      "visible": "true",
+      "touchHandler": "idDecorate_OnTouch_3",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Button#idDecorate_4",
+      "id": "idDecorate_4",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -27.0,
+        "y": -90.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 54.0,
+        "h": 98.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 586.0,
+        "y": 430.0
+      },
+      "cocos_world_anchor": {
+        "x": 613.0,
+        "y": 479.0
+      },
+      "godot_rect": {
+        "x": 586.0,
+        "y": 610.0,
+        "w": 54.0,
+        "h": 98.0
+      },
+      "godot_anchor": {
+        "x": 613.0,
+        "y": 659.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/zs_nor.png",
+      "visible": "true",
+      "touchHandler": "idDecorate_OnTouch_4",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Layer#ChristmasLayer/Button#idDecorate_5",
+      "id": "idDecorate_5",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Right",
+      "xml_pos": {
+        "x": -27.0,
+        "y": -220.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 54.0,
+        "h": 98.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 586.0,
+        "y": 300.0
+      },
+      "cocos_world_anchor": {
+        "x": 613.0,
+        "y": 349.0
+      },
+      "godot_rect": {
+        "x": 586.0,
+        "y": 740.0,
+        "w": 54.0,
+        "h": 98.0
+      },
+      "godot_anchor": {
+        "x": 613.0,
+        "y": 789.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/zs_nor.png",
+      "visible": "true",
+      "touchHandler": "idDecorate_OnTouch_5",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 320.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 320.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 1138.0
+      },
+      "asset": "Res/UIPlay/ChristmasActivity/xinxikuang.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Sprite/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -147.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 173.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 173.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 173.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 173.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Sprite/LabelTTF#idLastTime",
+      "id": "idLastTime",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -147.0,
+        "y": -27.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 173.0,
+        "y": -27.0
+      },
+      "cocos_world_anchor": {
+        "x": 173.0,
+        "y": -27.0
+      },
+      "godot_rect": {
+        "x": 173.0,
+        "y": 1165.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 173.0,
+        "y": 1165.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Sprite/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -147.0,
+        "y": -43.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 173.0,
+        "y": -43.0
+      },
+      "cocos_world_anchor": {
+        "x": 173.0,
+        "y": -43.0
+      },
+      "godot_rect": {
+        "x": 173.0,
+        "y": 1181.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 173.0,
+        "y": 1181.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "size_unknown"
+    },
+    {
+      "path": "UI/Layer/Sprite/LabelTTF/Dim",
+      "id": "",
+      "tag": "Dim",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 173.0,
+        "y": -43.0
+      },
+      "cocos_world_anchor": {
+        "x": 173.0,
+        "y": -43.0
+      },
+      "godot_rect": {
+        "x": 173.0,
+        "y": 1181.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 173.0,
+        "y": 1181.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    }
+  ],
+  "meta": {
+    "source_xml": "assets/Model/Play/ChristmasActivity/UIChristmasActivity.xml",
+    "source_lua": "assets/Model/Play/ChristmasActivity/UIChristmasActivity.lua",
+    "kind": "page",
+    "node_count": 92,
+    "inferred_anchor_count": 24,
+    "unknown_size_count": 76,
+    "inherits": [],
+    "timeline_refs": [
+      "Model/Play/Effect/TLShengdan_A_dengliang01",
+      "Model/Play/Effect/TLShengdan_A_dengliang02Ex",
+      "Model/Play/Effect/TLShengdan_A_wazi01",
+      "Model/Play/Effect/TLShengdan_A_wazi02Ex",
+      "Model/Play/Effect/TLShengdan_A_wazi03",
+      "Model/Play/Effect/TLShengdan_A_xingxing01",
+      "Model/Play/Effect/TLShengdan_A_xingxing02Ex",
+      "Model/Play/Effect/TLShengdan_B_jiajingyan01",
+      "Model/Play/Effect/TLShengdan_B_jiajingyan02"
+    ],
+    "lua_mutation_hits": 17,
+    "translation_status": "PASS"
+  }
+}

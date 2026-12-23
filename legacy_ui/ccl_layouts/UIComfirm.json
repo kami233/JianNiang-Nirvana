@@ -1,0 +1,306 @@
+{
+  "source": "Model/Dialog/Comfirm/UIComfirm.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIComfirm",
+      "touchEnabled": "true",
+      "passThrough": "false",
+      "zOrder": "301",
+      "ignoreAnchor": "false"
+    },
+    "props": {
+      "Pos": {
+        "relative": "Center",
+        "x": "0",
+        "y": "0"
+      },
+      "Anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "Content": {
+        "w": "100%",
+        "h": "100%"
+      }
+    },
+    "children": [
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/screencover.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Content": {
+            "w": "537",
+            "h": "400"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/kb-scale.png"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idContent",
+              "fontSize": "25"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "160"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "RichLabel",
+            "attrs": {
+              "id": "idRichContent",
+              "fontSize": "25",
+              "lineSpace": "15",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "160"
+              },
+              "Dim": {
+                "w": "330",
+                "h": "200"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idBottomBack"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-16"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/biaotidikuang.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idTitleLab",
+                  "fntFile": "Res/UIFont/30haohan.fnt",
+                  "text": "提 示"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "-193"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/kb-scale_zs.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idOk",
+              "enabled": "false",
+              "priority": "-1",
+              "touchHandler": "idOk_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Bottom",
+                "x": "-100",
+                "y": "50"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/30haohan.fnt",
+                "text": "确 定",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idCancel",
+              "enabled": "false",
+              "priority": "-1",
+              "visible": "false",
+              "touchHandler": "idCancel_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Bottom",
+                "x": "100",
+                "y": "50"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/30haohan.fnt",
+                "text": "放 弃",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idExtern",
+              "enabled": "false",
+              "priority": "-1",
+              "touchHandler": "idExtern_OnTouch",
+              "visible": "false"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Bottom",
+                "x": "0",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "174",
+                "h": "68"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/30haohan.fnt",
+                "text": "取 消",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idCloseBtn",
+              "enabled": "true",
+              "priority": "-1",
+              "touchHandler": "idCancel_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Bottom",
+                "x": "220",
+                "y": "390"
+              },
+              "PreSize": {
+                "w": "75",
+                "h": "77"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/30haohan.fnt",
+                "text": " ",
+                "file": "Res/UIPlay/btn-closedlg.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-closedlg.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-closedlg.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

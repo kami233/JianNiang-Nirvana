@@ -1,0 +1,455 @@
+{
+  "source": "Model/Play/SociatyManage/UISociatyManage.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyManage",
+      "passThrough": "false",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "83"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-83"
+      }
+    },
+    "children": [
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idName",
+          "text": "",
+          "fontSize": "30",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-58"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idFullWinTitleBack"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/fenjie/fenjieding.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idFullWinTitle",
+              "fntFile": "Res/UIFont/30haohan.fnt",
+              "text": "",
+              "visible": "true"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "9",
+                "y": "-35"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "57",
+                "y": "-40"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idMenuFrame",
+          "zOrder": "1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "-202"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "194"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "Bottom",
+                "x": "0",
+                "y": "30"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/FormMain/FormMain_diao.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "Bottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Menu",
+        "attrs": {
+          "id": "idMenu",
+          "zOrder": "2"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "90",
+            "y": "-140"
+          }
+        },
+        "children": [
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage1",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage1_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "48",
+                "y": "0"
+              },
+              "Scale": {
+                "x": "1",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idPage1Txt",
+                  "fntFile": "Res/UIFont/35haohan.fnt",
+                  "text": "公会"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "5",
+                    "y": "-3"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage2",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage2_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "170",
+                "y": "0"
+              },
+              "Scale": {
+                "x": "1",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idPage2Txt",
+                  "fntFile": "Res/UIFont/35haohan.fnt",
+                  "text": "成员"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "5",
+                    "y": "-3"
+                  },
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idTGUIDE_CARDUPGRADE_4"
+                },
+                "props": {
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage3",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage3_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "291",
+                "y": "0"
+              },
+              "Scale": {
+                "x": "1",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idPage3Txt",
+                  "fntFile": "Res/UIFont/35haohan.fnt",
+                  "text": "活动"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "5",
+                    "y": "-3"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage4",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage4_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "412",
+                "y": "0"
+              },
+              "Scale": {
+                "x": "1",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idPage4Txt",
+                  "fntFile": "Res/UIFont/35haohan.fnt",
+                  "text": "商店"
+                },
+                "props": {
+                  "Scale": {
+                    "x": "1",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "5",
+                    "y": "-3"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idDescView"
+        },
+        "props": {},
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idRank",
+          "touchHandler": "idRank_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "255",
+            "y": "-53"
+          },
+          "PreSize": {
+            "w": "129",
+            "h": "111"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/Sociaty/rank_normal.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/Sociaty/rank_hover.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/Sociaty/rank_normal.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

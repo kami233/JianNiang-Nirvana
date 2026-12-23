@@ -1,0 +1,601 @@
+{
+  "version": "A8R_STAGE6_LIFECYCLE_EVIDENCE",
+  "source_root": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign",
+  "source_files_sha256": {
+    "assets/Model/Play/Master/SCMaster.lua": "41ADCEBF3BD90C563EBFEDB5DC36CEE7115C5E0AA9F298F2231A88459CFD8D0E",
+    "assets/Model/Play/Master/Master.xml": "CD2B1241E199134BF8425212B7F558A2140835A160100C869F3D132DEAF18D29",
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+    "assets/Model/Play/Master/SCItem.lua": "61F956076DB9F92FC979785124BF4F2E24A05C9B8FA5529BC125D615768FC306",
+    "assets/Model/Play/Master/SCChip.lua": "4B6FF12DB7E5C7500008DA094A7652ABE627931C2788B4278993F1E3F41F5121",
+    "assets/Model/Play/Master/SCRecipe.lua": "F2A3B9979C2CCFC009124DB356AB9393E19BE53EBE51B19188AB1875B6A32EC9",
+    "assets/Model/Play/Master/SCFightCounter.lua": "BB02E574B886566FA1F2A63F68BCF208DF3CA03D192DD4C24B1A490499B3DE0D",
+    "assets/Model/Play/Master/SCFightStar.lua": "C4692B96868631AF77A84B33EB499FC62848BEF2350C31F099D8B57BD798DC39",
+    "assets/Model/Play/Master/SCCard.lua": "9B715C0B5664239018EC3B4C582B7DA1FD716F21104DEDA2040D8CF3F73727A2",
+    "assets/Model/Play/Master/SCFabao.lua": "216570FB99A918A962C8E7C0E6E7D2CC8771965BDC0D501DC1A0A41D92DEE3BF",
+    "assets/Model/Play/Master/SCForm.lua": "D3E95DBE3E957496465DA0A1FE4CD70DB046894BDF1FD3EFD211FFB0E1BFADF0",
+    "assets/Model/Play/Master/SCTask.lua": "9B67282DD9AAE62290532A936734E368460F5C0FA493845DA05FEE287DBE4F6F",
+    "assets/Model/Play/Master/SCMail.lua": "DBA2761115BB1C751D7E1968C59A6F546E318DD16DA9CE23CF552793280C0B8D",
+    "assets/Model/Play/Master/SCActive.lua": "0D1439141A7BA280BBAC9CBA7AA09850C3D2C2F8E8B6D88A4E763FE7D1F2951C",
+    "assets/Model/Play/Master/SCBook.lua": "E1D61550A7C5BB468B50A1C10D63AAD1C752DDC1F9B0B77522DCC8E220840A4E",
+    "assets/Model/Play/Master/SCBattle.lua": "D296BA7A979A8385E62050CC63B43EFD69E0C3965D4B56B8E1A843A5904C9CB3"
+  },
+  "master_xml_components": [
+    "SCBaseInfo",
+    "SCItem",
+    "SCFabao",
+    "SCCard",
+    "SCForm",
+    "SCTask",
+    "SCActive",
+    "SCBook",
+    "SCChip",
+    "SCRecipe",
+    "SCFightStar",
+    "SCMail",
+    "SCFightCounter",
+    "SCSelectLimitedBattle",
+    "SCFriend",
+    "SCBattle",
+    "SCRepair",
+    "SCSociatyInfo",
+    "SCIconList",
+    "SCMaster"
+  ],
+  "master_active_onloaded_order": [
+    "SCBaseInfo",
+    "SCItem",
+    "SCChip",
+    "SCRecipe",
+    "SCFightCounter",
+    "SCFightStar",
+    "SCCard",
+    "SCFabao",
+    "SCForm",
+    "SCTask",
+    "SCMail",
+    "SCActive",
+    "SCBook",
+    "SCBattle"
+  ],
+  "master_commented_onloaded": [
+    "SCOffLineItem"
+  ],
+  "master_assignments": [
+    {
+      "component": "SCBaseInfo",
+      "property": "m_info",
+      "expression": "ss.m_packetMyPlayerInfo",
+      "line_within_function": 25
+    },
+    {
+      "component": "SCItem",
+      "property": "m_items",
+      "expression": "items",
+      "line_within_function": 91
+    },
+    {
+      "component": "SCChip",
+      "property": "m_items",
+      "expression": "chips",
+      "line_within_function": 94
+    },
+    {
+      "component": "SCRecipe",
+      "property": "m_recipes",
+      "expression": "ss.m_packetMyPlayerInfo.m_recipe_set.m_recipe_ids",
+      "line_within_function": 97
+    },
+    {
+      "component": "SCFightCounter",
+      "property": "m_counters",
+      "expression": "ss.m_packetMyPlayerInfo.m_fight_counter_set.m_fight_counters",
+      "line_within_function": 110
+    },
+    {
+      "component": "SCFightStar",
+      "property": "m_copy_map_stars",
+      "expression": "ss.m_packetMyPlayerInfo.m_copy_map_stars",
+      "line_within_function": 113
+    },
+    {
+      "component": "SCFightStar",
+      "property": "m_copy_map_rewards_taken_flags",
+      "expression": "ss.m_packetMyPlayerInfo.m_copy_map_rewards_taken_flags",
+      "line_within_function": 114
+    },
+    {
+      "component": "SCFightStar",
+      "property": "m_country_fight_map_stars",
+      "expression": "ss.m_packetMyPlayerInfo.m_country_fight_map_stars",
+      "line_within_function": 118
+    },
+    {
+      "component": "SCFightStar",
+      "property": "m_level2_copy_map_stars",
+      "expression": "ss.m_packetMyPlayerInfo.m_level2_copy_map_stars",
+      "line_within_function": 119
+    },
+    {
+      "component": "SCFightStar",
+      "property": "m_level2_copy_map_rewards_taken_flags",
+      "expression": "ss.m_packetMyPlayerInfo.m_level2_copy_map_rewards_taken_flags",
+      "line_within_function": 120
+    },
+    {
+      "component": "SCCard",
+      "property": "m_cards",
+      "expression": "ss.m_packetMyPlayerInfo.m_card_set.m_cards",
+      "line_within_function": 123
+    },
+    {
+      "component": "SCFabao",
+      "property": "m_fabaos",
+      "expression": "ss.m_packetMyPlayerInfo.m_fabao_set.m_fabaos",
+      "line_within_function": 127
+    },
+    {
+      "component": "SCForm",
+      "property": "m_forms",
+      "expression": "ss.m_packetMyPlayerInfo.m_form_set.m_forms",
+      "line_within_function": 130
+    },
+    {
+      "component": "SCTask",
+      "property": "m_tasks",
+      "expression": "ss.m_packetMyPlayerInfo.m_task_set.m_tasks",
+      "line_within_function": 135
+    },
+    {
+      "component": "SCMail",
+      "property": "m_mails",
+      "expression": "ss.m_packetMyPlayerInfo.m_mail_box.m_mails",
+      "line_within_function": 138
+    },
+    {
+      "component": "SCActive",
+      "property": "m_activities",
+      "expression": "ss.m_packetMyPlayerInfo.m_activity_set.m_activities",
+      "line_within_function": 142
+    },
+    {
+      "component": "SCBook",
+      "property": "m_fabao_book",
+      "expression": "ss.m_packetMyPlayerInfo.m_fabao_book",
+      "line_within_function": 146
+    },
+    {
+      "component": "SCBook",
+      "property": "m_card_book",
+      "expression": "ss.m_packetMyPlayerInfo.m_card_book",
+      "line_within_function": 147
+    },
+    {
+      "component": "SCBook",
+      "property": "m_cardbook_damagestatus",
+      "expression": "ss.m_packetMyPlayerInfo.m_cardbook_damagestatus",
+      "line_within_function": 149
+    },
+    {
+      "component": "SCBook",
+      "property": "m_first_fabao_id",
+      "expression": "ss.m_packetMyPlayerInfo.m_first_fabao_id",
+      "line_within_function": 151
+    },
+    {
+      "component": "SCBook",
+      "property": "m_first_card_id",
+      "expression": "ss.m_packetMyPlayerInfo.m_first_card_id",
+      "line_within_function": 152
+    }
+  ],
+  "lifecycle": [
+    {
+      "order": 1,
+      "name": "SCBaseInfo",
+      "source": "assets/Model/Play/Master/SCBaseInfo.lua",
+      "source_sha256": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+      "onloaded_first_line": 96,
+      "source_section_end_exclusive": 113,
+      "section_sha256_utf8": "5164248CE042C9E9F4623755F9B33CB65CB2D92BE1A7CDA2DDF3D2E6C6AF7F8E",
+      "dispatch_events_in_source_order": [
+        "Event_BaseInfo_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCBaseInfo",
+          "property": "m_info",
+          "expression": "ss.m_packetMyPlayerInfo",
+          "line_within_function": 25
+        }
+      ],
+      "source_verified_hazards": [
+        "external_sdk_payment_analytics",
+        "baseinfo_event_before_other_models"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 2,
+      "name": "SCItem",
+      "source": "assets/Model/Play/Master/SCItem.lua",
+      "source_sha256": "61F956076DB9F92FC979785124BF4F2E24A05C9B8FA5529BC125D615768FC306",
+      "onloaded_first_line": 29,
+      "source_section_end_exclusive": 36,
+      "section_sha256_utf8": "21C3AE6AD21F90351DFA49BECE5816F375E531E8ED9DCC3CE82A34E52726874C",
+      "dispatch_events_in_source_order": [
+        "Event_ItemList_Loaded"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCItem",
+          "property": "m_items",
+          "expression": "items",
+          "line_within_function": 91
+        }
+      ],
+      "source_verified_hazards": [],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 3,
+      "name": "SCChip",
+      "source": "assets/Model/Play/Master/SCChip.lua",
+      "source_sha256": "4B6FF12DB7E5C7500008DA094A7652ABE627931C2788B4278993F1E3F41F5121",
+      "onloaded_first_line": 30,
+      "source_section_end_exclusive": 43,
+      "section_sha256_utf8": "A435E562BB6D9DACB2BE203F40E040A7F535AF0FCE8233C0E952655FF12ABF8D",
+      "dispatch_events_in_source_order": [
+        "Event_ChipList_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCChip",
+          "property": "m_items",
+          "expression": "chips",
+          "line_within_function": 94
+        }
+      ],
+      "source_verified_hazards": [
+        "derives_soul_combination_entries",
+        "mutates_chip_index"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 4,
+      "name": "SCRecipe",
+      "source": "assets/Model/Play/Master/SCRecipe.lua",
+      "source_sha256": "F2A3B9979C2CCFC009124DB356AB9393E19BE53EBE51B19188AB1875B6A32EC9",
+      "onloaded_first_line": 20,
+      "source_section_end_exclusive": 24,
+      "section_sha256_utf8": "617235FFFCC836D174DBBB81A36AD285E0A78D7D5ADCB4F1E4D886BFBA57DC91",
+      "dispatch_events_in_source_order": [
+        "Event_RecipeList_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCRecipe",
+          "property": "m_recipes",
+          "expression": "ss.m_packetMyPlayerInfo.m_recipe_set.m_recipe_ids",
+          "line_within_function": 97
+        }
+      ],
+      "source_verified_hazards": [],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 5,
+      "name": "SCFightCounter",
+      "source": "assets/Model/Play/Master/SCFightCounter.lua",
+      "source_sha256": "BB02E574B886566FA1F2A63F68BCF208DF3CA03D192DD4C24B1A490499B3DE0D",
+      "onloaded_first_line": 28,
+      "source_section_end_exclusive": 52,
+      "section_sha256_utf8": "EDF1951696786765554D256E5EBF05EB34CBA8195B4B79E97ECCCB1DBBCFE94A",
+      "dispatch_events_in_source_order": [
+        "Event_FightCounter_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCFightCounter",
+          "property": "m_counters",
+          "expression": "ss.m_packetMyPlayerInfo.m_fight_counter_set.m_fight_counters",
+          "line_within_function": 110
+        }
+      ],
+      "source_verified_hazards": [
+        "destructive_array_to_scene_index_transform"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 6,
+      "name": "SCFightStar",
+      "source": "assets/Model/Play/Master/SCFightStar.lua",
+      "source_sha256": "C4692B96868631AF77A84B33EB499FC62848BEF2350C31F099D8B57BD798DC39",
+      "onloaded_first_line": 16,
+      "source_section_end_exclusive": 110,
+      "section_sha256_utf8": "54084FD1FCF1F62A3D5590B061E067BC9C12AF3C8FBB12A4BEBDCD0DADC1F034",
+      "dispatch_events_in_source_order": [
+        "Event_FightStar_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCFightStar",
+          "property": "m_copy_map_stars",
+          "expression": "ss.m_packetMyPlayerInfo.m_copy_map_stars",
+          "line_within_function": 113
+        },
+        {
+          "component": "SCFightStar",
+          "property": "m_copy_map_rewards_taken_flags",
+          "expression": "ss.m_packetMyPlayerInfo.m_copy_map_rewards_taken_flags",
+          "line_within_function": 114
+        },
+        {
+          "component": "SCFightStar",
+          "property": "m_country_fight_map_stars",
+          "expression": "ss.m_packetMyPlayerInfo.m_country_fight_map_stars",
+          "line_within_function": 118
+        },
+        {
+          "component": "SCFightStar",
+          "property": "m_level2_copy_map_stars",
+          "expression": "ss.m_packetMyPlayerInfo.m_level2_copy_map_stars",
+          "line_within_function": 119
+        },
+        {
+          "component": "SCFightStar",
+          "property": "m_level2_copy_map_rewards_taken_flags",
+          "expression": "ss.m_packetMyPlayerInfo.m_level2_copy_map_rewards_taken_flags",
+          "line_within_function": 120
+        }
+      ],
+      "source_verified_hazards": [
+        "unpacks_bitfields",
+        "reshapes_star_and_reward_tables",
+        "depends_on_scene_config"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 7,
+      "name": "SCCard",
+      "source": "assets/Model/Play/Master/SCCard.lua",
+      "source_sha256": "9B715C0B5664239018EC3B4C582B7DA1FD716F21104DEDA2040D8CF3F73727A2",
+      "onloaded_first_line": 57,
+      "source_section_end_exclusive": 64,
+      "section_sha256_utf8": "81F28789BC6AD710353F3A8416DF70291778427E278620913D2012692ED59DE1",
+      "dispatch_events_in_source_order": [
+        "Event_CardList_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCCard",
+          "property": "m_cards",
+          "expression": "ss.m_packetMyPlayerInfo.m_card_set.m_cards",
+          "line_within_function": 123
+        }
+      ],
+      "source_verified_hazards": [
+        "normalizes_card_instances_via_FillInfo"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 8,
+      "name": "SCFabao",
+      "source": "assets/Model/Play/Master/SCFabao.lua",
+      "source_sha256": "216570FB99A918A962C8E7C0E6E7D2CC8771965BDC0D501DC1A0A41D92DEE3BF",
+      "onloaded_first_line": 47,
+      "source_section_end_exclusive": 54,
+      "section_sha256_utf8": "A2CBBF7D38B46EE1A6B47AD05B3484FD29B86079C7A4B0F78273367B5F807595",
+      "dispatch_events_in_source_order": [
+        "Event_FabaoList_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCFabao",
+          "property": "m_fabaos",
+          "expression": "ss.m_packetMyPlayerInfo.m_fabao_set.m_fabaos",
+          "line_within_function": 127
+        }
+      ],
+      "source_verified_hazards": [
+        "normalizes_fabao_instances_via_FillInfo"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 9,
+      "name": "SCForm",
+      "source": "assets/Model/Play/Master/SCForm.lua",
+      "source_sha256": "D3E95DBE3E957496465DA0A1FE4CD70DB046894BDF1FD3EFD211FFB0E1BFADF0",
+      "onloaded_first_line": 67,
+      "source_section_end_exclusive": 106,
+      "section_sha256_utf8": "A6C82AD25CAE6E38DA6A70DE8C63F70B234358839007FB63303F62F7D228C142",
+      "dispatch_events_in_source_order": [
+        "Event_Form_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCForm",
+          "property": "m_forms",
+          "expression": "ss.m_packetMyPlayerInfo.m_form_set.m_forms",
+          "line_within_function": 130
+        }
+      ],
+      "source_verified_hazards": [
+        "destructive_form_array_to_position_map",
+        "depends_on_cards_for_form_consumption"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 10,
+      "name": "SCTask",
+      "source": "assets/Model/Play/Master/SCTask.lua",
+      "source_sha256": "9B67282DD9AAE62290532A936734E368460F5C0FA493845DA05FEE287DBE4F6F",
+      "onloaded_first_line": 48,
+      "source_section_end_exclusive": 54,
+      "section_sha256_utf8": "78748C5A9E9ABFE6012132046D6DCB0E5205D99A6B8343AE1B168CFF5FD068C1",
+      "dispatch_events_in_source_order": [
+        "Event_TaskList_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCTask",
+          "property": "m_tasks",
+          "expression": "ss.m_packetMyPlayerInfo.m_task_set.m_tasks",
+          "line_within_function": 135
+        }
+      ],
+      "source_verified_hazards": [
+        "starts_coroutine_FirstShowTip"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 11,
+      "name": "SCMail",
+      "source": "assets/Model/Play/Master/SCMail.lua",
+      "source_sha256": "DBA2761115BB1C751D7E1968C59A6F546E318DD16DA9CE23CF552793280C0B8D",
+      "onloaded_first_line": 34,
+      "source_section_end_exclusive": 52,
+      "section_sha256_utf8": "0BB38EB0CA6DE6A1C0055E3C453EE681E8F994EA3FE9FD2D160A833BD3DE32A4",
+      "dispatch_events_in_source_order": [
+        "Event_MailList_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCMail",
+          "property": "m_mails",
+          "expression": "ss.m_packetMyPlayerInfo.m_mail_box.m_mails",
+          "line_within_function": 138
+        }
+      ],
+      "source_verified_hazards": [
+        "rewrites_mail_sender_and_content_in_place"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 12,
+      "name": "SCActive",
+      "source": "assets/Model/Play/Master/SCActive.lua",
+      "source_sha256": "0D1439141A7BA280BBAC9CBA7AA09850C3D2C2F8E8B6D88A4E763FE7D1F2951C",
+      "onloaded_first_line": 58,
+      "source_section_end_exclusive": 62,
+      "section_sha256_utf8": "A3FE00811DF2166747A3461FA900AF1D425402C286306E8F12A2848AA5B69FF4",
+      "dispatch_events_in_source_order": [
+        "Event_ActiveList_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCActive",
+          "property": "m_activities",
+          "expression": "ss.m_packetMyPlayerInfo.m_activity_set.m_activities",
+          "line_within_function": 142
+        }
+      ],
+      "source_verified_hazards": [
+        "invokes_ParseActiveData"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 13,
+      "name": "SCBook",
+      "source": "assets/Model/Play/Master/SCBook.lua",
+      "source_sha256": "E1D61550A7C5BB468B50A1C10D63AAD1C752DDC1F9B0B77522DCC8E220840A4E",
+      "onloaded_first_line": 31,
+      "source_section_end_exclusive": 67,
+      "section_sha256_utf8": "8A962B5C87B03596C50CEEBF72958F091B6D0FAF6CF32612145FF7A875FDAE89",
+      "dispatch_events_in_source_order": [
+        "Event_FabaoBook_Changed",
+        "Event_CardBook_Changed"
+      ],
+      "master_component_assignments": [
+        {
+          "component": "SCBook",
+          "property": "m_fabao_book",
+          "expression": "ss.m_packetMyPlayerInfo.m_fabao_book",
+          "line_within_function": 146
+        },
+        {
+          "component": "SCBook",
+          "property": "m_card_book",
+          "expression": "ss.m_packetMyPlayerInfo.m_card_book",
+          "line_within_function": 147
+        },
+        {
+          "component": "SCBook",
+          "property": "m_cardbook_damagestatus",
+          "expression": "ss.m_packetMyPlayerInfo.m_cardbook_damagestatus",
+          "line_within_function": 149
+        },
+        {
+          "component": "SCBook",
+          "property": "m_first_fabao_id",
+          "expression": "ss.m_packetMyPlayerInfo.m_first_fabao_id",
+          "line_within_function": 151
+        },
+        {
+          "component": "SCBook",
+          "property": "m_first_card_id",
+          "expression": "ss.m_packetMyPlayerInfo.m_first_card_id",
+          "line_within_function": 152
+        }
+      ],
+      "source_verified_hazards": [
+        "unpacks_bitfields",
+        "expands_book_tables_in_place"
+      ],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    },
+    {
+      "order": 14,
+      "name": "SCBattle",
+      "source": "assets/Model/Play/Master/SCBattle.lua",
+      "source_sha256": "D296BA7A979A8385E62050CC63B43EFD69E0C3965D4B56B8E1A843A5904C9CB3",
+      "onloaded_first_line": 64,
+      "source_section_end_exclusive": 68,
+      "section_sha256_utf8": "7471C99A32132FECF9F6A59AC7E1138C4FA3F6846C3824B64DBF35BFA646D817",
+      "dispatch_events_in_source_order": [
+        "Event_Battle_Changed"
+      ],
+      "master_component_assignments": [],
+      "source_verified_hazards": [],
+      "port_implemented": false,
+      "activation_allowed": false,
+      "blocker": "ORIGINAL_ONLOADED_GODOT_PORT_NOT_INSTALLED"
+    }
+  ],
+  "all_activation_blocked": true,
+  "self_description": "Executable static lifecycle readiness ledger. It does not call any original OnLoaded or initialize an actual player."
+}

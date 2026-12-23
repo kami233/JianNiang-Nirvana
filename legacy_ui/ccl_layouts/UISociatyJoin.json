@@ -1,0 +1,603 @@
+{
+  "source": "Model/Play/SociatyJoin/UISociatyJoin.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyJoin",
+      "passThrough": "false",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "0"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-316"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idNode_searchSociaty",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "-696"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "23",
+                "y": "658"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/inputbox.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "EditBox",
+            "attrs": {
+              "id": "idSocietNameEdit",
+              "placeHolder": "输入公会名称",
+              "fontName": "Arial",
+              "fontSize": "25",
+              "returnType": "1",
+              "maxLen": "8"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "52",
+                "y": "670"
+              },
+              "PreSize": {
+                "w": "420",
+                "h": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "EditSize",
+                "attrs": {
+                  "w": "420",
+                  "h": "30"
+                },
+                "props": {},
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBtnFind",
+              "touchHandler": "idBtnFind_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "460",
+                "y": "670"
+              },
+              "PreSize": {
+                "w": "160",
+                "h": "64"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "查找公会",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "查找公会",
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "查找公会",
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idNode_tableView",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "55"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "LuaTableView",
+            "attrs": {
+              "id": "idJoinView",
+              "direction": "1",
+              "cellTemplate": "UISociatyJoinItem",
+              "updateHandler": "SociatyJoinItem_Update",
+              "cellTouchHandler": "IconItem_Touch",
+              "highlightHandler": "Item_HighLight",
+              "scrollHandler": "ItemScroll",
+              "bounces": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "ViewSize": {
+                "w": "640",
+                "h": "85%"
+              },
+              "CellSize": {
+                "w": "640",
+                "h": "150"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBtnChange",
+              "touchHandler": "idBtnChange_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "240",
+                "y": "-55"
+              },
+              "PreSize": {
+                "w": "160",
+                "h": "64"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "换一批",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "换一批",
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "换一批",
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idApplyFor_node",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "55"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/bar1.png"
+              },
+              "Content": {
+                "w": "623",
+                "h": "145"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "10",
+                "y": "-255"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idSociatyName",
+                  "text": "公会名字",
+                  "fontSize": "25",
+                  "color": "FFFFFF"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "160",
+                    "y": "95"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "text": "公会人数：",
+                  "fontSize": "25",
+                  "color": "FFFFFF"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "160",
+                    "y": "55"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idSociatyNum",
+                  "text": "50人",
+                  "fontSize": "25",
+                  "color": "FFFFFF"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "300",
+                    "y": "55"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Node",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Content": {
+                    "w": "640",
+                    "h": "100%"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idMainIconBg"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "32",
+                        "y": "20"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/110x110card.png"
+                      },
+                      "Scale": {
+                        "x": "1",
+                        "y": "1"
+                      },
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idMainIconWhite"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "32",
+                        "y": "20"
+                      },
+                      "Frame": {
+                        "file": "Res/UIIcon/iconKuang/prop-white.png"
+                      },
+                      "Scale": {
+                        "x": "1",
+                        "y": "1"
+                      },
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idMainIconSelect"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "37",
+                        "y": "25"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/Sociaty/icon1.png"
+                      },
+                      "Scale": {
+                        "x": "1",
+                        "y": "1"
+                      },
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "text": "需要提督等级：",
+                  "fontSize": "25",
+                  "color": "FFFFFF"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "160",
+                    "y": "20"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idSociatyNeedLevel",
+                  "text": "40",
+                  "fontSize": "25",
+                  "color": "FFFFFF"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "340",
+                    "y": "20"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idBtnApplyFor",
+                  "touchHandler": "idBtnApplyFor_OnTouch",
+                  "visible": "true"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "420",
+                    "y": "20"
+                  },
+                  "PreSize": {
+                    "w": "160",
+                    "h": "64"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Normal": {
+                    "fntFile": "Res/UIFont/25haohan.fnt",
+                    "text": "申请加入",
+                    "file": "Res/UIPlay/btn-1-nor.png"
+                  },
+                  "Active": {
+                    "fntFile": "Res/UIFont/25haohan.fnt",
+                    "text": "申请加入",
+                    "file": "Res/UIPlay/btn-1-sel.png"
+                  },
+                  "Disable": {
+                    "fntFile": "Res/UIFont/25haohan.fnt",
+                    "text": "已申请",
+                    "file": "Res/UIPlay/btn-1-dis.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idBtnApplyForExtra",
+                  "touchHandler": "idBtnApplyForExtra_OnTouch",
+                  "visible": "false"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "420",
+                    "y": "20"
+                  },
+                  "PreSize": {
+                    "w": "160",
+                    "h": "64"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Normal": {
+                    "fntFile": "Res/UIFont/25haohan.fnt",
+                    "text": "已申请",
+                    "file": "Res/UIPlay/btn-1-dis.png"
+                  },
+                  "Active": {
+                    "fntFile": "Res/UIFont/25haohan.fnt",
+                    "text": "已申请",
+                    "file": "Res/UIPlay/btn-1-dis.png"
+                  },
+                  "Disable": {
+                    "fntFile": "Res/UIFont/25haohan.fnt",
+                    "text": "已申请",
+                    "file": "Res/UIPlay/btn-1-dis.png"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBtnFindOther",
+              "touchHandler": "idBtnFindOther_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "240",
+                "y": "-55"
+              },
+              "PreSize": {
+                "w": "160",
+                "h": "64"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "查找其他",
+                "file": "Res/UIPlay/btn-1-nor.png"
+              },
+              "Active": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "查找其他",
+                "file": "Res/UIPlay/btn-1-sel.png"
+              },
+              "Disable": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "查找其他",
+                "file": "Res/UIPlay/btn-1-dis.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

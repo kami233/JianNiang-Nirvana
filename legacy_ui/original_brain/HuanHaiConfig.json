@@ -1,0 +1,103 @@
+{
+  "open_level": 15,
+  "tabs": [
+    {
+      "id": 1,
+      "name": "蓝海试炼",
+      "fight_type": "expfb",
+      "begin_scene": 2503,
+      "desc": "#ffc600敌人免疫普通攻击！#e7fffc击败敌人，获取大量补给舰。",
+      "help": "\n<T s=\"25\" c=\"FFFBF0\" >\n\t1. 每周二、四、六、日开启，分为普通、高级、神级副本，每个副本固定次数3次；\n\t2. 可获得大量补给舰。\n</T>",
+      "scenes": [
+        {
+          "scene_id": 2503,
+          "day": "1,3,5,7",
+          "group_name": "蓝海试炼",
+          "name": "普通",
+          "times": 3,
+          "money": 200,
+          "exp": 20,
+          "energy": 5,
+          "level_req": 15,
+          "head_idx": 1,
+          "drops": "117101001"
+        },
+        {
+          "scene_id": 2504,
+          "day": "1,3,5,7",
+          "group_name": "蓝海试炼",
+          "name": "高级",
+          "times": 3,
+          "money": 400,
+          "exp": 40,
+          "energy": 10,
+          "level_req": 30,
+          "head_idx": 2,
+          "drops": "127101001,137101001"
+        },
+        {
+          "scene_id": 2505,
+          "day": "1,3,5,7",
+          "group_name": "蓝海试炼",
+          "name": "神级",
+          "times": 3,
+          "money": 600,
+          "exp": 60,
+          "energy": 15,
+          "level_req": 45,
+          "head_idx": 3,
+          "drops": "137101001,147101001"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "资源争夺",
+      "fight_type": "goldfb",
+      "begin_scene": 2500,
+      "desc": "#ffc600敌人免疫装备攻击！#e7fffc击败敌人，获取大量资源",
+      "help": "\n<T s=\"25\" c=\"FFFBF0\" >\n\t1. 全天开放，分为普通、高级、神级副本，每个副本固定次数3次；\n\t2. 可获得大量资源。\n</T>",
+      "scenes": [
+        {
+          "scene_id": 2500,
+          "day": "2,4,6,7",
+          "group_name": "资源争夺",
+          "name": "普通",
+          "times": 3,
+          "money": 28888,
+          "exp": 20,
+          "energy": 5,
+          "level_req": 15,
+          "head_idx": 1,
+          "drops": ""
+        },
+        {
+          "scene_id": 2501,
+          "day": "2,4,6,7",
+          "group_name": "资源争夺",
+          "name": "高级",
+          "times": 3,
+          "money": 98888,
+          "exp": 40,
+          "energy": 10,
+          "level_req": 30,
+          "head_idx": 2,
+          "drops": ""
+        },
+        {
+          "scene_id": 2502,
+          "day": "2,4,6,7",
+          "group_name": "资源争夺",
+          "name": "神级",
+          "times": 3,
+          "money": 198888,
+          "exp": 60,
+          "energy": 15,
+          "level_req": 45,
+          "head_idx": 3,
+          "drops": ""
+        }
+      ]
+    }
+  ]
+}

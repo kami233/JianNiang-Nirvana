@@ -1,0 +1,516 @@
+{
+  "file": "assets/Model/Play/GuildActivity/UIGuildActivity.xml",
+  "encoding": "utf-8-sig",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "runtime_offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "root_coordinate_space"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "root_fixed"
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 53.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": true,
+        "reason": "CCLayer_ignoreAnchorPointForPosition"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 888.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 53.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 53.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 197.0,
+        "w": 640.0,
+        "h": 888.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1085.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView",
+      "id": "idDescView",
+      "tag": "ScrollView",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 814.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 53.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 53.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 271.0,
+        "w": 640.0,
+        "h": 814.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1085.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 65.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": true,
+        "reason": "CCLayer_ignoreAnchorPointForPosition"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 740.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 118.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 118.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 280.0,
+        "w": 640.0,
+        "h": 740.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1020.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Sprite#idWorshipGod",
+      "id": "idWorshipGod",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -104.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 18.5,
+        "y": 649.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 753.5
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 280.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 384.5
+      },
+      "asset": "Res/UIPlay/GuildWorship/guild-god.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Button",
+      "id": "",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -104.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 18.5,
+        "y": 649.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 753.5
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 280.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 384.5
+      },
+      "asset": "Res/UIPlay/1px.png",
+      "visible": "true",
+      "touchHandler": "idWorshipGod_OnTouch",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Sprite#idTeamCopy",
+      "id": "idTeamCopy",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -315.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 18.5,
+        "y": 438.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 542.5
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 491.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 595.5
+      },
+      "asset": "Res/UIPlay/GuildWorship/guild-team.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Button",
+      "id": "",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -315.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 18.5,
+        "y": 438.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 542.5
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 491.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 595.5
+      },
+      "asset": "Res/UIPlay/1px.png",
+      "visible": "true",
+      "touchHandler": "idTeamCopy_OnTouch",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Sprite#idGuildWars",
+      "id": "idGuildWars",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -526.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 18.5,
+        "y": 227.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 331.5
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 702.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 806.5
+      },
+      "asset": "Res/UIPlay/GuildWorship/guild-war.png",
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Button",
+      "id": "",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -526.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "cocos_world_bottom_left": {
+        "x": 18.5,
+        "y": 227.0
+      },
+      "cocos_world_anchor": {
+        "x": 320.0,
+        "y": 331.5
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 702.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "godot_anchor": {
+        "x": 320.0,
+        "y": 806.5
+      },
+      "asset": "Res/UIPlay/1px.png",
+      "visible": "true",
+      "touchHandler": "idGuildWars_OnTouch",
+      "confidence": "source_exact"
+    }
+  ],
+  "meta": {
+    "source_xml": "assets/Model/Play/GuildActivity/UIGuildActivity.xml",
+    "source_lua": "assets/Model/Play/GuildActivity/UIGuildActivity.lua",
+    "kind": "page",
+    "node_count": 10,
+    "inferred_anchor_count": 3,
+    "unknown_size_count": 1,
+    "inherits": [],
+    "timeline_refs": [],
+    "lua_mutation_hits": 0,
+    "translation_status": "PASS"
+  }
+}

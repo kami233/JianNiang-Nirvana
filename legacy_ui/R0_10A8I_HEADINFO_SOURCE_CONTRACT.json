@@ -1,0 +1,143 @@
+{
+  "version": "R0.10A8I.source-exact.v1",
+  "source": "Model/Play/HeadInfo/UIHeadInfo.xml",
+  "label_contracts": {
+    "idEnergyProgressText": {
+      "tag": "LabelTTF",
+      "raw_pos": {
+        "relative": "LeftTop",
+        "x": "175",
+        "y": "-123"
+      },
+      "raw_anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "source_font_size": "24",
+      "font_size": 24,
+      "source_text": "110000",
+      "font_resource": "",
+      "position_status": "SOURCE_EXACT",
+      "screen_x": 175.0,
+      "baseline_y": 123.0,
+      "max_width": 220
+    },
+    "idVipLevel": {
+      "tag": "LabelBMFont",
+      "raw_pos": {
+        "relative": "Top",
+        "x": "-28",
+        "y": "-73"
+      },
+      "raw_anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "source_font_size": "",
+      "font_size": 25,
+      "source_text": "1",
+      "font_resource": "UIFont/25fangzhengchaohei.fnt",
+      "position_status": "SOURCE_EXACT",
+      "screen_x": 292.0,
+      "baseline_y": 73.0,
+      "max_width": 220
+    },
+    "idGold": {
+      "tag": "LabelTTF",
+      "raw_pos": {
+        "relative": "LeftTop",
+        "x": "433",
+        "y": "-72"
+      },
+      "raw_anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "source_font_size": "24",
+      "font_size": 24,
+      "source_text": "",
+      "font_resource": "",
+      "position_status": "SOURCE_EXACT",
+      "screen_x": 433.0,
+      "baseline_y": 72.0,
+      "max_width": 220
+    },
+    "idMoney": {
+      "tag": "LabelTTF",
+      "raw_pos": {
+        "relative": "LeftTop",
+        "x": "417",
+        "y": "-123"
+      },
+      "raw_anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "source_font_size": "24",
+      "font_size": 24,
+      "source_text": "",
+      "font_resource": "",
+      "position_status": "SOURCE_EXACT",
+      "screen_x": 417.0,
+      "baseline_y": 123.0,
+      "max_width": 220
+    },
+    "idLevel": {
+      "tag": "LabelBMFont",
+      "raw_pos": {
+        "relative": "LeftBottom",
+        "x": "53",
+        "y": "3x"
+      },
+      "raw_anchor": {
+        "x": "0.5",
+        "y": "0"
+      },
+      "source_font_size": "",
+      "font_size": 0,
+      "source_text": "1",
+      "font_resource": "UIFont/zhujiemiantili20haowei.fnt",
+      "position_status": "INVALID_SOURCE_POSITION",
+      "screen_x": null,
+      "baseline_y": null,
+      "max_width": 220
+    },
+    "idName": {
+      "tag": "LabelTTF",
+      "raw_pos": {
+        "relative": "LeftTop",
+        "x": "120",
+        "y": "-71"
+      },
+      "raw_anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "source_font_size": "24",
+      "font_size": 24,
+      "source_text": "",
+      "font_resource": "",
+      "position_status": "SOURCE_EXACT",
+      "screen_x": 120.0,
+      "baseline_y": 71.0,
+      "max_width": 220
+    }
+  },
+  "source_gm_mapping": {
+    "idGold": "dev_resources.diamonds → GBaseInfo:GetGold",
+    "idMoney": "dev_resources.money → GBaseInfo:GetMoney",
+    "idEnergyProgressText": "dev_resources.fuel → GBaseInfo:GetEnergy / 100",
+    "idName": "player.master_name → GBaseInfo:GetMasterName",
+    "idVipLevel": "player.vip_level → GBaseInfo:GetVipLevel",
+    "idLevel": "player.level → GBaseInfo:GetLevel (BLOCKED: source XML coordinate 3x)"
+  },
+  "unimplemented_original_rules": [
+    "GIconList avatar index",
+    "Levels.GetMasterLevelExp experience formula",
+    "GBaseInfo Event_BaseInfo_Changed",
+    "GetEnergyRestoreLeft timer",
+    "HeadInfo buying actions",
+    "PlayerInfo animation inheritance"
+  ],
+  "source_position_anomaly": "UIHeadInfo.xml idLevel Pos y=\"3x\"; no guessing/replacement."
+}

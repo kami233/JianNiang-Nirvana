@@ -1,0 +1,437 @@
+{
+  "source": "Model/Play/SociatyHitAllServerRank/UISociatyHitAllServerRankCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UISociatyHitAllServerRankCell"
+    },
+    "props": {
+      "Content": {
+        "w": "640",
+        "h": "130"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idBack",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Scale": {
+            "x": "1",
+            "y": "1"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/SociatyFB/cellBG.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "fontSize": "25",
+          "color": "ffe28a",
+          "text": "来自公会："
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "-148",
+            "y": "-1.1000000000000014"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "fontSize": "25",
+          "color": "ffe28a",
+          "text": "单次伤害："
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "-148",
+            "y": "-35.1"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "fontSize": "25",
+          "color": "ffffff",
+          "text": "玩家名称好多个字",
+          "id": "idName"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "-146",
+            "y": "32.1"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "fontSize": "25",
+          "color": "ffffff",
+          "text": "公会名称好多个字",
+          "id": "idSociatyName"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "-35.60000000000002",
+            "y": "-1.1000000000000014"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "fontSize": "25",
+          "color": "ffffff",
+          "text": "999999999",
+          "id": "idHitNum"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "-37",
+            "y": "-34.9"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "MenuItem",
+        "attrs": {
+          "bind": "UISimpleItemBase",
+          "tapHandler": "UISimpleItemBase_OnTap",
+          "id": "idItem"
+        },
+        "props": {
+          "Content": {
+            "w": "110",
+            "h": "110"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "-203.64999999999998",
+            "y": "-1.3500000000000014"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idBack",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/110x110card.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idGround"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idRecipeBg",
+                  "visible": "false",
+                  "zOrder": "1"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "10"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idHeadImage"
+            },
+            "props": {
+              "Scale": {
+                "x": "1",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idGod",
+              "visible": "false"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/110x110cover.png"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idColor"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idRecipe"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "6.5",
+                "y": "8.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idName",
+              "fontSize": "24",
+              "visible": "false",
+              "color": "FECD93"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "-70"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idCount",
+              "text": "",
+              "fontSize": "29",
+              "visible": "false",
+              "color": "FFFFFF"
+            },
+            "props": {
+              "Pos": {
+                "relative": "RightBottom",
+                "x": "-10",
+                "y": "11"
+              },
+              "Anchor": {
+                "x": "1",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idNum",
+              "text": "",
+              "fontSize": "20",
+              "visible": "true",
+              "color": "FFFFFF"
+            },
+            "props": {
+              "Pos": {
+                "relative": "RightBottom",
+                "x": "-10",
+                "y": "5"
+              },
+              "Anchor": {
+                "x": "1",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idItemQuantity",
+              "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt",
+              "visible": "false",
+              "text": "0",
+              "zOrder": "1"
+            },
+            "props": {
+              "Anchor": {
+                "x": "1",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "RightBottom",
+                "x": "-7",
+                "y": "4"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idQuantity",
+              "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt",
+              "visible": "false",
+              "text": "0",
+              "zOrder": "1"
+            },
+            "props": {
+              "Anchor": {
+                "x": "1",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "RightBottom",
+                "x": "-7",
+                "y": "4"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idLevel",
+          "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt",
+          "text": "999"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-234.275",
+            "y": "-36.150000000000006"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idRankNum",
+          "fntFile": "Res/UIFont/huihe35.fnt",
+          "text": "1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "229.75",
+            "y": "-1.8500000000000014"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idRankS",
+          "fntFile": "Res/UIFont/num-sort.fnt",
+          "text": "1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "229.75",
+            "y": "-1.8500000000000014"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "file": "assets/Model/Play/Lib/UILibItemWinNew.xml",
+  "encoding": "utf-8-sig",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "runtime_offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "root_coordinate_space"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "root_fixed"
+    },
+    {
+      "path": "UI/Win",
+      "id": "",
+      "tag": "Win",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "position_anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 130.0,
+        "h": 240.0,
+        "source": "content"
+      },
+      "cocos_world_bottom_left": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "cocos_world_anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 898.0,
+        "w": 130.0,
+        "h": 240.0
+      },
+      "godot_anchor": {
+        "x": 0.0,
+        "y": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "UILibItemWinNew_OnTouch",
+      "confidence": "source_exact"
+    },
+    {
+      "path": "UI/Win/Sprite#idSpriteBack",
+      "id": "idSpriteBack",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 65.0,
+        "y": 120.0
+      },
+      "cocos_world_anchor": {
+        "x": 65.0,
+        "y": 120.0
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1018.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 65.0,
+        "y": 1018.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Win/Sprite#idSprite",
+      "id": "idSprite",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 65.0,
+        "y": 120.0
+      },
+      "cocos_world_anchor": {
+        "x": 65.0,
+        "y": 120.0
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1018.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 65.0,
+        "y": 1018.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Win/Sprite#idRace",
+      "id": "idRace",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 87.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 13.0,
+        "y": 207.0
+      },
+      "cocos_world_anchor": {
+        "x": 13.0,
+        "y": 207.0
+      },
+      "godot_rect": {
+        "x": 13.0,
+        "y": 931.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 13.0,
+        "y": 931.0
+      },
+      "asset": null,
+      "visible": "fasle",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon1",
+      "id": "idStarCon1",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 6.0,
+        "y": 159.0
+      },
+      "cocos_world_anchor": {
+        "x": 17.0,
+        "y": 170.0
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 957.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "godot_anchor": {
+        "x": 17.0,
+        "y": 968.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon2",
+      "id": "idStarCon2",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 28.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 6.0,
+        "y": 137.0
+      },
+      "cocos_world_anchor": {
+        "x": 17.0,
+        "y": 148.0
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 979.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "godot_anchor": {
+        "x": 17.0,
+        "y": 990.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon3",
+      "id": "idStarCon3",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 6.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 6.0,
+        "y": 115.0
+      },
+      "cocos_world_anchor": {
+        "x": 17.0,
+        "y": 126.0
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1001.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "godot_anchor": {
+        "x": 17.0,
+        "y": 1012.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon4",
+      "id": "idStarCon4",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": -16.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 6.0,
+        "y": 93.0
+      },
+      "cocos_world_anchor": {
+        "x": 17.0,
+        "y": 104.0
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1023.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "godot_anchor": {
+        "x": 17.0,
+        "y": 1034.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon5",
+      "id": "idStarCon5",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": -38.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "cocos_world_bottom_left": {
+        "x": 6.0,
+        "y": 71.0
+      },
+      "cocos_world_anchor": {
+        "x": 17.0,
+        "y": 82.0
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1045.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "godot_anchor": {
+        "x": 17.0,
+        "y": 1056.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    },
+    {
+      "path": "UI/Win/Sprite#idColor",
+      "id": "idColor",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "position_anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "ignored_xml_anchor": false,
+        "reason": "normal_anchor_positioning"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "cocos_world_bottom_left": {
+        "x": 65.0,
+        "y": 120.0
+      },
+      "cocos_world_anchor": {
+        "x": 65.0,
+        "y": 120.0
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1018.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "godot_anchor": {
+        "x": 65.0,
+        "y": 1018.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "",
+      "confidence": "anchor_inferred"
+    }
+  ],
+  "meta": {
+    "source_xml": "assets/Model/Play/Lib/UILibItemWinNew.xml",
+    "source_lua": "assets/Model/Play/Lib/UILibItemWinNew.lua",
+    "kind": "subpanel",
+    "node_count": 11,
+    "inferred_anchor_count": 9,
+    "unknown_size_count": 5,
+    "inherits": [],
+    "timeline_refs": [],
+    "lua_mutation_hits": 17,
+    "translation_status": "PASS"
+  }
+}

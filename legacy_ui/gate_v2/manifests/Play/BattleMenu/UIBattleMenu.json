@@ -1,0 +1,170 @@
+{
+  "file": "assets/Model/Play/BattleMenu/UIBattleMenu.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 550.0,
+        "y": 30.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 100.0,
+        "h": 100.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 550.0,
+        "y": 1008.0,
+        "w": 100.0,
+        "h": 100.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Button#idLuXian",
+      "id": "idLuXian",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 20.0,
+        "y": 40.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 106.0,
+        "h": 104.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 517.0,
+        "y": 1016.0,
+        "w": 106.0,
+        "h": 104.0
+      },
+      "asset": "Res/UIPlay/DeskTop/item-luxian-nor.png",
+      "visible": "true",
+      "touchHandler": "idLuXian_OnTouch"
+    },
+    {
+      "path": "UI/Layer/LuaTableView#idBattleMenuView",
+      "id": "idBattleMenuView",
+      "tag": "LuaTableView",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -540.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 10.0,
+        "y": 1058.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/LuaTableView#idBattleMenuViewEnemy",
+      "id": "idBattleMenuViewEnemy",
+      "tag": "LuaTableView",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -540.0,
+        "y": -10.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 10.0,
+        "y": 1118.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 5,
+    "inferred_anchor_count": 2,
+    "unknown_size_count": 3,
+    "visual_node_count": 1,
+    "visual_unknown_size_count": 0,
+    "visual_unknown_size_ratio": 0.0
+  }
+}

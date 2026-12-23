@@ -1,0 +1,2690 @@
+{
+  "file": "assets/Model/Play/FutureCampaign/UIFutureCampaign.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Sprite#idFutureCampaignBack",
+      "id": "idFutureCampaignBack",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/FutureCampaignBG.jpg",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/LayerColor",
+      "id": "",
+      "tag": "LayerColor",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer",
+      "id": "idFutureCampaignLayer",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "idFutureCampaignLayer_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Button#idWinClose",
+      "id": "idWinClose",
+      "tag": "Button",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": -265.0,
+        "y": -45.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 65.0,
+        "h": 72.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 22.5,
+        "y": 9.0,
+        "w": 65.0,
+        "h": 72.0
+      },
+      "asset": "Res/UIPlay/btn-back.png",
+      "visible": "true",
+      "touchHandler": "idBack_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaignTitle",
+      "id": "idFutureCampaignTitle",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -27.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 272.0,
+        "h": 54.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 184.0,
+        "y": 0.0,
+        "w": 272.0,
+        "h": 54.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/TitleBG.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaignTitle/LabelBMFont#idTitleLabel",
+      "id": "idTitleLabel",
+      "tag": "LabelBMFont",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -30.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 30.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaignCircle",
+      "id": "idFutureCampaignCircle",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -280.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 217.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 740.5,
+        "w": 640.0,
+        "h": 217.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/FutureCampaignCircle.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1",
+      "id": "idFutureCampaign1",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -63.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 632.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/LabelTTF#idSuggest_1",
+      "id": "idSuggest_1",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 181.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 333.0,
+        "y": 451.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/LabelTTF#idSuggestContent_1",
+      "id": "idSuggestContent_1",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 148.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 401.0,
+        "y": 484.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/LabelTTF#idTime_1",
+      "id": "idTime_1",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 333.0,
+        "y": 513.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/LabelTTF#idTimeComtent_1",
+      "id": "idTimeComtent_1",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 401.0,
+        "y": 513.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/LabelTTF#idGoods_1",
+      "id": "idGoods_1",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 84.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 333.0,
+        "y": 548.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -419.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -99.0,
+        "y": 635.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/Menu/MenuItem#idGoods1_1",
+      "id": "idGoods1_1",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 141.15,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 42.15,
+        "y": 588.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/Menu/MenuItem#idGoods1_2",
+      "id": "idGoods1_2",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 222.35,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 123.35,
+        "y": 588.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/Menu/MenuItem#idGoods1_3",
+      "id": "idGoods1_3",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 303.55,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 204.55,
+        "y": 588.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/Menu/MenuItem#idGoods1_4",
+      "id": "idGoods1_4",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 384.75,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 285.75,
+        "y": 588.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/Menu/MenuItem#idGoods1_5",
+      "id": "idGoods1_5",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 465.95,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 366.95,
+        "y": 588.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign1/Sprite#idFutureCampaignMask1",
+      "id": "idFutureCampaignMask1",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 419.0,
+        "h": 619.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 13.0,
+        "w": 419.0,
+        "h": 619.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/FutureCampaignMask.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2",
+      "id": "idFutureCampaign2",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 440.0,
+        "y": -20.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 760.0,
+        "y": 589.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/LabelTTF#idSuggest_2",
+      "id": "idSuggest_2",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 181.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 773.0,
+        "y": 408.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/LabelTTF#idSuggestContent_2",
+      "id": "idSuggestContent_2",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 148.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 841.0,
+        "y": 441.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/LabelTTF#idTime_2",
+      "id": "idTime_2",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 773.0,
+        "y": 470.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/LabelTTF#idTimeComtent_2",
+      "id": "idTimeComtent_2",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 841.0,
+        "y": 470.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/LabelTTF#idGoods_2",
+      "id": "idGoods_2",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 84.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 773.0,
+        "y": 505.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -419.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 341.0,
+        "y": 592.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/Menu/MenuItem#idGoods2_1",
+      "id": "idGoods2_1",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 141.15,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 482.15,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/Menu/MenuItem#idGoods2_2",
+      "id": "idGoods2_2",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 222.35,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 563.35,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/Menu/MenuItem#idGoods2_3",
+      "id": "idGoods2_3",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 303.55,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 644.55,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/Menu/MenuItem#idGoods2_4",
+      "id": "idGoods2_4",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 384.75,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 725.75,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/Menu/MenuItem#idGoods2_5",
+      "id": "idGoods2_5",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 465.95,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 806.95,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign2/Sprite#idFutureCampaignMask2",
+      "id": "idFutureCampaignMask2",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 419.0,
+        "h": 619.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 760.0,
+        "y": -30.0,
+        "w": 419.0,
+        "h": 619.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/FutureCampaignMask.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3",
+      "id": "idFutureCampaign3",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 335.0,
+        "y": 95.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 655.0,
+        "y": 474.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/LabelTTF#idSuggest_3",
+      "id": "idSuggest_3",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 181.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 668.0,
+        "y": 293.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/LabelTTF#idSuggestContent_3",
+      "id": "idSuggestContent_3",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 148.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 736.0,
+        "y": 326.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/LabelTTF#idTime_3",
+      "id": "idTime_3",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 668.0,
+        "y": 355.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/LabelTTF#idTimeComtent_3",
+      "id": "idTimeComtent_3",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 736.0,
+        "y": 355.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/LabelTTF#idGoods_3",
+      "id": "idGoods_3",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 84.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 668.0,
+        "y": 390.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -419.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 236.0,
+        "y": 477.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/Menu/MenuItem#idGoods3_1",
+      "id": "idGoods3_1",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 141.15,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 377.15,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/Menu/MenuItem#idGoods3_2",
+      "id": "idGoods3_2",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 222.35,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 458.35,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/Menu/MenuItem#idGoods3_3",
+      "id": "idGoods3_3",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 303.55,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 539.55,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/Menu/MenuItem#idGoods3_4",
+      "id": "idGoods3_4",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 384.75,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 620.75,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/Menu/MenuItem#idGoods3_5",
+      "id": "idGoods3_5",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 465.95,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 701.95,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign3/Sprite#idFutureCampaignMask3",
+      "id": "idFutureCampaignMask3",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 419.0,
+        "h": 619.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 655.0,
+        "y": -145.0,
+        "w": 419.0,
+        "h": 619.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/FutureCampaignMask.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4",
+      "id": "idFutureCampaign4",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 167.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": 402.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/LabelTTF#idSuggest_4",
+      "id": "idSuggest_4",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 181.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 333.0,
+        "y": 221.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/LabelTTF#idSuggestContent_4",
+      "id": "idSuggestContent_4",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 148.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 401.0,
+        "y": 254.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/LabelTTF#idTime_4",
+      "id": "idTime_4",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 333.0,
+        "y": 283.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/LabelTTF#idTimeComtent_4",
+      "id": "idTimeComtent_4",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 401.0,
+        "y": 283.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/LabelTTF#idGoods_4",
+      "id": "idGoods_4",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 84.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 333.0,
+        "y": 318.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -419.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -99.0,
+        "y": 405.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/Menu/MenuItem#idGoods4_1",
+      "id": "idGoods4_1",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 141.15,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 42.15,
+        "y": 358.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/Menu/MenuItem#idGoods4_2",
+      "id": "idGoods4_2",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 222.35,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 123.35,
+        "y": 358.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/Menu/MenuItem#idGoods4_3",
+      "id": "idGoods4_3",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 303.55,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 204.55,
+        "y": 358.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/Menu/MenuItem#idGoods4_4",
+      "id": "idGoods4_4",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 384.75,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 285.75,
+        "y": 358.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/Menu/MenuItem#idGoods4_5",
+      "id": "idGoods4_5",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 465.95,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 366.95,
+        "y": 358.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign4/Sprite#idFutureCampaignMask4",
+      "id": "idFutureCampaignMask4",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 419.0,
+        "h": 619.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 320.0,
+        "y": -217.0,
+        "w": 419.0,
+        "h": 619.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/FutureCampaignMask.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5",
+      "id": "idFutureCampaign5",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -335.0,
+        "y": 95.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -15.0,
+        "y": 474.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/LabelTTF#idSuggest_5",
+      "id": "idSuggest_5",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 181.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -2.0,
+        "y": 293.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/LabelTTF#idSuggestContent_5",
+      "id": "idSuggestContent_5",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 148.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 66.0,
+        "y": 326.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/LabelTTF#idTime_5",
+      "id": "idTime_5",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -2.0,
+        "y": 355.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/LabelTTF#idTimeComtent_5",
+      "id": "idTimeComtent_5",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 66.0,
+        "y": 355.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/LabelTTF#idGoods_5",
+      "id": "idGoods_5",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 84.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -2.0,
+        "y": 390.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -419.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -434.0,
+        "y": 477.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/Menu/MenuItem#idGoods5_1",
+      "id": "idGoods5_1",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 141.15,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -292.85,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/Menu/MenuItem#idGoods5_2",
+      "id": "idGoods5_2",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 222.35,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -211.65,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/Menu/MenuItem#idGoods5_3",
+      "id": "idGoods5_3",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 303.55,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -130.45,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/Menu/MenuItem#idGoods5_4",
+      "id": "idGoods5_4",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 384.75,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -49.25,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/Menu/MenuItem#idGoods5_5",
+      "id": "idGoods5_5",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 465.95,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 31.95,
+        "y": 430.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign5/Sprite#idFutureCampaignMask5",
+      "id": "idFutureCampaignMask5",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 419.0,
+        "h": 619.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -15.0,
+        "y": -145.0,
+        "w": 419.0,
+        "h": 619.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/FutureCampaignMask.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6",
+      "id": "idFutureCampaign6",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -440.0,
+        "y": -20.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -120.0,
+        "y": 589.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/LabelTTF#idSuggest_6",
+      "id": "idSuggest_6",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 181.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -107.0,
+        "y": 408.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/LabelTTF#idSuggestContent_6",
+      "id": "idSuggestContent_6",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 148.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -39.0,
+        "y": 441.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/LabelTTF#idTime_6",
+      "id": "idTime_6",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -107.0,
+        "y": 470.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/LabelTTF#idTimeComtent_6",
+      "id": "idTimeComtent_6",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 81.0,
+        "y": 119.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -39.0,
+        "y": 470.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/LabelTTF#idGoods_6",
+      "id": "idGoods_6",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 84.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -107.0,
+        "y": 505.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -419.0,
+        "y": -3.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -539.0,
+        "y": 592.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/Menu/MenuItem#idGoods6_1",
+      "id": "idGoods6_1",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 141.15,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -397.85,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/Menu/MenuItem#idGoods6_2",
+      "id": "idGoods6_2",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 222.35,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -316.65,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/Menu/MenuItem#idGoods6_3",
+      "id": "idGoods6_3",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 303.55,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -235.45,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/Menu/MenuItem#idGoods6_4",
+      "id": "idGoods6_4",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 384.75,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -154.25,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/Menu/MenuItem#idGoods6_5",
+      "id": "idGoods6_5",
+      "tag": "MenuItem",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 465.95,
+        "y": 47.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -73.05,
+        "y": 545.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idFutureCampaign6/Sprite#idFutureCampaignMask6",
+      "id": "idFutureCampaignMask6",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 419.0,
+        "h": 619.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": -120.0,
+        "y": -30.0,
+        "w": 419.0,
+        "h": 619.0
+      },
+      "asset": "Res/UIPlay/UIFutureCampaign/FutureCampaignMask.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idLeftArrow",
+      "id": "idLeftArrow",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 24.0,
+        "y": 569.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 32.0,
+        "h": 41.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 8.0,
+        "y": 548.5,
+        "w": 32.0,
+        "h": 41.0
+      },
+      "asset": "Res/UIPlay/arrow-left.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer#idFutureCampaignLayer/Sprite#idRightArrow",
+      "id": "idRightArrow",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": -24.0,
+        "y": 569.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 32.0,
+        "h": 41.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 648.0,
+        "y": 548.5,
+        "w": 32.0,
+        "h": 41.0
+      },
+      "asset": "Res/UIPlay/arrow-right.png",
+      "visible": "false",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 89,
+    "inferred_anchor_count": 13,
+    "unknown_size_count": 74,
+    "visual_node_count": 79,
+    "visual_unknown_size_count": 67,
+    "visual_unknown_size_ratio": 0.848101
+  }
+}

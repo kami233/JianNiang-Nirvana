@@ -1,0 +1,322 @@
+{
+  "source": "Model/Play/Shop/UIShop.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIShop",
+      "passThrough": "false",
+      "touchEnabled": "true"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "0"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-340"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "59"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idMainTitle",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "充 值"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "5",
+            "y": "27"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idItem",
+          "touchEnabled": "true",
+          "swallowsTouches": "true",
+          "touchHandler": "idItem_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "174",
+            "y": "550"
+          },
+          "PreSize": {
+            "w": "259",
+            "h": "67"
+          },
+          "Normal": {
+            "fntFile": "Res/UIFont/30haohan.fnt",
+            "text": "购买道具",
+            "file": "Res/UIPlay/Market/shop-nor.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idEnergy",
+          "touchEnabled": "true",
+          "swallowsTouches": "true",
+          "touchHandler": "idEnergy_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "454",
+            "y": "550"
+          },
+          "PreSize": {
+            "w": "259",
+            "h": "67"
+          },
+          "Normal": {
+            "fntFile": "Res/UIFont/30haohan.fnt",
+            "text": "购买燃料",
+            "file": "Res/UIPlay/Market/shop-nor.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idCardCapacity",
+          "touchEnabled": "true",
+          "swallowsTouches": "true",
+          "touchHandler": "idCardCapacity_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "454",
+            "y": "420"
+          },
+          "PreSize": {
+            "w": "259",
+            "h": "67"
+          },
+          "Normal": {
+            "fntFile": "Res/UIFont/30haohan.fnt",
+            "text": "购买舰娘栏",
+            "file": "Res/UIPlay/Market/shop-nor.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idFabaoCapacity",
+          "touchEnabled": "true",
+          "swallowsTouches": "true",
+          "touchHandler": "idFabaoCapacity_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "174",
+            "y": "420"
+          },
+          "PreSize": {
+            "w": "259",
+            "h": "67"
+          },
+          "Normal": {
+            "fntFile": "Res/UIFont/30haohan.fnt",
+            "text": "购买装备栏",
+            "file": "Res/UIPlay/Market/shop-nor.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

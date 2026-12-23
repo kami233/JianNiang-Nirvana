@@ -1,0 +1,890 @@
+{
+  "file": "assets/Model/Play/SelectForm/UISelectFormCard.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win",
+      "id": "",
+      "tag": "Win",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 130.0,
+        "h": 200.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 938.0,
+        "w": 130.0,
+        "h": 200.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "UISelectFormCard_OnTouch"
+    },
+    {
+      "path": "UI/Win/Sprite#idPoStateFlog",
+      "id": "idPoStateFlog",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1038.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idBack",
+      "id": "idBack",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 308.0,
+        "h": 450.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -89.0,
+        "y": 813.0,
+        "w": 308.0,
+        "h": 450.0
+      },
+      "asset": "Res/UIPlay/card_backg.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idAdd",
+      "id": "idAdd",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 39.0,
+        "h": 39.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 45.5,
+        "y": 1018.5,
+        "w": 39.0,
+        "h": 39.0
+      },
+      "asset": "Res/UIPlay/DeskTop/add.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idHeadImage",
+      "id": "idHeadImage",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1033.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idHeadImg",
+      "id": "idHeadImg",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1033.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idHeadImage1",
+      "id": "idHeadImage1",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1033.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idHeadSize",
+      "id": "idHeadSize",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1035.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon1",
+      "id": "idStarCon1",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 977.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon2",
+      "id": "idStarCon2",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 28.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 999.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon3",
+      "id": "idStarCon3",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 6.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1021.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon4",
+      "id": "idStarCon4",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": -16.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1043.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon5",
+      "id": "idStarCon5",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": -38.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1065.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/LayerColor#idPoState",
+      "id": "idPoState",
+      "tag": "LayerColor",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 129.0,
+        "h": 185.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 848.0,
+        "w": 129.0,
+        "h": 185.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idSelect",
+      "id": "idSelect",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 169.0,
+        "h": 229.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -19.5,
+        "y": 922.5,
+        "w": 169.0,
+        "h": 229.0
+      },
+      "asset": "Res/UIPlay/card-selected.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idColor",
+      "id": "idColor",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1038.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idRace",
+      "id": "idRace",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 98.0,
+        "y": 28.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 98.0,
+        "y": 1110.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/LabelBMFont#idLevel",
+      "id": "idLevel",
+      "tag": "LabelBMFont",
+      "depth": 2,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": -3.0,
+        "y": 18.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 62.0,
+        "y": 1120.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idProfession",
+      "id": "idProfession",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 98.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 13.0,
+        "y": 1040.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Button#idRepairBtn",
+      "id": "idRepairBtn",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 86.0,
+        "y": 71.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 77.0,
+        "h": 77.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 47.5,
+        "y": 1028.5,
+        "w": 77.0,
+        "h": 77.0
+      },
+      "asset": "Res/UIPlay/SelectForm/btn_xiufu_nor.png",
+      "visible": "false",
+      "touchHandler": "idRepairBtn_OnTouch"
+    },
+    {
+      "path": "UI/Win/Sprite#idRepair",
+      "id": "idRepair",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 100.0,
+        "y": 168.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 100.0,
+        "y": 970.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/ProgressTimer#idXueLiangProgress",
+      "id": "idXueLiangProgress",
+      "tag": "ProgressTimer",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -6.0,
+        "y": -14.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -6.0,
+        "y": 1152.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/ProgressTimer#idXueLiangProgress/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 113.0,
+        "h": 13.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -62.5,
+        "y": 1145.5,
+        "w": 113.0,
+        "h": 13.0
+      },
+      "asset": "Res/UIFight/xue-hong.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/ProgressTimer#idXueLiangProgress/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 113.0,
+        "h": 13.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -62.5,
+        "y": 1145.5,
+        "w": 113.0,
+        "h": 13.0
+      },
+      "asset": "Res/UIFight/xue-di.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idDingHun",
+      "id": "idDingHun",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 102.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 33.0,
+        "h": 32.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 102.0,
+        "y": 1106.0,
+        "w": 33.0,
+        "h": 32.0
+      },
+      "asset": "Res/UIPlay/Marry/flower_small.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idJieHun",
+      "id": "idJieHun",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 102.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 30.0,
+        "h": 33.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 102.0,
+        "y": 1105.0,
+        "w": 30.0,
+        "h": 33.0
+      },
+      "asset": "Res/UIPlay/Marry/ring_small.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idOpenLevelBG",
+      "id": "idOpenLevelBG",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -83.0,
+        "y": -32.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 167.0,
+        "h": 64.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -18.0,
+        "y": 1006.0,
+        "w": 167.0,
+        "h": 64.0
+      },
+      "asset": "Res/UIPlay/SelectForm/suoding.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/LabelTTF#idOpenLevel",
+      "id": "idOpenLevel",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1038.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 29,
+    "inferred_anchor_count": 22,
+    "unknown_size_count": 13,
+    "visual_node_count": 26,
+    "visual_unknown_size_count": 12,
+    "visual_unknown_size_ratio": 0.461538
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "source": "Model/Play/SociatyMemberList/UISociatyMemberList.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyMemberList",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "0"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-360"
+      }
+    },
+    "children": [
+      {
+        "tag": "ScrollView",
+        "attrs": {
+          "id": "idView",
+          "direction": "1",
+          "touchHandler": "idView_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "LuaTableView",
+            "attrs": {
+              "id": "idChildView",
+              "direction": "1",
+              "cellTemplate": "UISociatyMemberListCell",
+              "updateHandler": "View_Update",
+              "cellTouchHandler": "View_Touch",
+              "highlightHandler": "View_HighLight",
+              "bounces": "true",
+              "scrollHandler": "Item_Scroll"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "30"
+              },
+              "ViewSize": {
+                "w": "640",
+                "h": "100%-50"
+              },
+              "CellSize": {
+                "w": "640",
+                "h": "128"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

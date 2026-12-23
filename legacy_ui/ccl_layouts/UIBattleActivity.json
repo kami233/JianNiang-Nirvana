@@ -1,0 +1,723 @@
+{
+  "source": "Model/Play/BattleActivity/UIBattleActivity.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIBattleActivity",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "83"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-172"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1",
+          "id": "idWinBack"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "59"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LayerColor",
+        "attrs": {
+          "color": "FFFFFF"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idTitleLabel",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "战    斗"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "5",
+            "y": "27"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "ScrollView",
+        "attrs": {
+          "id": "idDescView",
+          "direction": "1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "50"
+          },
+          "Content": {
+            "w": "640",
+            "h": "1711"
+          },
+          "ViewSize": {
+            "w": "100%",
+            "h": "100%-74"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "1711"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idWeiXiuBen"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-104.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/MainMenu/btn_WeiXiuBen.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Node",
+                    "attrs": {
+                      "id": "idTGUIDE_FUBEN_WEIXIU_3"
+                    },
+                    "props": {
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idWeiXiuBen_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-104.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idYanXi"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-318.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/MainMenu/btn_YanXi.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idYanXi_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-318.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idLueDuo"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-532.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/MainMenu/btn_LueDuo.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idLueDuo_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-532.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idGoldExp"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-746.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/MainMenu/btn_HuanHaiMiJing.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Node",
+                    "attrs": {
+                      "id": "idTGUIDE_FUBEN_HUANHAI_3"
+                    },
+                    "props": {
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idGoldExp_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-746.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idXianDingZhan"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-960.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/MainMenu/btn_XianDingZhan.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idXianDingZhan_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-960.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Node",
+                    "attrs": {
+                      "id": "idTGUIDE_FUBEN_XIANDINGZHAN_3"
+                    },
+                    "props": {
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idShiJieBoss"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-1174.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/MainMenu/btn_ShiJieBoss.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idShiJieBoss_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-1174.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idGuoZhan"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-1602.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/MainMenu/btn_GuoJia.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idGuoZhan_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-1602.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idYuanZheng"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-1388.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/MainMenu/btn_YuanZheng.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "touchHandler": "idYuanZheng_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-1388.5"
+                  },
+                  "PreSize": {
+                    "w": "603",
+                    "h": "209"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/1px.png"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

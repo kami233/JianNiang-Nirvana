@@ -1,0 +1,662 @@
+{
+  "source": "Model/Play/WorldMap/UIWorldMap.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIWorldMap",
+      "zOrder": "10"
+    },
+    "props": {
+      "Content": {
+        "w": "100%",
+        "h": "100%"
+      }
+    },
+    "children": [
+      {
+        "tag": "ScrollView",
+        "attrs": {
+          "id": "idScroll",
+          "direction": "0",
+          "bounces": "true",
+          "passThrough": "false"
+        },
+        "props": {
+          "Content": {
+            "w": "1280",
+            "h": "100%"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Node",
+            "attrs": {
+              "id": "idMap"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idBackGround"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/Maps/1/main.jpg"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Menu",
+                "attrs": {
+                  "id": "idMenu"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_0",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_1",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_2",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_3",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_4",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_5",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_6",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_7",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_8",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_9",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_10",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_11",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_12",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_13",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_14",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_15",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_16",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_17",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_18",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_19",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_20",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_21",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_22",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_23",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_24",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_25",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_26",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_27",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_28",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "tag": "MenuItemImage",
+                    "attrs": {
+                      "id": "idMenu_29",
+                      "inherit": "MenuItemTemplate"
+                    },
+                    "props": {},
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idTGUIDE_BATTLE_4"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "-200",
+                    "y": "120"
+                  },
+                  "Content": {
+                    "w": "260",
+                    "h": "250"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idReportBtn",
+          "touchHandler": "idReportBtn_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightTop",
+            "x": "-260",
+            "y": "-80"
+          },
+          "PreSize": {
+            "w": "105",
+            "h": "105"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/DeskTop/btn-report-nor.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0"
+          },
+          "Content": {
+            "w": "572",
+            "h": "127"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idCover",
+          "visible": "false",
+          "passThrough": "false"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Scale": {
+                "x": "310",
+                "y": "200"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/screencover.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idUnOpenMsgLayer",
+          "passThrough": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idUnOpenMsgLayerColor"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/1pxback.png"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idFightBackImg"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Battle/boosUnOpen.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idFight",
+                  "touchHandler": "idFight_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "RightBottom",
+                    "x": "-140",
+                    "y": "80"
+                  },
+                  "PreSize": {
+                    "w": "174",
+                    "h": "68"
+                  },
+                  "Normal": {
+                    "fntFile": "Res/UIFont/30haohan.fnt",
+                    "text": "开 战",
+                    "file": "Res/UIPlay/btn-1-nor.png"
+                  },
+                  "Active": {
+                    "file": "Res/UIPlay/btn-1-sel.png"
+                  },
+                  "Disable": {
+                    "file": "Res/UIPlay/btn-1-dis.png"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idBack",
+          "touchHandler": "idBack_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "55",
+            "y": "-83"
+          },
+          "PreSize": {
+            "w": "65",
+            "h": "72"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-back.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idShopBtn",
+          "touchHandler": "idShopBtn_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightTop",
+            "x": "-160",
+            "y": "-80"
+          },
+          "PreSize": {
+            "w": "105",
+            "h": "105"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/DeskTop/btn-battleshop-nor.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idHelpBtn",
+          "touchHandler": "idHelpBtn_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightTop",
+            "x": "-60",
+            "y": "-80"
+          },
+          "PreSize": {
+            "w": "65",
+            "h": "72"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/DeskTop/help-mid.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idBlockLayer",
+          "passThrough": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "LayerColor",
+            "attrs": {
+              "opacity": "128",
+              "color": "000000",
+              "ignoreAnchor": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

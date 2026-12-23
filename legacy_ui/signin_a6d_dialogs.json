@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "source": "A6C original dialog XML/Lua + A5C item configs",
+  "routes": {
+    "RP": {
+      "source_xml": "Model/Play/RP/UIRP.xml"
+    },
+    "CardDesc": {
+      "source_xml": "Model/Play/CardDesc/UICardDesc.xml"
+    },
+    "FabaoDesc": {
+      "source_xml": "Model/Play/FabaoDesc/UIFabaoDesc.xml"
+    },
+    "ItemDesc": {
+      "source_xml": "Model/Play/ItemDesc/UIItemDesc.xml"
+    },
+    "PacketItem": {
+      "source_xml": "Model/Play/PacketItem/UIPacketItem.xml"
+    }
+  },
+  "details": {
+    "7003": {
+      "name": "万能核心",
+      "c_desc": "可代替其他核心进行建造。",
+      "c_get": "【CHECKIN】签到奖励【】",
+      "c_skill_desc": "",
+      "c_icon": "7003",
+      "color": "purple",
+      "element_type": "",
+      "c_story": ""
+    },
+    "7006": {
+      "name": "小燃料包",
+      "c_desc": "使用后增加燃料25单位。",
+      "c_get": "【CHECKIN】签到奖励【】",
+      "c_skill_desc": "",
+      "c_icon": "7006",
+      "color": "green",
+      "element_type": "",
+      "c_story": ""
+    },
+    "7011": {
+      "name": "低级开发券",
+      "c_desc": "增加装备10点开发值。",
+      "c_get": "【BAIJIANG】极限演武【】 【BATTLESHOP】荣誉商店【】 【CHECKIN】签到奖励【】",
+      "c_skill_desc": "",
+      "c_icon": "7011",
+      "color": "green",
+      "element_type": "",
+      "c_story": ""
+    },
+    "7012": {
+      "name": "中级开发券",
+      "c_desc": "增加装备100点开发值。",
+      "c_get": "【BAIJIANG】极限演武【】 【BATTLESHOP】荣誉商店【】 【CHECKIN】签到奖励【】",
+      "c_skill_desc": "",
+      "c_icon": "7012",
+      "color": "blue",
+      "element_type": "",
+      "c_story": ""
+    },
+    "151101005": {
+      "name": "密苏里号",
+      "c_desc": "美国海军第四艘依阿华级战列舰，是美国最后一艘建造完成，最后一艘退役的战列舰。标志着二战结束的日本无条件投降的签字仪式曾在其上举行。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "151101005",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/151101005_0.png"
+    },
+    "151102004": {
+      "name": "依阿华号",
+      "c_desc": "二战期间美国建成的吨位最大的一级战列舰——依阿华级战列舰的首舰。该舰曾参与二战、朝鲜战争、两伊战争，并见证日本投降签字仪式。",
+      "c_get": "【】商城建造【】",
+      "c_skill_desc": "",
+      "c_icon": "151102004",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/151102004_0.png"
+    },
+    "151102008": {
+      "name": "NEO·北卡罗来纳",
+      "c_desc": "美国海军1937年开工建造的战列舰，退役后作为战争纪念舰供人参观。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "151102008",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/151102008_0.png"
+    },
+    "152202002": {
+      "name": "NEO·莫恩号",
+      "c_desc": "二战期间盟国主力护航舰艇之一，因其战功累累且损失极小，一度被盟国海员称为“海上守护神”。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "152202002",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/152202002_0.png"
+    },
+    "153301001": {
+      "name": "U-511",
+      "c_desc": "首次进行在潜水中发射火箭实验的潜艇。隶属德国海军时击沉2艘油轮1艘货轮，击伤一艘油轮。1943年入籍日本，改名为吕500号。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "153301001",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/153301001_0.png"
+    },
+    "154402001": {
+      "name": "Z1号",
+      "c_desc": "作为一战后建造的第一代驱逐舰，存在很多问题。但二战中德国驱逐舰几乎都是在该型基础上演变而成。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "154402001",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/154402001_0.png"
+    },
+    "154402002": {
+      "name": "夕立号",
+      "c_desc": "日本建造的驱逐舰。在第三次萨沃岛战役时被美军击沉，日本国内追加其“所罗门的恶梦”称号，但其战绩始终存在疑点。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "154402002",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/154402002_0.png"
+    },
+    "156501001": {
+      "name": "最上号",
+      "c_desc": "为规避条约而建造的轻巡洋舰，后来改装为重巡洋舰，此次改装被西方国家称为“惊人的违约舰（Egregious Treaty Violation）”。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "156501001",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/156501001_0.png"
+    },
+    "156501003": {
+      "name": "来远号",
+      "c_desc": "清政府向德国订造的装甲巡洋舰，经远号的姊妹舰，归国后隶属于北洋水师。该舰型是德国造舰史上设计制造装甲巡洋舰的开始。",
+      "c_get": "【】商城建造【】",
+      "c_skill_desc": "",
+      "c_icon": "156501003",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/156501003_0.png"
+    },
+    "156502004": {
+      "name": "宁海号",
+      "c_desc": "中华民国海军在抗日战争前向日本订购的最先进军舰，也是南京国民政府时期制造的最大型军舰，在江阴战役遭击沉后被日军捞起续用。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "156502004",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/156502004_0.png"
+    },
+    "156502006": {
+      "name": "广乙号",
+      "c_desc": "由福州船政局建造，原属大清广东水师。甲午战争爆发前与广甲、广丙同被调入北洋水师。在丰岛海战中被日舰重创搁浅，为不资敌，自焚殉国。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "156502006",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/156502006_0.png"
+    },
+    "156502007": {
+      "name": "广丙号",
+      "c_desc": "在黄海海战中作战勇猛，一度严重威胁敌方旗舰。在威海保卫战中为免资敌受命击沉靖远号，并见证《威海降约》签署及北洋海军覆灭。后编入日本舰队，遇风暴沉没。",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "156502007",
+      "color": "orange",
+      "element_type": "",
+      "c_story": "",
+      "card_art": "Res/Cards/Alats/156502007_0.png"
+    },
+    "651101005": {
+      "name": "[战]密苏里号核心",
+      "c_desc": "收集齐核心后，可以合成橙卡：密苏里号【战列舰】",
+      "c_get": "【FB_218_2,FB_220_1,FB_221_0,FB_223_2,FB_223_4】精英副本【】 【FB_18_2,FB_20_1,FB_21_0,FB_23_2,FB_23_4】剧情副本【】",
+      "c_skill_desc": "",
+      "c_icon": "151101005",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "651102004": {
+      "name": "[战]依阿华号核心",
+      "c_desc": "收集齐核心后，可以合成橙卡：依阿华号【战列舰】",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "151102004",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "651102008": {
+      "name": "[战]NEO·北卡罗来纳号",
+      "c_desc": "收集齐核心后，可以合成橙卡：NEO·北卡罗来纳号【战列舰】",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "151102008",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "652202002": {
+      "name": "[护]NEO·莫恩",
+      "c_desc": "收集齐核心后，可以合成橙卡：NEO·莫恩【护卫舰】",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "152202002",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "653301001": {
+      "name": "[潜]U-511核心",
+      "c_desc": "收集齐核心后，可以合成橙卡：U-511【潜水艇】",
+      "c_get": "【CHECKIN】签到奖励【】",
+      "c_skill_desc": "",
+      "c_icon": "153301001",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "654402001": {
+      "name": "[驱]Z1",
+      "c_desc": "收集齐核心后，可以合成橙卡：Z1【驱逐舰】",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "154402001",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "654402002": {
+      "name": "[驱]夕立号",
+      "c_desc": "收集齐核心后，可以合成橙卡：夕立号【驱逐舰】",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "154402002",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "656501001": {
+      "name": "[巡]最上号核心",
+      "c_desc": "收集齐核心后，可以合成橙卡：最上号【巡洋舰】",
+      "c_get": "【FB_223_7】精英副本【】 【FB_23_7】剧情副本【】",
+      "c_skill_desc": "",
+      "c_icon": "156501001",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "656501003": {
+      "name": "[巡]来远号核心",
+      "c_desc": "收集齐核心后，可以合成橙卡：来远号【巡洋舰】",
+      "c_get": "【BAIJIANG】极限演武【】 【BATTLESHOP】荣誉商店【】 【CHECKIN】签到奖励【】",
+      "c_skill_desc": "",
+      "c_icon": "156501003",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "656502004": {
+      "name": "[巡]宁海号核心",
+      "c_desc": "收集齐核心后，可以合成橙卡：宁海号【巡洋舰】",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "156502004",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "656502006": {
+      "name": "[巡]广乙",
+      "c_desc": "收集齐核心后，可以合成橙卡：广乙【巡洋舰】",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "156502006",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "656502007": {
+      "name": "[巡]广丙",
+      "c_desc": "收集齐核心后，可以合成橙卡：广丙【巡洋舰】",
+      "c_get": "【】暂无副本掉落【】",
+      "c_skill_desc": "",
+      "c_icon": "156502007",
+      "color": "orange",
+      "element_type": "",
+      "c_story": ""
+    },
+    "1100000500": {},
+    "1100001500": {},
+    "1200010000": {},
+    "1200020000": {},
+    "1200040000": {},
+    "1200060000": {},
+    "1200080000": {},
+    "1200100000": {}
+  },
+  "routing_policy": {
+    "type0": "CardDesc",
+    "type1": "FabaoDesc or AssistantDesc by element_type",
+    "type2": "PacketItem for 100000 <= id < 400000000 else ItemDesc",
+    "currency": "no original detail route",
+    "RP_subdialog": "type1 may use AssistantDesc for xb/yb/tb; type2 uses ItemDesc"
+  },
+  "known_runtime_gaps": [
+    "RP >4 rewards horizontal-scroll/Share",
+    "CardDesc full subpages and player statistics",
+    "FabaoDesc/AssistantDesc dynamic equipment stat models",
+    "PacketItem dynamic package contents",
+    "pixel-perfect stencil / production server anti-replay"
+  ],
+  "missing_config_records": []
+}

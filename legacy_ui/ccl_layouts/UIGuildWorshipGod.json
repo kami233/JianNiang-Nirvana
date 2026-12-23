@@ -1,0 +1,449 @@
+{
+  "source": "Model/Play/GuildWorshipGod/UIGuildWorshipGod.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIGuildWorshipGod",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "83"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-83"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idFullWinTitleBack"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/fenjie/fenjieding.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idFullWinTitle",
+              "fntFile": "Res/UIFont/30haohan.fnt",
+              "text": "",
+              "visible": "true"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "9",
+                "y": "-35"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "57",
+                "y": "-40"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idTitle",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "公 会"
+        },
+        "props": {
+          "Scale": {
+            "x": "1",
+            "y": "1"
+          },
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-35"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-125"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/FormMain/FormMain_diao.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-160"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-116"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idMainTitle",
+              "fntFile": "Res/UIFont/30haohan.fnt",
+              "text": "膜拜大神"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-120"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idBack"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di2.png"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-170"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Content": {
+                "w": "580",
+                "h": "100%-225"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idSay",
+              "fontSize": "24",
+              "text": "",
+              "color": "fefee9"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Dim": {
+                "w": "510",
+                "h": "100"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "-250",
+                "y": "-245"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idTodayRest",
+              "fontSize": "24",
+              "text": "",
+              "color": "fefee9"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "-250",
+                "y": "-320"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idReward",
+              "fontSize": "24",
+              "text": "你累计可以领取奖励：",
+              "color": "fefee9"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "-250",
+                "y": "-360"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMoneyBack"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/kuang_1.png"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "95",
+                "y": "-360"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Content": {
+                "w": "236",
+                "h": "35"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "10",
+                "y": "-360"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/prop-money.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idWorshipReward",
+              "fontSize": "24",
+              "text": "",
+              "color": "fefee9"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "45",
+                "y": "-360"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idReceive",
+              "touchEnabled": "true",
+              "swallowsTouches": "false",
+              "touchHandler": "idReceive_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "100",
+                "y": "-420"
+              },
+              "PreSize": {
+                "w": "130",
+                "h": "45"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "领取奖励",
+                "file": "Res/UIPlay/btn-3-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-3-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-3-dis.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "version": "R0.7G.timeline.v1",
+  "source": "assets/Model/Play/Effect/TLWanjiaxinxi_A_jiemian_chuxian.xml",
+  "fps": 30.0,
+  "root_duration": 1000000.0,
+  "nodes": {
+    "idWanjiaxinxi_A_jiemian": {
+      "kind": "Sprite",
+      "id": "idWanjiaxinxi_A_jiemian",
+      "z": 0,
+      "opacity": 255.0,
+      "pos": {
+        "x": 1.5,
+        "y": 337.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "frame": null,
+      "timeline_id": "idTLWanjiaxinxi_A_jiemian",
+      "offset": 0.0,
+      "duration": 1000000.0,
+      "tracks": {
+        "NodePosY": [
+          {
+            "t": 0.0,
+            "v": 0.0
+          },
+          {
+            "t": 8.0,
+            "v": -783.6
+          },
+          {
+            "t": 12.0,
+            "v": -765.0
+          },
+          {
+            "t": 17.0,
+            "v": -780.0
+          }
+        ],
+        "NodeScaleY": [
+          {
+            "t": 0.0,
+            "v": 0.0
+          },
+          {
+            "t": 8.0,
+            "v": 0.01
+          },
+          {
+            "t": 12.0,
+            "v": 0.0
+          }
+        ]
+      },
+      "clip_ids": [
+        "idAutoClippingNode_0"
+      ]
+    }
+  },
+  "anonymous_sprites": [
+    {
+      "kind": "Sprite",
+      "id": null,
+      "z": 1,
+      "opacity": 255.0,
+      "pos": {
+        "x": -7.1,
+        "y": -631.5
+      },
+      "scale": {
+        "x": 2.0,
+        "y": 2.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "frame": {
+        "file": "Wanjiaxinxi_A_jiemianzhezhao",
+        "sheet": "Res/Animation/Wanjiaxinxi_A.plist"
+      },
+      "timeline_id": null,
+      "offset": 0.0,
+      "duration": 1000000.0,
+      "tracks": {},
+      "clip_ids": [
+        "idAutoClippingNode_0"
+      ],
+      "runtime_id": "anon_1"
+    }
+  ],
+  "clipping_nodes": [
+    {
+      "kind": "ClippingNode",
+      "id": null,
+      "z": 1,
+      "alpha_threshold": 0.1,
+      "stencil_id": "idAutoClippingNode_0",
+      "runtime_id": "idAutoClippingNode_0",
+      "parent_clips": []
+    }
+  ]
+}

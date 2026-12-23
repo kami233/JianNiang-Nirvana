@@ -1,0 +1,393 @@
+{
+  "source": "Model/Play/SociatyMemberTabs/UISociatyMemberTabs.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyMemberTabs",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "120"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-300"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "passThrough": "false",
+              "visible": "true"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "70"
+              },
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "60"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "1"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idMidSprite"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/beijing-mid.png"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "100%"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "59"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-12"
+              },
+              "Frame": {
+                "file": "Res/UIDec/zs_diaojia.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idWinClose",
+              "touchHandler": "idBack_OnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "id": "idMainTitle",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "成员管理"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "5",
+            "y": "27"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idDescView"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Menu",
+            "attrs": {
+              "zOrder": "-1"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "-50"
+              }
+            },
+            "children": [
+              {
+                "tag": "MenuItemImage",
+                "attrs": {
+                  "id": "idPage1",
+                  "norFile": "Res/UICellBack/btn_long_nor.png",
+                  "selFile": "Res/UICellBack/btn_long_sel.png",
+                  "tapHandler": "idPage1_OnTap"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "104",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idLastTime",
+                      "text": "上线时间",
+                      "fontSize": "25",
+                      "color": "ffe38c"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItemImage",
+                "attrs": {
+                  "id": "idPage2",
+                  "norFile": "Res/UICellBack/btn_long_nor.png",
+                  "selFile": "Res/UICellBack/btn_long_sel.png",
+                  "tapHandler": "idPage2_OnTap"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "250",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idSkill",
+                      "text": "技能贡献",
+                      "fontSize": "25",
+                      "color": "ffe38c"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItemImage",
+                "attrs": {
+                  "id": "idPage3",
+                  "norFile": "Res/UICellBack/btn_long_nor.png",
+                  "selFile": "Res/UICellBack/btn_long_sel.png",
+                  "tapHandler": "idPage3_OnTap"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "396",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idHuoYue",
+                      "text": "活跃贡献",
+                      "fontSize": "25",
+                      "color": "ffe38c"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItemImage",
+                "attrs": {
+                  "id": "idPage4",
+                  "norFile": "Res/UICellBack/btn_long_nor.png",
+                  "selFile": "Res/UICellBack/btn_long_sel.png",
+                  "tapHandler": "idPage4_OnTap"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "540",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idFBCount",
+                      "text": "团本次数",
+                      "fontSize": "25",
+                      "color": "ffe38c"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

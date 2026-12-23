@@ -1,0 +1,1490 @@
+{
+  "file": "assets/Model/Play/LianXuChongZhi/UILianXuChongZhi.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": "Res/UIPlay/DeskTop/otherDi.jpg",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 29.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 29.0
+      },
+      "asset": "Res/UIPlay/FormMain/FormMain_up.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "RightTop",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 129.0,
+        "h": 111.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 511.0,
+        "y": 0.0,
+        "w": 129.0,
+        "h": 111.0
+      },
+      "asset": "Res/UIPlay/FormMain/FormMain_chilun.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Sprite#idLeftUpSpr",
+      "id": "idLeftUpSpr",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 129.0,
+        "h": 111.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 129.0,
+        "h": 111.0
+      },
+      "asset": "Res/UIPlay/FormMain/FM_Left.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Button#idClose",
+      "id": "idClose",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "LeftTop",
+      "xml_pos": {
+        "x": 60.0,
+        "y": -37.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 65.0,
+        "h": 72.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 27.5,
+        "y": 1.0,
+        "w": 65.0,
+        "h": 72.0
+      },
+      "asset": "Res/UIPlay/btn-back.png",
+      "visible": "true",
+      "touchHandler": "idClose_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Sprite",
+      "id": "",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -75.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 415.0,
+        "h": 65.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 112.5,
+        "y": 42.5,
+        "w": 415.0,
+        "h": 65.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/songdali.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 245.0,
+        "y": -67.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 485.0,
+        "h": 805.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": -169.0,
+        "w": 485.0,
+        "h": 805.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite",
+      "id": "",
+      "tag": "Scale9Sprite",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 485.0,
+        "h": 805.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 2.5,
+        "y": 233.5,
+        "w": 485.0,
+        "h": 805.0
+      },
+      "asset": "Res/UIPlay/beijing-mid.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Layer#idChongZhiLimit1",
+      "id": "idChongZhiLimit1",
+      "tag": "Layer",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -140.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": 373.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Layer#idChongZhiLimit2",
+      "id": "idChongZhiLimit2",
+      "tag": "Layer",
+      "depth": 4,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": 626.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Layer#idChongZhiLimit3",
+      "id": "idChongZhiLimit3",
+      "tag": "Layer",
+      "depth": 4,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 160.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": 878.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4",
+      "id": "idChongZhiLimit4",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 40.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 422.0,
+        "h": 484.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 34.0,
+        "y": 514.5,
+        "w": 422.0,
+        "h": 484.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/huodongbanzi.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Button#idGetTeShu",
+      "id": "idGetTeShu",
+      "tag": "Button",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 30.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 114.0,
+        "h": 38.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 188.0,
+        "y": 949.5,
+        "w": 114.0,
+        "h": 38.0
+      },
+      "asset": "Res/UIPlay/btn-2-nor.png",
+      "visible": "true",
+      "touchHandler": "idGetTeShu_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Sprite#idTakenTeShu",
+      "id": "idTakenTeShu",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "Bottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 30.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 104.0,
+        "h": 71.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 193.0,
+        "y": 933.0,
+        "w": 104.0,
+        "h": 71.0
+      },
+      "asset": "Res/UIPlay/Active/taken.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 422.0,
+        "h": 484.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": -177.0,
+        "y": 756.5,
+        "w": 422.0,
+        "h": 484.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Menu/MenuItem#idLimited4Sprite4",
+      "id": "idLimited4Sprite4",
+      "tag": "MenuItem",
+      "depth": 6,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 30.0,
+        "y": -16.95
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 64.0,
+        "y": 1015.45,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Menu/MenuItem#idLimited4Sprite3",
+      "id": "idLimited4Sprite3",
+      "tag": "MenuItem",
+      "depth": 6,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -97.05,
+        "y": -7.8
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": -63.05,
+        "y": 1006.3,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Menu/MenuItem#idLimited4Sprite2",
+      "id": "idLimited4Sprite2",
+      "tag": "MenuItem",
+      "depth": 6,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 114.0,
+        "y": 28.9
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 148.0,
+        "y": 969.6,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Menu/MenuItem#idLimited4Sprite1",
+      "id": "idLimited4Sprite1",
+      "tag": "MenuItem",
+      "depth": 6,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 1.0,
+        "y": 63.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 35.0,
+        "y": 935.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Sprite#idTeXiaoSprite",
+      "id": "idTeXiaoSprite",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 211.0,
+        "y": 242.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": 756.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Scale9Sprite/Sprite#idChongZhiLimit4/Sprite#idTeXiaoXingXingSprite",
+      "id": "idTeXiaoXingXingSprite",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 211.0,
+        "y": 242.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 245.0,
+        "y": 756.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": -150.0,
+        "y": 10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 95.0,
+        "y": 223.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/LabelTTF/LabelTTF#idNowDays",
+      "id": "idNowDays",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 3.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 98.0,
+        "y": 223.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 110.0,
+        "y": 10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 355.0,
+        "y": 223.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/LabelTTF/LabelTTF#idLastays",
+      "id": "idLastays",
+      "tag": "LabelTTF",
+      "depth": 4,
+      "relative": "Right",
+      "xml_pos": {
+        "x": 3.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 358.0,
+        "y": 223.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu",
+      "id": "",
+      "tag": "Menu",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 312.0,
+        "y": -402.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 1038.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage1",
+      "id": "idPage1",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 749.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 164.0,
+        "h": 112.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 177.5,
+        "w": 164.0,
+        "h": 112.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/btn_one_nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage1/Sprite#idJianTou1",
+      "id": "idJianTou1",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 82.0,
+        "y": -10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 624.5,
+        "y": 288.5,
+        "w": 29.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/lianxu_jiantou.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage1/Sprite#idDayOver1",
+      "id": "idDayOver1",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 50.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 670.0,
+        "y": 236.5,
+        "w": 51.0,
+        "h": 50.0
+      },
+      "asset": "Res/UIPlay/DailyTask/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage2",
+      "id": "idPage2",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 637.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 164.0,
+        "h": 112.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 289.5,
+        "w": 164.0,
+        "h": 112.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/btn_two_nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage2/Sprite#idJianTou2",
+      "id": "idJianTou2",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 82.0,
+        "y": -10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 624.5,
+        "y": 400.5,
+        "w": 29.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/lianxu_jiantou.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage2/Sprite#idDayOver2",
+      "id": "idDayOver2",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 50.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 670.0,
+        "y": 341.5,
+        "w": 51.0,
+        "h": 50.0
+      },
+      "asset": "Res/UIPlay/DailyTask/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage3",
+      "id": "idPage3",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 525.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 164.0,
+        "h": 112.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 401.5,
+        "w": 164.0,
+        "h": 112.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/btn_three_nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage3/Sprite#idJianTou3",
+      "id": "idJianTou3",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 82.0,
+        "y": -10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 624.5,
+        "y": 512.5,
+        "w": 29.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/lianxu_jiantou.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage3/Sprite#idDayOver3",
+      "id": "idDayOver3",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 50.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 670.0,
+        "y": 460.5,
+        "w": 51.0,
+        "h": 50.0
+      },
+      "asset": "Res/UIPlay/DailyTask/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage4",
+      "id": "idPage4",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 413.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 164.0,
+        "h": 112.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 513.5,
+        "w": 164.0,
+        "h": 112.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/btn_four_nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage4/Sprite#idJianTou4",
+      "id": "idJianTou4",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 82.0,
+        "y": -10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 624.5,
+        "y": 624.5,
+        "w": 29.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/lianxu_jiantou.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage4/Sprite#idDayOver4",
+      "id": "idDayOver4",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 50.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 670.0,
+        "y": 572.5,
+        "w": 51.0,
+        "h": 50.0
+      },
+      "asset": "Res/UIPlay/DailyTask/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage5",
+      "id": "idPage5",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 301.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 164.0,
+        "h": 112.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 625.5,
+        "w": 164.0,
+        "h": 112.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/btn_five_nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage5/Sprite#idJianTou5",
+      "id": "idJianTou5",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 82.0,
+        "y": -10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 624.5,
+        "y": 736.5,
+        "w": 29.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/lianxu_jiantou.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage5/Sprite#idDayOver5",
+      "id": "idDayOver5",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 50.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 670.0,
+        "y": 684.5,
+        "w": 51.0,
+        "h": 50.0
+      },
+      "asset": "Res/UIPlay/DailyTask/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage6",
+      "id": "idPage6",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 189.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 164.0,
+        "h": 112.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 737.5,
+        "w": 164.0,
+        "h": 112.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/btn_six_nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage6/Sprite#idJianTou6",
+      "id": "idJianTou6",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 82.0,
+        "y": -10.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 29.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 624.5,
+        "y": 848.5,
+        "w": 29.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/lianxu_jiantou.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage6/Sprite#idDayOver6",
+      "id": "idDayOver6",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 50.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 670.0,
+        "y": 796.5,
+        "w": 51.0,
+        "h": 50.0
+      },
+      "asset": "Res/UIPlay/DailyTask/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage7",
+      "id": "idPage7",
+      "tag": "MenuItemImage",
+      "depth": 4,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 77.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 164.0,
+        "h": 112.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 849.5,
+        "w": 164.0,
+        "h": 112.0
+      },
+      "asset": "Res/UIPlay/LianXuChong/btn_seven_nor.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage7/Sprite#idJianTou7",
+      "id": "idJianTou7",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 557.0,
+        "y": 961.5,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Layer/Menu/MenuItemImage#idPage7/Sprite#idDayOver7",
+      "id": "idDayOver7",
+      "tag": "Sprite",
+      "depth": 5,
+      "relative": "RightBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "anchor": {
+        "x": 1.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 51.0,
+        "h": 50.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 670.0,
+        "y": 908.5,
+        "w": 51.0,
+        "h": 50.0
+      },
+      "asset": "Res/UIPlay/DailyTask/check.png",
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 49,
+    "inferred_anchor_count": 30,
+    "unknown_size_count": 16,
+    "visual_node_count": 34,
+    "visual_unknown_size_count": 11,
+    "visual_unknown_size_ratio": 0.323529
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "file": "assets/Model/Play/UIWinPageBase.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node",
+      "id": "",
+      "tag": "Node",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Sprite#idPageSprite",
+      "id": "idPageSprite",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 27.0,
+        "y": -2.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 117.0,
+        "h": 34.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 27.0,
+        "y": 1106.0,
+        "w": 117.0,
+        "h": 34.0
+      },
+      "asset": "Res/UIPlay/CardList/page.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Sprite#idPageSprite/LabelTTF#idPage",
+      "id": "idPage",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 85.5,
+        "y": 1123.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Sprite#idCountSprite",
+      "id": "idCountSprite",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 255.0,
+        "y": -2.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 117.0,
+        "h": 34.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 255.0,
+        "y": 1106.0,
+        "w": 117.0,
+        "h": 34.0
+      },
+      "asset": "Res/UIPlay/CardList/count.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Sprite#idCountSprite/LabelTTF#idTotalNum",
+      "id": "idTotalNum",
+      "tag": "LabelTTF",
+      "depth": 3,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 313.5,
+        "y": 1123.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Button#idPrePage",
+      "id": "idPrePage",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": -100.0,
+        "y": -350.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 220.0,
+        "y": 919.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": "idPrePage_OnTouch"
+    },
+    {
+      "path": "UI/Node/Button#idNextPage",
+      "id": "idNextPage",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 100.0,
+        "y": -350.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 420.0,
+        "y": 919.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "false",
+      "touchHandler": "idNextPage_OnTouch"
+    },
+    {
+      "path": "UI/Node/Sprite#idLeftArrow",
+      "id": "idLeftArrow",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 14.0,
+        "y": 569.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 32.0,
+        "h": 41.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": -2.0,
+        "y": 548.5,
+        "w": 32.0,
+        "h": 41.0
+      },
+      "asset": "Res/UIPlay/arrow-left.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Node/Sprite#idRightArrow",
+      "id": "idRightArrow",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 632.0,
+        "y": 569.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 32.0,
+        "h": 41.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 616.0,
+        "y": 548.5,
+        "w": 32.0,
+        "h": 41.0
+      },
+      "asset": "Res/UIPlay/arrow-right.png",
+      "visible": "false",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 10,
+    "inferred_anchor_count": 5,
+    "unknown_size_count": 5,
+    "visual_node_count": 8,
+    "visual_unknown_size_count": 4,
+    "visual_unknown_size_ratio": 0.5
+  }
+}

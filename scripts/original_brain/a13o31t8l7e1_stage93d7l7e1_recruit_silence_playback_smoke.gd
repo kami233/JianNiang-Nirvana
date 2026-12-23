@@ -1,0 +1,187 @@
+extends SceneTree
+const Adapter=preload("res://scripts/original_brain/original_battle_recruit_silence_projection_stage93d7l7e.gd")
+const Codec=preload("res://scripts/original_brain/original_battle_report_projection_stage93d7l5.gd")
+const Parser=preload("res://scripts/original_brain/original_fight_report_parser_stage93d6t6a.gd")
+var scene: Control
+var page: Control
+var watchdog: Timer
+var done: bool=false
+var checks: int=0
+var visual: bool=false
+func _initialize() -> void:
+    watchdog=Timer.new();watchdog.one_shot=true;watchdog.wait_time=180.0
+    root.add_child.call_deferred(watchdog);watchdog.timeout.connect(func():finish(3));watchdog.start.call_deferred();call_deferred("_run")
+func finish(code: int) -> void:
+    if done:return
+    done=true;call_deferred("_shutdown",code)
+func _shutdown(code: int) -> void:
+    if is_instance_valid(watchdog):watchdog.stop();watchdog.queue_free()
+    if is_instance_valid(scene):scene.call("_close_native_page");scene.queue_free()
+    for i in range(24):await process_frame
+    if is_instance_valid(scene) or is_instance_valid(page) or is_instance_valid(watchdog):push_error("93D7L7E1_CHECK_FAIL SHUTDOWN_OBJECTS");quit(2);return
+    if code==0:print("93D7L7E1_CLEAN_EXIT scene_freed=true page_freed=true watchdog_freed=true")
+    quit(code)
+func ck(ok: bool,tag: String) -> bool:
+    if not ok:
+        if is_instance_valid(page):print("93D7L7E1_DETAIL ",tag," ",JSON.stringify(page.call("snapshot")))
+        push_error("93D7L7E1_CHECK_FAIL "+tag);finish(2);return false
+    checks+=1;print("93D7L7E1_CHECK_PASS "+tag);return true
+func data(key: String) -> Variant:return JSON.parse_string(FileAccess.get_file_as_string(OS.get_environment(key)))
+func same(a: Variant,b: Variant) -> bool:
+    if a is Dictionary and b is Dictionary:
+        if a.size()!=b.size():return false
+        for k in a:
+            if not b.has(k) or not same(a[k],b[k]):return false
+        return true
+    if a is Array and b is Array:
+        if a.size()!=b.size():return false
+        for i in range(a.size()):
+            if not same(a[i],b[i]):return false
+        return true
+    if (a is int or a is float) and (b is int or b is float):return a==b
+    return typeof(a)==typeof(b) and a==b
+func shell() -> Array:
+    var out: Array=[]
+    for n in scene.get_children():
+        if n is CanvasItem and n.visible:out.append(n.get_instance_id())
+    return out
+func shot(n: String) -> bool:
+    if not visual:return true
+    await process_frame;await RenderingServer.frame_post_draw
+    var im: Image=root.get_texture().get_image()
+    return im!=null and not im.is_empty() and im.save_png(OS.get_environment("JN_O13_T8L7E1_SHOTS").path_join(n+".png"))==OK
+func snap() -> Dictionary:return page.call("snapshot")
+func hp_now() -> Dictionary:
+    var hp: Dictionary={}
+    for row in page.call("_runtime")["fighter"]["fighters"]:hp[str(int(row["data"]["m_pos"]))]=int(row["data"]["m_hp"])
+    return hp
+func frames_visible(rows: Array) -> bool:
+    for f in rows:
+        if f["visible"] and not str(f["frame"]).is_empty():return true
+    return false
+func bars_match() -> bool:
+    var rows: Dictionary=page.call("view_report")["rows"]
+    for row in page.call("_runtime")["fighter"]["fighters"]:
+        var d: Dictionary=row["data"];var k: String=str(int(d["m_pos"]))
+        if not rows.has(k) or absf(float(rows[k]["hp"])-100.0*float(d["m_hp"])/float(d["m_hp_max_orig"]))>0.001:return false
+    return true
+func glyph_match(e: Dictionary) -> bool:
+    var r: Dictionary=page.call("float_report_d")
+    for f in r["pool"]:
+        if f["visible"] and int(f["pos"])==int(e["target"]) and int(f["value"])==int(e["delta"]) and f["font"]==("green" if int(e["delta"])>0 else "red") and f["critical"]==e["critical"] and f["bound"] and int(f["glyphs"])==str(absi(int(e["delta"]))).length() and is_equal_approx(float(f["base"]),1.8 if e["critical"] else 1.0):return true
+    return false
+func _run() -> void:
+    visual=OS.get_environment("JN_O13_T8L7E1_VISUAL")=="1"
+    var p: RefCounted=Adapter.new();var actual: Dictionary=data("JN_O13_T8L7E1_ACTUAL")["results"];var oracle: Dictionary=data("JN_O13_T8L7E1_EXPECTED")
+    var cases: Array=data("JN_O13_T7A_CASES");var config: Dictionary=data("JN_O13_T6E_CONFIG")["config"];var vc: Dictionary=data("JN_O13_T7A_VISUAL_CONFIG");var overlay: Dictionary=data("JN_O13_T8L7E1_VISUAL_OVERLAY")
+    var fixture: Dictionary=data("JN_O13_T8L7E1_FIXTURE")
+    var card_id: int=int(fixture["card_id"]);var card_key: String=str(card_id);var card_cfg: Dictionary=fixture["config"]
+    if fixture["scope"]!="SYNTHETIC_VISUAL_FIXTURE_ONLY" or card_id not in [122201001,132201001,142201001,152201001,152202002] or int(card_cfg["c_profession"])!=2 or str(card_cfg["c_icon"])!=card_key or OS.get_environment("JN_O13_T8L7E1_CARD")!=card_key:finish(2);return
+    overlay["Cards"]={card_key:card_cfg}
+    for group in ["Cards","Fabaos"]:
+        for k in overlay[group]:
+            config[group][k]=int(overlay[group][k]["att_type"]);vc[group][k]=overlay[group][k]
+    vc["fonts"]=data("JN_O13_T7A_FONTS");vc["forms"]=cases[0]["visual"]["forms"]
+    scene=load("res://Main.tscn").instantiate() as Control;root.add_child(scene);await process_frame;await process_frame
+    if not ck(scene.get("_a5_ui_account")==null and scene.call("_result_entry_available_k7"),"FORMAL_MAIN_UNBOUND"):return
+    var initial_shell: Array=shell();var witness: Dictionary={};var total: int=0
+    for tag in oracle:
+        var ex: Dictionary=oracle[tag];var v: Dictionary=p.call("project_e",tag,"LOCAL_RECRUIT_SILENCE_TRIAL_V1");var decoded: Dictionary=Parser.parse_report(v.get("wire",""))
+        if not ck(same(v,actual[tag]) and v["wire"]==ex["wire"] and not decoded["has_drop_event"],tag+"_FRESH_WIRE"):return
+        # Rebuild only the first fighter record; old logic report remains intact.
+        var parts: PackedStringArray=str(v["wire"]).split(".")
+        var fighters: PackedStringArray=parts[0].split(";")
+        var fields: PackedStringArray=fighters[0].split(",")
+        if fields.size()!=8 or fields[2]!=Codec.new().b62(122201001):finish(2);return
+        fields[2]=Codec.new().b62(card_id);fighters[0]=",".join(fields);parts[0]=";".join(fighters)
+        var visual_wire: String=".".join(parts);var visual_decoded: Dictionary=Parser.parse_report(visual_wire)
+        var expected_report: Dictionary=decoded["report"].duplicate(true);expected_report["m_fighters"][0]["m_card_id"]=card_id
+        if visual_wire!=fixture["wires"][tag] or visual_decoded.is_empty() or not same(visual_decoded["report"],expected_report) or visual_decoded["has_drop_event"]:finish(2);return
+        var ok: bool=scene.call("_open_t7d3_report_preview",visual_decoded["report"].duplicate(true),config.duplicate(true),vc.duplicate(true),"PVC")
+        if ok:page=scene.get("native_page_layer") as Control
+        if not ck(ok and is_instance_valid(page) and page.name=="UIFight" and scene.get("_fight_result_owner_k7")==page and page.get_meta("result_entry_route_k7","")=="REPORT_PREVIEW",tag+"_NATIVE_OWNER"):return
+        page.set_process(false)
+        var shield: bool=int(ex["steps"][0]["type"]) in [8,9]
+        ok=page.call("configure_order_f1") and page.call("configure_buff_g") and page.call("configure_float_d")
+        if shield:ok=ok and page.call("configure_cast_e2")
+        var vr: Dictionary=page.call("view_report")
+        if not ck(ok and same(hp_now(),ex["initial_hp"]) and bars_match() and int(vr["rows"]["0"]["card_id"])==card_id and str(vr["rows"]["0"]["portrait_loaded"]).ends_with("/Cards/fight/"+card_key+"_0.png"),tag+"_VISUAL_CONFIG"):return
+        if not ck(page.call("preview_intro"),tag+"_INTRO"):return
+        var checkpoints: Array=[];var first: bool=true;var break_seen: bool=false
+        for e in ex["steps"]:
+            var before_hp: Dictionary=hp_now();var off: int=page.call("_runtime")["events"].size();var typ: int=int(e["type"])
+            for j in range(8):
+                if snap()["phase"]=="ACTIVE":break
+                if not page.call("step_order_f1"):finish(2);return
+            var s: Dictionary=snap();var ticket: int=int(s["ticket"]);var a: Dictionary=s["clock"]["active"];var action: Dictionary=s["clock"]["runtime"]["active"]["action"]
+            var label: String=tag+"_A"+str(ticket)
+            if not ck(s["phase"]=="ACTIVE" and ticket==checkpoints.size()+1 and int(s["round"])==int(e["round"]) and int(action["m_action_type"])==typ and int(action["m_fighter_pos"])==int(e["actor"]) and same(hp_now(),before_hp),label+"_ROUTE"):return
+            if typ in [8,9]:
+                var route: Dictionary=a["route"];var policy: Dictionary=a["policy"]
+                ok=s["mode"]=="CLOCK" and str(route["cast"]).ends_with("/TLShield_1") and int(a["gear_id"])==222211001 and same(a["targets"],[0]) and int(policy["shield"])==1
+                if not ck(ok and page.call("begin_cast_e2",ticket) and not page.call("local_recruit_e1",ticket),tag+"_SHIELD_BEGIN"):return
+                if not page.call("advance_cast_e2",ticket,60.0/135.0):finish(2);return
+                var ov: Dictionary=page.call("shield_overlay_report_e4")["overlay"]
+                if not ck(ov["portrait_visible"] and int(ov["portrait_layers"])>0 and ov["name"]=="铁胁木壳" and page.get("_portrait_tex_a")!=null and str(page.get("_portrait_tex_a").resource_path).ends_with("/Cards/Alats/"+card_key+"_0.png"),tag+"_CAST_PORTRAIT"):return
+                if not await shot(tag+"_Cast"):finish(2);return
+                ok=page.call("advance_cast_e2",ticket,80.0/135.0);var cast: Dictionary=page.call("cast_report_e2")["cast"];var cast_ok: bool=false
+                for l in cast["layers"]:
+                    if l["source"]=="TLHudun_LV1_shifang" and frames_visible(l["frames"]):cast_ok=true
+                if not ck(ok and cast_ok and page.call("status_enter_e",ticket,1,route["receiver"],policy["node"],policy["handler"]) and page.call("receiver_art_e2",ticket,1,4.0) and frames_visible(page.call("cast_report_e2")["receiver_art"]["1"]["frames"]),tag+"_CAST_RECEIVER_ART"):return
+                if not ck(page.call("advance_cast_e2",ticket,1.0) and same(hp_now(),before_hp) and page.call("status_report_e")["shields"].is_empty() and not page.call("finish_cast_e2",ticket),tag+"_NO_NATIVE_RECRUIT"):return
+                OS.set_environment("JN_O13_T8L7E1_EXPLICIT_TEST","0");var denied: bool=not page.call("local_recruit_e1",ticket);OS.set_environment("JN_O13_T8L7E1_EXPLICIT_TEST","1")
+                if not ck(denied and not page.call("local_recruit_e1",ticket+1) and page.call("local_recruit_e1",ticket) and not page.call("local_recruit_e1",ticket) and same(hp_now(),e["hp"]) and glyph_match(e) and bars_match(),tag+"_LOCAL_RECRUIT_ONCE"):return
+                if not ck(page.call("status_leave_e",ticket,1,route["receiver"],policy["node"],policy["handler"]) and not page.call("status_leave_e",ticket,1,route["receiver"],policy["node"],policy["handler"]) and same(page.call("_runtime")["stacks"]["0"]["stacks"]["SSDisableAttack"],[222211001]) and page.call("status_report_e")["shields"]["0"]["tag"]==200,tag+"_RECEIVER_LEAVE"):return
+                var loop_dur: float=float(page.call("status_report_e")["shields"]["0"]["duration"])
+                if not ck(page.call("tick_status_e",(loop_dur+4.0)/30.0) and frames_visible(page.call("status_report_e")["shields"]["0"]["frames"]) and is_equal_approx(float(page.call("status_report_e")["shields"]["0"]["frame"]),4.0),tag+"_SHIELD_LOOP"):return
+                if not await shot(tag+"_Recover"):finish(2);return
+                if not ck(page.call("finish_cast_e2",ticket) and not page.call("finish_cast_e2",ticket) and page.call("cast_report_e2")["cast"].is_empty(),tag+"_SHIELD_FINISH"):return
+            elif typ==71:
+                var route: Dictionary=a["route"];var path: String=route["cast"]
+                if not ck(s["mode"]=="OBSERVED" and str(path).ends_with("/TLJamming_1") and same(a["targets"],[6,6] if e["mark"] else [6]) and not page.call("local_recruit_e1",ticket),tag+"_SILENCE_ROUTE"):return
+                if not ck(page.call("root_order_f1",ticket,path,0.95,"chenmo") and not page.call("root_order_f1",ticket,path,0.95,"chenmo") and same(hp_now(),before_hp),tag+"_SILENCE_MARK_ONCE"):return
+                var buffs: Dictionary=page.call("buff_report_g")["buffs"]
+                var mark_ok: bool=buffs.has("6")==bool(e["mark"])
+                if e["mark"]:mark_ok=mark_ok and buffs["6"]["kind"]=="chenmo" and int(buffs["6"]["tag"])==100 and page.call("tick_float_d",4.0/30.0) and frames_visible(page.call("buff_report_g")["buffs"]["6"]["leaves"])
+                if not ck(mark_ok,tag+"_SILENCE_VISUAL"):return
+                if not ck(page.call("root_order_f1",ticket,path,0.8,"hurt") and not page.call("root_order_f1",ticket,path,0.8,"hurt") and glyph_match(e) and bars_match() and same(hp_now(),e["hp"]),tag+"_SILENCE_HURT"):return
+                if not await shot(tag+"_Hit"):finish(2);return
+                if not ck(page.call("root_order_f1",ticket,path,0.99,"kill") and page.call("end_root_f1",ticket,path) and page.call("finish_order_f1",ticket) and not page.call("finish_order_f1",ticket),tag+"_SILENCE_FINISH"):return
+            else:
+                if not ck(typ==2 and s["mode"]=="CLOCK" and page.call("preview_advance",ticket,1.0) and glyph_match(e) and same(hp_now(),e["hp"]) and bars_match(),label+"_NORMAL_HP"):return
+                page.call("sync_order_f1")
+                if shield and not break_seen:
+                    var st: Dictionary=page.call("status_report_e")
+                    if not ck(int(e["target"])==0 and st["shields"].is_empty() and st["breaks"].has("0") and page.call("tick_status_e",6.0/30.0) and frames_visible(page.call("status_report_e")["breaks"]["0"]["frames"]),tag+"_BREAK_VISUAL"):return
+                    if not await shot(tag+"_Break"):finish(2);return
+                    if not ck(page.call("tick_status_e",2.0) and page.call("status_report_e")["breaks"].is_empty() and same(page.call("_runtime")["stacks"]["0"]["stacks"]["SSDisableAttack"],[222211001]),tag+"_BREAK_NO_STACK_POP"):return
+                    break_seen=true
+                if not page.call("preview_finish",ticket):finish(2);return
+            var delta: Array=[];var death: Array=[];var marks: int=0;var gear_finishes: int=0
+            for ev in page.call("_runtime")["events"].slice(off):
+                match ev["kind"]:
+                    "hp":delta.append({"pos":ev["pos"],"delta":ev["value"],"critical":ev["critical"]})
+                    "death":death.append(ev["pos"])
+                    "buff_visual":
+                        if ev["value"]=="chenmo":marks+=1
+                    "finish_gear":gear_finishes+=1
+            var cp: Dictionary={"hp":hp_now(),"delta":delta,"death":death,"visual_marks":marks,"gear_finishes":gear_finishes}
+            if not ck(same(cp,ex["checkpoints"][checkpoints.size()]) and snap()["phase"]=="ACTION_READY" and (not first or not page.call("_row_b","0").has("index")),label+"_CHECKPOINT"):return
+            checkpoints.append(cp);first=false;total+=1
+            if not page.call("tick_float_d",1.0):finish(2);return
+            await process_frame
+        for j in range(8):
+            if snap()["phase"]=="TAIL":break
+            if not page.call("step_order_f1"):finish(2);return
+        if not ck(page.call("preview_tail",1.2) and snap()["phase"]=="PLAYBACK_COMPLETE" and same(hp_now(),ex["final_hp"]) and (not shield or break_seen),tag+"_FINAL_HP"):return
+        if not ck(not snap()["settlement_authorized"] and not page.get("_drop_ready_d2") and not is_instance_valid(page.get("_result_panel_d3")) and scene.get("_a5_ui_account")==null,tag+"_NO_SETTLEMENT"):return
+        if not await shot(tag+"_Final"):finish(2);return
+        witness[tag]={"wire":visual_wire,"original_logic_wire":v["wire"],"visual_card_id":card_id,"checkpoints":checkpoints,"final_hp":hp_now(),"phase":snap()["phase"],"explicit_recruit":shield,"shield_break":break_seen,"jamming_art_held":true,"native_receiver_end_certified":false,"settlement_authorized":false}
+        scene.call("_close_native_page");await process_frame;await process_frame
+        if not ck(not is_instance_valid(page) and scene.get("native_page_layer")==null and scene.call("_result_entry_available_k7") and same(initial_shell,shell()),tag+"_CLOSE_RESTORE"):return
+    if not ck(total==22 and witness.size()==6,"ACTION_COUNT"):return
+    var f: FileAccess=FileAccess.open(OS.get_environment("JN_O13_T8L7E1_WITNESS"),FileAccess.WRITE)
+    if f==null:finish(2);return
+    f.store_string(JSON.stringify(witness));f.close()
+    if not ck(FileAccess.file_exists(OS.get_environment("JN_O13_T8L7E1_WITNESS")),"WITNESS_WRITTEN"):return
+    print("93D7L7E1_PASS checks="+str(checks));finish(0)

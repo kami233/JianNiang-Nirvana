@@ -1,0 +1,415 @@
+{
+  "source": "Model/Play/GuildSkill/UIGuildSkillCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UIGuildSkillCell"
+    },
+    "props": {
+      "Content": {
+        "w": "640",
+        "h": "130"
+      }
+    },
+    "children": [
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idLayer"
+        },
+        "props": {
+          "Content": {
+            "w": "640",
+            "h": "130"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idBack"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UICellBack/cellBack_Style1_nor.png"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idBackgroundSel",
+              "visible": "false",
+              "zOrder": "3"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UICellBack/cellBack_sel_hui.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idSkillHead"
+            },
+            "props": {
+              "Frame": {
+                "file": ""
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "94",
+                "y": "66"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idIconBack"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "94",
+                "y": "66"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/head-back.png"
+              },
+              "Scale": {
+                "x": "1",
+                "y": "1"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "ProgressTimer",
+            "attrs": {
+              "id": "idSkillProgress",
+              "progressType": "bar",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "-61",
+                "y": "-32"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "MidPoint": {
+                "x": "0",
+                "y": "1"
+              },
+              "ChangeRate": {
+                "x": "1",
+                "y": "0"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "zOrder": "-1"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Left",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/GuildSkill/upgrade_di.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelBMFont",
+                "attrs": {
+                  "id": "idEXPValue",
+                  "text": "",
+                  "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              }
+            ],
+            "sprite_child": {
+              "tag": "Sprite",
+              "attrs": {},
+              "props": {
+                "Frame": {
+                  "file": "Res/UIPlay/GuildSkill/upgrade_top.png"
+                }
+              },
+              "children": []
+            }
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "90",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/prop-money.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idDonateMoney",
+              "text": "",
+              "fontSize": "20",
+              "color": "fefee9",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "136",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idDonate",
+              "touchEnabled": "true",
+              "swallowsTouches": "false",
+              "touchHandler": "idDonate_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "118",
+                "y": "-36"
+              },
+              "PreSize": {
+                "w": "105",
+                "h": "38"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "捐 献",
+                "file": "Res/UIPlay/btn-3-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-3-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-3-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "200",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/gold.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idUpLevelGold",
+              "text": "",
+              "fontSize": "20",
+              "color": "fefee9",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "240",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idUpLevel",
+              "touchEnabled": "true",
+              "swallowsTouches": "false",
+              "touchHandler": "idUpLevel_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "228",
+                "y": "-36"
+              },
+              "PreSize": {
+                "w": "105",
+                "h": "38"
+              },
+              "Normal": {
+                "fntFile": "Res/UIFont/25haohan.fnt",
+                "text": "升 级",
+                "file": "Res/UIPlay/btn-3-nor.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-3-sel.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-3-dis.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idSkillLevel",
+              "fntFile": "Res/UIFont/zhujiemiantili20haowei.fnt"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "53",
+                "y": "28"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idSkillName",
+              "fontSize": "25",
+              "color": "fefee9"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "-155",
+                "y": "37"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idSkillGift",
+              "text": "",
+              "fontSize": "20",
+              "color": "ffe38c",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "-155",
+                "y": "-15"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idSkillGiftNum",
+              "text": "",
+              "fontSize": "20",
+              "color": "ffe38c",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "-70",
+                "y": "-15"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

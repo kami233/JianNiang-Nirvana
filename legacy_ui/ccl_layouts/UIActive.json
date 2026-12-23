@@ -1,0 +1,301 @@
+{
+  "source": "Model/Play/Active/UIActive.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIActive",
+      "passThrough": "false",
+      "touchEnabled": "true"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "140"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-110"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/bk.jpg"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "zOrder": "111"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "-240"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "260"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "-10"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Active/bk-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LuaTableView",
+            "attrs": {
+              "id": "idTitleView",
+              "direction": "0",
+              "cellTemplate": "UIActiveCell",
+              "updateHandler": "Active_Update",
+              "cellTouchHandler": "Active_Touch",
+              "bounces": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "30",
+                "y": "-178"
+              },
+              "ViewSize": {
+                "w": "91%",
+                "h": "116"
+              },
+              "CellSize": {
+                "w": "120",
+                "h": "116"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idLeftArrow",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "14",
+                "y": "55%"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/arrow-left.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idRightArrow",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "628",
+                "y": "55%"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/arrow-right.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "-74"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Active/gold_bg.png"
+              },
+              "PreSize": {
+                "w": "580",
+                "h": "25"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idGoldSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "50",
+                "y": "56"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/gold.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idGold",
+                  "fontSize": "20",
+                  "text": "-1",
+                  "color": "fffbf0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "40",
+                    "y": "12"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idMoneySprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "250",
+                "y": "56"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/prop-money.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idMoney",
+                  "fontSize": "20",
+                  "text": "-1",
+                  "color": "fffbf0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "40",
+                    "y": "12"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "ScrollView",
+        "attrs": {
+          "id": "idActiveView",
+          "direction": "0",
+          "touchHandler": "idActiveView_OnTouch",
+          "ignoreAnchor": "false"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-230"
+          },
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-200"
+          },
+          "ViewSize": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idBack",
+          "touchHandler": "idBack_OnTouch",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "90",
+            "y": "60"
+          },
+          "PreSize": {
+            "w": "132",
+            "h": "64"
+          },
+          "Normal": {
+            "fntFile": "Res/UIFont/30haohan.fnt",
+            "text": "关闭",
+            "file": "Res/UIPlay/btn-1-nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-1-sel.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/btn-1-dis.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

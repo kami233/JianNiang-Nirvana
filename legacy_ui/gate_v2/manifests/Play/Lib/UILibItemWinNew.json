@@ -1,0 +1,350 @@
+{
+  "file": "assets/Model/Play/Lib/UILibItemWinNew.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win",
+      "id": "",
+      "tag": "Win",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 130.0,
+        "h": 240.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 898.0,
+        "w": 130.0,
+        "h": 240.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "UILibItemWinNew_OnTouch"
+    },
+    {
+      "path": "UI/Win/Sprite#idSpriteBack",
+      "id": "idSpriteBack",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1018.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idSprite",
+      "id": "idSprite",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1018.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idRace",
+      "id": "idRace",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 13.0,
+        "y": 87.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 13.0,
+        "y": 931.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "fasle",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon1",
+      "id": "idStarCon1",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 50.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 957.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon2",
+      "id": "idStarCon2",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 28.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 979.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon3",
+      "id": "idStarCon3",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": 6.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1001.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon4",
+      "id": "idStarCon4",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": -16.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1023.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idStarCon5",
+      "id": "idStarCon5",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Left",
+      "xml_pos": {
+        "x": 17.0,
+        "y": -38.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 22.0,
+        "h": 22.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 6.0,
+        "y": 1045.0,
+        "w": 22.0,
+        "h": 22.0
+      },
+      "asset": "Res/UIPlay/CardList/star-nor.png",
+      "visible": "false",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Win/Sprite#idColor",
+      "id": "idColor",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 65.0,
+        "y": 1018.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 11,
+    "inferred_anchor_count": 9,
+    "unknown_size_count": 5,
+    "visual_node_count": 9,
+    "visual_unknown_size_count": 4,
+    "visual_unknown_size_ratio": 0.444444
+  }
+}

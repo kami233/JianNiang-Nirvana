@@ -1,0 +1,333 @@
+{
+  "boundary": {
+    "equipped_repair_requires_enchant_closure": true,
+    "master_blocked": 14,
+    "real_hp_write": false,
+    "real_network": false,
+    "real_player": false,
+    "real_timer": false,
+    "real_ui": false
+  },
+  "fixture_colors": {
+    "145101001": "purple",
+    "151102002": "orange",
+    "151102013": "orange"
+  },
+  "notes": [
+    "Repair HP helper has different equipped branch; no fabricated enchant inputs.",
+    "UpdatePosMsg has no max clamp, timer does.",
+    "Sync ignores wire max, no event for unknown card, one event per known card.",
+    "OnSSQuickMaintain helper not wired by SendSSQuickMaintain; do not claim direct repair HP completion.",
+    "Completion request intent only, no session, no animation or actual scheduler.",
+    "Source CreateCardInfo casing and argument discrepancies remain unresolved; existing reward stage not changed."
+  ],
+  "repair": {
+    "color_N": {
+      "blue": 1.0,
+      "green": 0.9,
+      "orange": 1.2,
+      "purple": 1.1,
+      "white": 0.8
+    },
+    "normal_time_T": [
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "tick_seconds": 1,
+    "vip_levels": [
+      0,
+      0,
+      1,
+      4,
+      6
+    ],
+    "wait_initial_open": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "source_function_anchors": {
+    "GPlayHelper.lua": {
+      "GetHpAttandDefNum": [
+        "GCard:GetExternBuffListWithForm(cardinfo,otherFabaos,formidx)",
+        "GCard:GetCardFabaoInistID(cardinfo.m_card_inst_id)",
+        "addFormsNum.hp = addFormsNum.hp*0",
+        "GFabao:GetFabaosBuffList(fbsid)",
+        "GFabao:GetFabaosBuffNumList(fbsid)",
+        "math.floor((cardinfo.hp+fbAddNum.hp)*((1+tab.hp_max+fbTab.hp)+tab.hp_max_relation)+addFormsNum.hp)",
+        "math.floor(cardinfo.hp*(1+tab.hp_max)*(1+tab.hp_max_relation)+addFormsNum.hp)"
+      ]
+    },
+    "Play/CardDesc/NTSyncCardDataNotify.lua": {
+      "OnScriptRecv": [
+        "stream:ReadUShort()",
+        "_cards.m_card_inst_id,_cards.m_card_NowHp,_cards.m_NowDamagedState,_cards.m_NowMaxHp = stream:Read(EMGNDT_UINT,EMGNDT_UINT,EMGNDT_UCHAR,EMGNDT_UINT)",
+        "table.insert(_packetRecv.m_cards,_cards)"
+      ]
+    },
+    "Play/HeadInfo/SCHeadInfo.lua": {
+      "OnNewCardDataNotify": [
+        "m_card_inst_id;",
+        "m_card_NowHp;",
+        "m_NowDamagedState;",
+        "GCard:GetCardByInstId(card_inst_id)",
+        "if cardInfo == nil then",
+        "cardInfo.m_NowHp = nowHP;",
+        "cardInfo.m_NowDamagedState = nowDamagedState;",
+        "GActive:DispatchEvent(\"Event_XueLiang_Changed\")"
+      ],
+      "ReceiveSyncCardDataNotify": [
+        "Model.Play.CardDesc.NTSyncCardDataNotify:Create()",
+        "self:OnNewCardDataNotify(tnt)",
+        "self:StartReceive(\"NTSyncCardDataNotify\",nt,\"Main\")"
+      ]
+    },
+    "Play/Master/SCCard.lua": {
+      "SetCardNowXueLiangByInstId": [
+        "if self.m_cards[i].m_card_inst_id == cardinstid then",
+        "self.m_cards[i].m_NowHp = nowHp;",
+        "break;"
+      ]
+    },
+    "Play/Master/SCFabao.lua": {
+      "GetFabaosBuffList": [
+        "GetFabaoEnchantPropType1",
+        "color ~= \"gray\"",
+        "str == \"hp_max+\"",
+        "tmpTab.hp = tmpTab.hp + val",
+        "tmpTab.hp = tmpTab.hp / 100"
+      ],
+      "GetFabaosBuffNumList": [
+        "GetFabaoEnchantPropType",
+        "color ~= \"gray\"",
+        "str == \"fixed_hp_max+\"",
+        "tmpTab.hp = tmpTab.hp + val"
+      ]
+    },
+    "Play/Master/SCForm.lua": {
+      "IsCardUsing": [
+        "return c-1",
+        "return self:IsCardUsingInExpedition(cardinstid)"
+      ]
+    },
+    "Play/Master/SCRepair.lua": {
+      "OnActivate": [
+        "_G.GRepair = self",
+        "m_needVipLv=0,m_pos=0",
+        "m_needVipLv=0,m_pos=1",
+        "m_needVipLv=1,m_pos=2",
+        "m_needVipLv=4,m_pos=3",
+        "m_needVipLv=6,m_pos=4",
+        "scheduleScriptFunc(function(dt) self:UpdateTimer(dt) end, 1, false)"
+      ],
+      "OnDeactivate": [
+        "scheduler:unscheduleScriptEntry(self.m_timerEntry)"
+      ],
+      "OnSSQueryMaintainTackBackCard": [
+        "tss.m_codeRet == tss.m_codeMaintain",
+        "self:UpdatePosMsg(pos+1,cardInstID,remainSecond,hpInit,false)",
+        "tss.m_codeRet == tss.m_codeWaitMaintain",
+        "self:UpdateWaitPosMsg(cards.m_idx+1,cards.m_card_inst_id,cards.m_slot_opened)",
+        "tss.m_codeRet == tss.m_codeMaintainInfo",
+        "self:UpdateWaitPosMsg(cards.m_idx+1,cards.m_card_inst_id,cards.m_slot_opened)",
+        "self:UpdatePosMsg(pos+1,cardInstID,remainSecond,hpInit,false)",
+        "GActive:DispatchEvent(\"Event_Maintain_Changed\")"
+      ],
+      "OnSSQuickMaintain": [
+        "tss.m_packetSend.m_card_inst_id",
+        "self.m_waitmaintain_data[i].m_card_inst_id = self.m_waitmaintain_data[i+1].m_card_inst_id",
+        "self.m_waitmaintain_data[count].m_card_inst_id = 0",
+        "GActive:DispatchEvent(\"Event_Maintain_Changed\")"
+      ],
+      "SendSSQuickMaintain": [
+        "ss.m_packetSend.m_card_inst_ids = instIds",
+        "handlerRet(tss); self:RemoveSession(\"SSQuickMaintain\")"
+      ],
+      "UpdatePosMsg": [
+        "m_remain_second = m_remain_second",
+        "m_card_inst_id\t = m_card_inst_id",
+        "m_Hp_Init_      = hpInit",
+        "if m_card_inst_id == 0 then",
+        "m_hpAddS = 0",
+        "m_norTime = 0",
+        "m_cardMaxXueLiang = 0",
+        "self:getCardNeedMainTainTime(cardInfo)",
+        "self:getCardMaxXueLiang(cardInfo)",
+        "m_cardMaxXueLiang = maxXueLiang",
+        "maxXueLiang-self.m_Maintain[pos].m_Hp_Init_",
+        "needXiuFuXueLiang/norTime",
+        "(norTime-m_remain_second) * self.m_Maintain[pos].m_hpAddS",
+        "math.ceil(self.m_Maintain[pos].m_Hp_Init_+xiufuedXueLiang)"
+      ],
+      "UpdateTimer": [
+        "for i=1,5 do",
+        "m_card_inst_id ~= 0",
+        "m_remain_second >= -1",
+        "m_remain_second = self.m_Maintain[i].m_remain_second-1",
+        "math.ceil(self.m_Maintain[i].m_hpAddS+cardInfo.m_NowHp)",
+        "if maxXueLiang < xuyaoXueLiang then",
+        "GCard:SetCardNowXueLiangByInstId",
+        "m_remain_second < -1",
+        "self.m_sessions[\"SSQueryMaintainTackBackCard\"]",
+        "inShowAnim  ~= 1",
+        "GBaseInfo:DispatchEvent(\"Event_WeiXiu_Over\")",
+        "self:StartSession(\"SSQueryMaintainTackBackCard\",ss,\"Main\")"
+      ],
+      "UpdateWaitPosMsg": [
+        "m_card_inst_id = m_card_inst_id",
+        "m_slot_opened = open"
+      ],
+      "getCardInMaintain": [
+        "maintainObj.m_needVipLv  <= GBaseInfo:GetVipLevel()",
+        "maintainObj.m_card_inst_id == card_inst_id"
+      ],
+      "getCardInWaitMaintain": [
+        "maintainObj.m_slot_opened == true",
+        "maintainObj.m_card_inst_id == card_inst_id"
+      ],
+      "getCardMaxXueLiang": [
+        "GForm:IsCardUsing(cardInfo.m_card_inst_id)",
+        "GetHpAttandDefNum(cardInfo,nil,isUsing)",
+        "return tmpData.hp"
+      ],
+      "getCardNeedMainTainTime": [
+        "(maxXueLiang - cardInfo.m_NowHp) / maxXueLiang",
+        "T=10;",
+        "T=12;",
+        "T=14;",
+        "T=16;",
+        "T=18;",
+        "N = 0.8;",
+        "N = 0.9;",
+        "N = 1.0;",
+        "N = 1.1;",
+        "N = 1.2;",
+        "math.ceil((level/5.0+(level/20.0)^3)*(N*(T-9.0)/5.0)*(-1.2*M^2+3.0*M+0.1)) + 10.0"
+      ]
+    },
+    "Play/SelectForm/UISelectForm.lua": {
+      "refCardState": [
+        "IsSpecialForm(self) == true",
+        "self.m_isInFight == true",
+        "for pos = 1, 6 do",
+        "slot:refRepairState()",
+        "GCard:GetExternBuffListWithForm(info,nil,self.m_form_idx)",
+        "math.modf(info.hp*(1+tab.hp_max)*(1+tab.hp_max_relation))",
+        "local nowXueLiang = info.m_NowHp",
+        "slot:SetHp(nowXueLiang,maxXueLiang)",
+        "if nowXueLiang == maxXueLiang then",
+        "slot:SetRepair(1)"
+      ]
+    },
+    "Play/SelectForm/UISelectFormCard.lua": {
+      "refRepairState": [
+        "GRepair:getCardInWaitMaintain(instid) == true or GRepair:getCardInMaintain(instid) == true",
+        "SetRepair(self,4)",
+        "SetRepair(self,info.m_NowDamagedState)"
+      ]
+    }
+  },
+  "source_sha": {
+    "assets/Model/Base/EventDispatcher.lua": "5052CC97199D636A8AC7B48EDABB27ED13EFF294B62FC0AF6C42AAEA6F0F793E",
+    "assets/Model/Base/NTBase.lua": "D89F2F7CB9CC1C0B47A38F677CC9D95F06F1C7C78690525848B4F552FF00BF9E",
+    "assets/Model/Base/SCBase.lua": "BE3A46E5E07080350701181898CAC0E1CADB292CF84BADD1D22E5FFF9D85297C",
+    "assets/Model/Base/SSBase.lua": "31BA04DDFDD9D5CE96C5AA11805DDD78B943B43C06BADD73601FB298BEBEABBD",
+    "assets/Model/Config/CardDesc.lua": "7DFD4C5BFBA0EDE0C88A7292B6B8C69C255DCAA1970FE7070BF959A88A9D402C",
+    "assets/Model/Config/CardDesc/p14510100.lua": "5C2102A42B2B3ED0EC59832676121AB2FBDC347D7B0BBEED8A96482181B31699",
+    "assets/Model/Config/CardDesc/p15110200.lua": "9312C6B2D000EE45B7B2F5590AEA45D18D8B13550A374EDA354482898028632E",
+    "assets/Model/Config/CardDesc/p15110201.lua": "1FF9B9CCCD5A6DB7AB1FE595A1AA7965CA02DE3D965D8BE9253FC47B54D373FD",
+    "assets/Model/Config/Cards.lua": "7DFE79254956A1BDB311F7E83DE09454B3712B7D04E244C19066E06A5F9997BF",
+    "assets/Model/Config/Cards/p5374111.lua": "3CEDF70FFDFBC60B4CE98A1C3981908F9BF0153DC699217975898384AA4AA684",
+    "assets/Model/Config/Cards/p5596370.lua": "E4987FFE39369FF5A0818BE2A28D0F1D5870AFBAB1A91D6B1251FB9923677D28",
+    "assets/Model/Config/Fabaos/p6909718.lua": "D0AF61EB0145F32EF9BBBB493718E4146A337B95036D357FE86FC0A0D4F65FB4",
+    "assets/Model/Config/GlobalIntParams.lua": "83BEC70485E233A95BDEEAE4D66FD31687CC8E6487AD66F0FE6BA6872CAD091F",
+    "assets/Model/Config/ImageLib.lua": "130B784D4CDAE38E0A83EECD98899D95C7F2CED5DB897893E4D27559C1868D17",
+    "assets/Model/Config/ImageLib2.lua": "C5678B729DFD1BC7C55B3FA71E18AFA5151F9987CF98100908875A942E269A71",
+    "assets/Model/Config/JuBaoPen.lua": "C2437AF2B14F2CB271E453425F0D7D6ECAE7EC289266D07FC95A6828A6A4495B",
+    "assets/Model/Config/Levels.lua": "97A2916FA36BE20A01360BF6366CC0DAD81E27E17872F79C6C7ADDBE27416260",
+    "assets/Model/Config/Recipes/p38159718.lua": "3C90084E1E7FC6F7767E8DE6D750A43BC93F40DC3904C771306CE431AE2C8B4A",
+    "assets/Model/Config/SoulCombinations.lua": "A0A4F125FEEC3A99B455B466622DC2955FE36FED926C5CEFBC5C88552F7452C1",
+    "assets/Model/DBLogin.lua": "A6ED2C1BC18396526469C4A54D3F112206587229D526B8D79C97EF409F513898",
+    "assets/Model/Fight/SCFight.lua": "C24B395CE6260BABB408D0DA6A7E41B68FF95B86777BBE99374DE22C8F19CA37",
+    "assets/Model/GPlayHelper.lua": "453A3F512F3287097ACBE0B4A908ED7C6DC3A264CFB83A2CB2DFD2EAD33A0E24",
+    "assets/Model/GameValues.lua": "402D5A2713ED1DEEC0E62C42C8B586F08EFC476CB77770B96102C73F406CED62",
+    "assets/Model/Login/AccLogin/SDKLogin.lua": "9265D80182D6F5BC079C8595C59269CCB4039370EEC6F859F09EC99580C9ABF9",
+    "assets/Model/Option/GameOption.lua": "FB11A2CD6BB116F955FC403F55D8BDE771B808DA46CF44B2E67F46A6CE3480B2",
+    "assets/Model/Option/OptionManager.lua": "596F24E1B66B0FF8B7DB4CAD3F0EFAE1DC6DCDC457ED794D68738429C1A2D6AC",
+    "assets/Model/Option/SystemOption.lua": "2239AF36EB1210B07B1867B2E6DEFE47C9B2788CD0963256122E9882478E853F",
+    "assets/Model/Option/VersionOption.lua": "F1266CFD5F0504C34458A8C1B42B5AD59E91D6E009ABDBB930AAB804DC52CC41",
+    "assets/Model/Play/ActiveGetGold/SCActiveGetGold.lua": "8A82688813A9716CC00E5390EA85EE78693D0276F26990ABFDD6AE0705CE1DC6",
+    "assets/Model/Play/ActiveGetGold/UIActiveGetGold.lua": "413D2E8CABD736ED2010793554A3A01EF27FF5F8A3AC888BBBFF95FF04676DFA",
+    "assets/Model/Play/ActiveGetGold/UIActiveGetGold.xml": "226961D2A525653604964839DA08E75FEFA6110094A5D6D62DA7E914F0B3C036",
+    "assets/Model/Play/AntiAddiction/UIAntiAddiction.lua": "89C70744517A842F5A41C9EB8889B078CFD2EBDF6B2DD588AD5FB12AB73EE122",
+    "assets/Model/Play/BattleEnemyList/SCBattleEnemyList.lua": "8DD8120B4556A8AC6EA82CED1A2ECF522032FA05776201D0A4193961BC27D51C",
+    "assets/Model/Play/BattleTabs/SCBattleTabs.lua": "CA256F043A4B0D394A2ACBF8043E2A52B515A4321AC6B91B536D0C3911AEABB0",
+    "assets/Model/Play/BottomMenu/SCBottomMenu.lua": "1D349B933929FF7723549F3B8F0C95F35F18D1CE9F1E69FBC3F694A35656E821",
+    "assets/Model/Play/CardDesc/NTSyncCardDataNotify.lua": "853268207F6E560149976880050CC941D4D692D131EC54C21F08741E69D5EF10",
+    "assets/Model/Play/CardDesc/SCCardDesc.lua": "8A8EAB7A7E7B6489C9D185979789D3B4FCD7B358F5D40561D7737CC253CAACDF",
+    "assets/Model/Play/CardDesc/UICardDesc.lua": "2A8A6324F665D6705350577E9C9BF7617F10B62B0794739AD50C92903BA9BED9",
+    "assets/Model/Play/CardList/UICardList.lua": "8A43C34B29FB61C7A96B74C9C204B282062B1EDDC5F74F2F69EC4BDA4E6959EA",
+    "assets/Model/Play/Chat/UIChat.lua": "7FD3FF3F73A777306C7D9FD9152E3F575BF428875E1D8E2E445198A07C4F4CED",
+    "assets/Model/Play/DeskTop/UIDeskTop.lua": "51D61D07B436C2603AF5BB87D8CB709D5CF80812DAC147E40C7665D2447DE43A",
+    "assets/Model/Play/FabaoEnhance/SCFabaoEnhance.lua": "365029C5A857A0A72B558CB8463FD820C833117C43512684A47E1AE2E5174FF5",
+    "assets/Model/Play/FormMain/SCFormMain.lua": "AB296FBD7FD5B9684471CE44F52F2ADF54C0A38294232CAC2DE13C0292984E30",
+    "assets/Model/Play/HeadInfo/SCHeadInfo.lua": "502B70B68F725FD90A98F62B7DFA466C165A36712DA1F21712C974C06C77178D",
+    "assets/Model/Play/MainMenu/SCMainMenu.lua": "9F0CC696F102DAEC17D0DED4998A14CDEBC9DCDC1B9176A6D13D8D2472960542",
+    "assets/Model/Play/Master/NTEnterResetPointNotify.lua": "EC7B50FEC41019D3C101B994A27B823B030859B826246F34ED7A4CB19FA6B8DD",
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+    "assets/Model/Play/Master/SCBook.lua": "E1D61550A7C5BB468B50A1C10D63AAD1C752DDC1F9B0B77522DCC8E220840A4E",
+    "assets/Model/Play/Master/SCCard.lua": "9B715C0B5664239018EC3B4C582B7DA1FD716F21104DEDA2040D8CF3F73727A2",
+    "assets/Model/Play/Master/SCChip.lua": "4B6FF12DB7E5C7500008DA094A7652ABE627931C2788B4278993F1E3F41F5121",
+    "assets/Model/Play/Master/SCFabao.lua": "216570FB99A918A962C8E7C0E6E7D2CC8771965BDC0D501DC1A0A41D92DEE3BF",
+    "assets/Model/Play/Master/SCForm.lua": "D3E95DBE3E957496465DA0A1FE4CD70DB046894BDF1FD3EFD211FFB0E1BFADF0",
+    "assets/Model/Play/Master/SCItem.lua": "61F956076DB9F92FC979785124BF4F2E24A05C9B8FA5529BC125D615768FC306",
+    "assets/Model/Play/Master/SCMaster.lua": "41ADCEBF3BD90C563EBFEDB5DC36CEE7115C5E0AA9F298F2231A88459CFD8D0E",
+    "assets/Model/Play/Master/SCPlunder.lua": "8B21174993EBFEFA0AE1A63D5B918C200A451BA3911EC0BF619F15D4EC8086F3",
+    "assets/Model/Play/Master/SCRecipe.lua": "F2A3B9979C2CCFC009124DB356AB9393E19BE53EBE51B19188AB1875B6A32EC9",
+    "assets/Model/Play/Master/SCRepair.lua": "089D2768D4F8328A3E2BC269C4D2C97038FA4D9E8811B49EC9A33B46AA4280D3",
+    "assets/Model/Play/Master/SSGetMyPlayer.lua": "B68F7DA9ACB8F41720396A3360C8C0EC9266BBF77ABBE53E3E9C7093696AFFDE",
+    "assets/Model/Play/Plunder/UIPlunder.lua": "6EDC23FB334CCAD99EF03BFD633B7C8AF9971BA2D6498415E5D0A0850DC81BDC",
+    "assets/Model/Play/PlunderChallenge/UIPlunderChallenge.lua": "D777E081ACFF39B61E44183E57B766FAD0E6D2756EC8CE6669EA56F30EC828C4",
+    "assets/Model/Play/QuickRepair/UIQuickRepair.lua": "AE4AB7908D2A27769F1A2CBC9C925FB997AE7D9B1964752D9452DF0057BBED70",
+    "assets/Model/Play/RankingTabs/SCRankingTabs.lua": "0FEE3475A2E7B67708E0D994C44570DA6947A1EB4C6E8123AB0574BED806554F",
+    "assets/Model/Play/Repair/SSOpenWaitMaintarnSlot.lua": "AD13BF55B3E9B7E6EA1B1222B2968AB40E0332D6D2F8CBB17726C0877D5E1A28",
+    "assets/Model/Play/Repair/SSQueryMaintain.lua": "C7E685B5ED7DF6D526C407636B54941A4B631E1BD1F3A345CDA8E7D20142D51A",
+    "assets/Model/Play/Repair/SSQueryMaintainQuick.lua": "49C2C0BB4D2D51409095F05EFBAE22722D77588B6A0870EFC96A6D9A3E545C80",
+    "assets/Model/Play/Repair/SSQueryMaintainTackBackCard.lua": "8348396FCF05C62F4540AE6848CB069C5EDFCE44E2854B9FDB33837439330887",
+    "assets/Model/Play/Repair/SSQueryWaitMaintain.lua": "F9DCA19E04A9B5D0687225F222FEADCDF539B859CBAE78754700FE23401F1456",
+    "assets/Model/Play/Repair/SSQuickMaintain.lua": "D747BB3369767B26BEAF28DB1CE0BA063A0708F251E24F51A4565E8840DE960C",
+    "assets/Model/Play/SelectForm/SCSelectForm.lua": "12EE9EB9CD49A39E5F80E47C1A6A42369BBEDFEE75A96FBA621F7095925D0C5F",
+    "assets/Model/Play/SelectForm/UISelectForm.lua": "585C9B0A3704793CD1ED759D0B56C9392D589B75A641D51189F8D3898A8CB5FF",
+    "assets/Model/Play/SelectForm/UISelectFormCard.lua": "ED96608F5926511FCF08591260507EF0481BB53681BF50F1D814B0909F6795DC",
+    "assets/Model/Play/TimedShop/SCTimedShop.lua": "E307532D19F7495C3171430A58B2BF6ED26C90916AA706B7E9075D8D05045525",
+    "assets/Model/Play/TimedShop/SSBuyTimedShopGoods.lua": "008EEF356F587D113BA484B4AC694D0B7BE44D882B05110DFC989E4C13521D61",
+    "assets/Model/Play/TimedShop/SSQueryTimedShop.lua": "2FD23C934B014857046373E0716A573FFB033555FBF6A76236E014980B479107",
+    "assets/Model/Play/TimedShop/SSRefreshTimedShop.lua": "B13D3A10F8695C380249E8961BFCE6EBA49583401D99419AE562FE8592A3E676",
+    "assets/Model/Play/TimedShop/TimedShop.xml": "C3A5448686813C1A1326D9FF620BD41F38C8FA9CD17BEC583C4803829A5553F8",
+    "assets/Model/Play/TimedShop/UITimedShop.lua": "EE4A67C35DF7155B64D0EF8028FE405476D8C9F1C006CD741F6C702AF5891898",
+    "assets/Model/Play/TimedShop/UITimedShop.xml": "479AF7C2B00F497D34B499F94CEEECA45847C089521F552FCBDC433CAEFF1E8F",
+    "assets/Model/Play/TimedShop/UITimedShopCell.lua": "A544345E3EDF23973737049E070A780DA436C862D55BAE430B75EB6BDFD4BF01",
+    "assets/Model/Play/TimedShop/UITimedShopCell.xml": "7B39A91439BCD938EF3EA7EC58BF06FA2A7FBED21B3B6E963529556E403DD8DA"
+  },
+  "stage": "A9Q",
+  "wire": {
+    "combined": 9004162,
+    "maintain": 9004160,
+    "op_ng": 2,
+    "quick_direct_ack": 1,
+    "sync_notify": 9003090,
+    "sync_row": [
+      "m_card_inst_id:uint",
+      "m_card_NowHp:uint",
+      "m_NowDamagedState:uchar",
+      "m_NowMaxHp:uint"
+    ],
+    "wait": 9004161
+  }
+}

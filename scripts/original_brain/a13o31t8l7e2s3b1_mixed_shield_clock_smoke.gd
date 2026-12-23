@@ -1,0 +1,187 @@
+extends SceneTree
+var scene: Control
+var page: Control
+var watchdog: Timer
+var done: bool=false
+var checks: int=0
+var visual: bool=false
+func _initialize() -> void:
+    watchdog=Timer.new();watchdog.one_shot=true;watchdog.wait_time=300.0
+    root.add_child.call_deferred(watchdog);watchdog.timeout.connect(func():finish(3));watchdog.start.call_deferred();call_deferred("_run")
+func finish(code: int) -> void:
+    if done:return
+    done=true;call_deferred("_shutdown",code)
+func _shutdown(code: int) -> void:
+    if is_instance_valid(watchdog):watchdog.stop();watchdog.queue_free()
+    if is_instance_valid(page):
+        page.call("prepare_shield_close_r2");await audio_drain_o2()
+    if is_instance_valid(scene):scene.call("_close_native_page");scene.queue_free()
+    for i in range(24):await process_frame
+    if is_instance_valid(scene) or is_instance_valid(page) or is_instance_valid(watchdog):push_error("93D7L7E2S3B1_CHECK_FAIL SHUTDOWN_OBJECTS");quit(2);return
+    await audio_drain_o2()
+    if code==0:print("93D7L7E2S3B1_CLEAN_EXIT scene_freed=true page_freed=true watchdog_freed=true")
+    quit(code)
+func audio_drain_o2() -> void:
+    var until: int=Time.get_ticks_msec()+350
+    while Time.get_ticks_msec()<until:
+        OS.delay_msec(8)
+        await process_frame
+func visible_layer_o2(a: Dictionary,source: String) -> bool:
+    for layer in a.get("layers",[]):
+        if layer["source"]!=source:continue
+        for leaf in layer["leaves"]:
+            if leaf["visible"] and not str(leaf["frame"]).is_empty():return true
+    return false
+func ck(ok: bool,tag: String) -> bool:
+    if not ok:
+        if is_instance_valid(page):
+            print("93D7L7E2S3B1_DETAIL FAILURE ",tag," snapshot=",JSON.stringify(page.call("snapshot"))," marks=",JSON.stringify(page.call("order_report_f1")["history"]))
+        push_error("93D7L7E2S3B1_CHECK_FAIL "+tag);finish(2);return false
+    checks+=1;print("93D7L7E2S3B1_CHECK_PASS "+tag);return true
+func data(key: String) -> Variant:return JSON.parse_string(FileAccess.get_file_as_string(OS.get_environment(key)))
+func same(a: Variant,b: Variant) -> bool:
+    if a is Dictionary and b is Dictionary:
+        if a.size()!=b.size():return false
+        for k in a:
+            if not b.has(k) or not same(a[k],b[k]):return false
+        return true
+    if a is Array and b is Array:
+        if a.size()!=b.size():return false
+        for i in range(a.size()):
+            if not same(a[i],b[i]):return false
+        return true
+    if (a is int or a is float) and (b is int or b is float):return a==b
+    return typeof(a)==typeof(b) and a==b
+func shell() -> Array:
+    var out: Array=[]
+    for n in scene.get_children():
+        if n is CanvasItem and n.visible:out.append(n.get_instance_id())
+    return out
+func shot(name_s: String) -> bool:
+    if not visual:return true
+    await process_frame;await RenderingServer.frame_post_draw
+    var im: Image=root.get_texture().get_image()
+    return im!=null and not im.is_empty() and im.save_png(OS.get_environment("JN_O13_T8L7E1_SHOTS").path_join(name_s+".png"))==OK
+# Only the existing renderer's clock may mutate the detached fighter state.
+# No manual clock progression or battle event writes.
+func hp_now() -> Dictionary:
+    var hp: Dictionary={}
+    for row in page.call("_runtime")["fighter"]["fighters"]:
+        hp[str(int(row["data"]["m_pos"]))]=int(row["data"]["m_hp"])
+    return hp
+func hp_bars_match(hp: Dictionary,initial: Dictionary) -> bool:
+    var rows: Dictionary=page.call("view_report")["rows"]
+    if rows.size()!=hp.size():return false
+    for k in hp:
+        if not rows.has(k) or absf(float(rows[k]["hp"])-float(hp[k])*100.0/float(initial[k]))>0.001:return false
+    return true
+func hp_events() -> Array:
+    var out: Array=[]
+    for e in page.call("float_report_d")["history"]:
+        out.append({"pos":int(e["pos"]),"value":int(e["value"]),"critical":e["critical"],"kind":e["kind"],"font":e["font"]})
+    return out
+func snapshot_now() -> Dictionary:return page.call("snapshot")
+func ordered_marks(start: int) -> Array:
+    var rows: Array=[]
+    for e in page.call("order_report_f1")["history"].slice(start):
+        if e["kind"]=="effect" and e["value"] in ["pojia","dingshen"]:
+            var row: Dictionary={"pos":int(e["pos"]),"kind":e["value"]}
+            if not rows.has(row):rows.append(row)
+    return rows
+func visible_art(tree: String) -> bool:
+    for l in page.call("art_report_f2")["layers"]:
+        if l["tree"]!=tree:continue
+        for leaf in l["leaves"]:
+            if leaf["visible"] and not str(leaf["frame"]).is_empty():return true
+    return false
+func _run() -> void:
+    var oracle: Dictionary=data("JN_O13_T8L7E2S3B1_FIXTURES")
+    var cases: Array=data("JN_O13_T7A_CASES");var config: Dictionary=data("JN_O13_T6E_CONFIG")["config"];var vc: Dictionary=data("JN_O13_T7A_VISUAL_CONFIG")
+    vc["fonts"]=data("JN_O13_T7A_FONTS");vc["forms"]=cases[0]["visual"]["forms"]
+    var gc: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://legacy_ui/original_brain/s2b3a_gear_catalog.json"))["gears"]
+    var cc: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://legacy_ui/original_brain/s2b2_portrait_catalog.json"))["cards"]
+    var art: Dictionary=data("JN_O13_T8L7E2A_DATA");var comp: Dictionary=data("JN_O13_T8L7E2B_DATA");var docs: Dictionary=data("JN_O13_T7B_TIMELINE")["documents"]
+    scene=load("res://Main.tscn").instantiate() as Control;root.add_child(scene);await process_frame;await process_frame
+    if not ck(scene.get("_a5_ui_account")==null and scene.call("_result_entry_available_k7"),"FORMAL_MAIN_UNBOUND"):return
+    var initial_shell: Array=shell();var witness: Dictionary={}
+    for tag in ["MIX_GUN_MISSILE","MIX_MISSILE_AIR"]:
+        var ex: Dictionary=oracle[tag];var tr: Dictionary=ex["ticket_routes"]
+        var cfg: Dictionary=config.duplicate(true);var view: Dictionary=vc.duplicate(true)
+        for f in ex["report"]["m_fighters"]:
+            var id: String=str(int(f["m_card_id"]));cfg["Cards"][id]=cc[id]["att_type"];view["Cards"][id]=cc[id].duplicate(true)
+        var gear: int=int(ex["shield_gear"]);var ids: Array=[gear,int(tr["2"]["gear"]),int(tr["4"]["gear"])]
+        for g in ids:
+            var id: String=str(g);cfg["Fabaos"][id]=gc[id]["att_type"];view["Fabaos"][id]=gc[id].duplicate(true)
+        var ok: bool=scene.call("_open_t7d3_report_preview",ex["report"].duplicate(true),cfg,view,"PVC")
+        if ok:page=scene.get("native_page_layer") as Control
+        if not ck(ok and is_instance_valid(page) and page.name=="UIFight" and scene.get("_fight_result_owner_k7")==page,tag+"_OPEN"):return
+        var ad: Dictionary=page.call("dynamic_portrait_receipt_s2b2")
+        if not ck(ad.size()==4 and ad["0"]["card"]!=ad["1"]["card"] and page.call("mixed_gate_s3b1") and page.call("gear_gate_s2b3a") and page.call("missile_gate_s2b3c1"),tag+"_JOINT_GATES"):return
+        var admit: bool=page.call("gear_route_s2b3a",gear,ex["shield_key"],cfg["Fabaos"],view["Fabaos"])
+        for t in ["2","4"]:admit=admit and page.call("gear_route_s2b3a",int(tr[t]["gear"]),tr[t]["key"],cfg["Fabaos"],view["Fabaos"])
+        if not ck(admit and not page.call("gear_route_s2b3a",gear,"3/1",cfg["Fabaos"],view["Fabaos"]) and not page.call("gear_route_s2b3a",int(tr["2"]["gear"]),ex["shield_key"],cfg["Fabaos"],view["Fabaos"]),tag+"_ROUTES"):return
+        ok=page.call("configure_order_f1") and page.call("configure_buff_g") and page.call("configure_float_d") and page.call("configure_equipment_o2") and page.call("configure_cast_e2")
+        if not ck(ok and same(hp_now(),ex["initial_hp"]),tag+"_CONFIG"):return
+        if not ck(page.call("start_dispatch_i",art,comp,docs) and page.is_processing(),tag+"_START"):return
+        var r: Dictionary={};var v: Dictionary={};var visual_seen: Dictionary={};var shield_seen: Dictionary={};var shield_banner: bool=false;var shield_portrait: bool=false;var shield_live: bool=false;var shield_broken: bool=false;var normal_seen: bool=false;var legacy_off: bool=true;var ownership_ok: bool=true
+        for i in range(12000):
+            await process_frame
+            r=page.call("dispatch_report_i");v=page.call("equipment_visual_report_o2");legacy_off=legacy_off and not v["legacy_clock"]
+            var pres: Dictionary=page.call("shield_overlay_report_e4");var cast: Dictionary=pres["cast"];var ov: Dictionary=pres["overlay"];var va: Dictionary=v["active"]
+            ownership_ok=ownership_ok and (cast.is_empty() or va.is_empty())
+            if not cast.is_empty():
+                for layer in cast["layers"]:
+                    for leaf in layer["frames"]:
+                        if leaf["visible"] and not str(leaf["frame"]).is_empty():shield_seen[layer["source"]]=true
+                if not ov.is_empty():
+                    shield_banner=shield_banner or (ov["banner_visible"] and ov["names"].has(gc[str(gear)]["name"]))
+                    if ov["portrait_visible"]:
+                        var tex: Texture2D=page.get("_portrait_tex_a")
+                        shield_portrait=shield_portrait or (tex!=null and tex.resource_path=="res://legacy_res/"+str(ad["0"]["skill"]).trim_prefix("Res/"))
+            var status: Dictionary=page.call("status_report_e")
+            shield_live=shield_live or status["shields"].has("0");shield_broken=shield_broken or status["breaks"].has("0")
+            if not va.is_empty():
+                var t: String=str(int(va["ticket"]))
+                if v["equipment"].is_empty():normal_seen=normal_seen or t=="3"
+                else:
+                    if not tr.has(t):finish(2);return
+                    var er: Dictionary=tr[t]
+                    if not visual_seen.has(t):visual_seen[t]={"cast":false,"hit":false,"banner":false,"portrait":false,"identity":true}
+                    var pr: Dictionary=visual_seen[t]
+                    pr["identity"]=pr["identity"] and v["equipment"]==str(er["cast"]).get_file() and int(va["variant"])==int(er["variant"]) and int(v["gear"])==int(er["gear"]) and v["weapon"]==er["weapon"]
+                    pr["banner"]=pr["banner"] or v["banner_visible"]
+                    if v["portrait_visible"]:
+                        var tex: Texture2D=page.get("_portrait_tex_a")
+                        pr["identity"]=pr["identity"] and tex!=null and tex.resource_path=="res://legacy_res/"+str(ad["1"]["skill"]).trim_prefix("Res/")
+                    pr["portrait"]=pr["portrait"] or v["portrait_visible"]
+                    pr["cast"]=pr["cast"] or visible_layer_o2(va,er["visual_cast"])
+                    pr["hit"]=pr["hit"] or visible_layer_o2(va,er["visual_hit"])
+            if r["done"] or not str(r["fault"]).is_empty():break
+        if not ck(r.get("done",false) and r.get("fault","")=="" and not page.is_processing() and snapshot_now()["phase"]=="PLAYBACK_COMPLETE",tag+"_COMPLETE"):return
+        var ks: Array=shield_seen.keys();ks.sort()
+        var sr: Dictionary=page.call("status_report_e");var sh: Array=page.call("dispatch_report_r1")["receipts"];var shrel: Array=page.call("shield_visual_receipts_r2")
+        if not ck(same(ks,ex["shield_layers"]) and shield_banner and shield_portrait and shield_live and shield_broken and sr["shields"].is_empty() and same(sh,[ex["shield_receipt"]]) and same(shrel,[ex["shield_release"]]) and same(sr["history"],ex["shield_history"]),tag+"_SHIELD_LIFECYCLE"):return
+        var wanted: Dictionary={"2":{"cast":true,"hit":true,"banner":true,"portrait":true,"identity":true},"4":{"cast":true,"hit":true,"banner":true,"portrait":true,"identity":true}}
+        if not ck(same(visual_seen,wanted) and normal_seen and legacy_off and ownership_ok and v["active"].is_empty() and v["mounts"]==0 and v["overlay_clear"] and same(v["equipment_history"],ex["equipment_history"]),tag+"_VISUAL_HANDOFF"):return
+        if not ck(same(r["checkpoints"],ex["checkpoints"]) and same(hp_now(),ex["final_hp"]) and hp_bars_match(hp_now(),ex["initial_hp"]) and same(hp_events(),ex["hurts"]),tag+"_HP_EVENTS"):return
+        var ss: Dictionary=snapshot_now();var deaths: Array=[];var ends: Array=[];var root_events: Array=[]
+        for e in ss["clock"]["runtime"]["events"]:
+            if e["kind"]=="death":deaths.append(int(e["pos"]))
+        for e in ss["trace"]:
+            if e["kind"]=="action_end":ends.append(int(e["ticket"]))
+        for e in ss["clock"]["notices"]:
+            if e["kind"]=="root_event" and int(e["ticket"])!=1:root_events.append(e)
+        if not ck(same(deaths,ex["deaths"]) and same(ends,[1,2,3,4]) and same(root_events,ex["root_events"]) and same(page.call("dispatch_report_m")["receipts"],ex["damage_receipts"]),tag+"_TRACE"):return
+        var shield_proof: Dictionary=page.call("dynamic_gear_receipt_s2b3a");var attack_proof: Dictionary=page.call("attack_receipt_s2b3b")
+        if not ck(same(shield_proof,{"1":{"gear":gear,"route":ex["shield_key"],"caster":0,"index":1}}) and same(attack_proof["gear"],ex["gear_proof"]) and same(attack_proof["portraits"],ex["portraits"]),tag+"_QUEUE_PORTRAITS"):return
+        var stack: Array=ss["clock"]["runtime"]["stacks"]["0"]["stacks"]["SSDisableAttack"]
+        if not ck(same(stack,[gear]) and not ss["settlement_authorized"] and not r["default_player_admitted"] and not r["root_live"] and not r["tail_live"] and scene.get("_a5_ui_account")==null,tag+"_FENCE"):return
+        var release: Dictionary=page.call("prepare_shield_close_r2");var clean: bool=int(release["managed"])>0
+        for k in ["playing","streams","frames","sounds","banner_frames","banner_shaders","cast_frames","status_frames"]:clean=clean and int(release[k])==0
+        if not ck(clean,tag+"_RELEASE"):return
+        witness[tag]={"checkpoints":r["checkpoints"],"hp":hp_now(),"shield":sh,"shield_release":shrel,"shield_history":sr["history"],"shield_layers":ks,"shield_gear":shield_proof,"attack":attack_proof,"equipment_history":v["equipment_history"],"visual_seen":visual_seen,"deaths":deaths,"ends":ends,"root_events":root_events,"damage":page.call("dispatch_report_m")["receipts"],"release":release,"settlement_authorized":false,"ownership_ok":ownership_ok}
+        await audio_drain_o2();scene.call("_close_native_page");await process_frame;await process_frame;await audio_drain_o2()
+        if not ck(not is_instance_valid(page) and scene.get("native_page_layer")==null and same(shell(),initial_shell),tag+"_CLOSE"):return
+    var f: FileAccess=FileAccess.open(OS.get_environment("JN_O13_T8L7E2I_WITNESS"),FileAccess.WRITE)
+    if f==null:finish(2);return
+    f.store_string(JSON.stringify(witness));f.close();print("93D7L7E2S3B1_PASS checks="+str(checks));finish(0)

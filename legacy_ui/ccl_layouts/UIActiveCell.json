@@ -1,0 +1,125 @@
+{
+  "source": "Model/Play/Active/UIActiveCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UIActiveCell"
+    },
+    "props": {
+      "Content": {
+        "w": "120",
+        "h": "116"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idHeadImage"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idSelect",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/110x110cover.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Scale": {
+            "x": "1.2",
+            "y": "1.2"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "NodeRGBA",
+        "attrs": {
+          "bind": "UINoticeBase",
+          "opacityCC": "true",
+          "id": "idLeftTimes"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightTop",
+            "x": "-24",
+            "y": "-24"
+          },
+          "Content": {
+            "w": "0",
+            "h": "0"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idShowAnimation",
+              "visible": "true"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "-36",
+                "y": "-50"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idBack",
+              "visible": "false"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/num-tip.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idNum",
+              "fontSize": "18"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

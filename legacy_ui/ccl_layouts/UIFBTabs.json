@@ -1,0 +1,201 @@
+{
+  "source": "Model/Play/FBTabs/UIFBTabs.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIFBTabs",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "70"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-316"
+      }
+    },
+    "children": [
+      {
+        "tag": "Node",
+        "attrs": {
+          "id": "idDescView"
+        },
+        "props": {},
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idName",
+          "text": "舰娘名字",
+          "fontSize": "30",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-58"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Menu",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "90",
+            "y": "33"
+          }
+        },
+        "children": [
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage1",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage1_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "108",
+                "y": "0"
+              },
+              "Scale": {
+                "x": "1.3",
+                "y": "1"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage2",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage2_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "268",
+                "y": "0"
+              },
+              "Scale": {
+                "x": "1.3",
+                "y": "1"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "MenuItemImage",
+            "attrs": {
+              "id": "idPage3",
+              "norFile": "Res/UIPlay/tab-nor.png",
+              "selFile": "Res/UIPlay/tab-sel.png",
+              "tapHandler": "idPage3_OnTap"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "428",
+                "y": "0"
+              },
+              "Scale": {
+                "x": "1.3",
+                "y": "1"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "fntFile": "Res/UIFont/35haohan.fnt",
+          "text": "剧 情"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "202",
+            "y": "28"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "fntFile": "Res/UIFont/35haohan.fnt",
+          "text": "精 英"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "362",
+            "y": "28"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelBMFont",
+        "attrs": {
+          "fntFile": "Res/UIFont/35haohan.fnt",
+          "text": "会 战"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "522",
+            "y": "28"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idClose",
+          "touchHandler": "idClose_OnTouch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "-265",
+            "y": "30"
+          },
+          "PreSize": {
+            "w": "65",
+            "h": "72"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-back.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-back.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/btn-back.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

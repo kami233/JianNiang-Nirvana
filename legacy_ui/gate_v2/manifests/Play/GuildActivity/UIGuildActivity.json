@@ -1,0 +1,320 @@
+{
+  "file": "assets/Model/Play/GuildActivity/UIGuildActivity.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 53.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 888.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 197.0,
+        "w": 640.0,
+        "h": 888.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView",
+      "id": "idDescView",
+      "tag": "ScrollView",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 814.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 271.0,
+        "w": 640.0,
+        "h": 814.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 3,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 65.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 740.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 280.0,
+        "w": 640.0,
+        "h": 740.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Sprite#idWorshipGod",
+      "id": "idWorshipGod",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -104.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 280.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "asset": "Res/UIPlay/GuildWorship/guild-god.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Button",
+      "id": "",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -104.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 280.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "asset": "Res/UIPlay/1px.png",
+      "visible": "true",
+      "touchHandler": "idWorshipGod_OnTouch"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Sprite#idTeamCopy",
+      "id": "idTeamCopy",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -315.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 491.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "asset": "Res/UIPlay/GuildWorship/guild-team.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Button",
+      "id": "",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -315.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 491.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "asset": "Res/UIPlay/1px.png",
+      "visible": "true",
+      "touchHandler": "idTeamCopy_OnTouch"
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Sprite#idGuildWars",
+      "id": "idGuildWars",
+      "tag": "Sprite",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -526.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 702.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "asset": "Res/UIPlay/GuildWorship/guild-war.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/ScrollView#idDescView/Layer/Button",
+      "id": "",
+      "tag": "Button",
+      "depth": 4,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 0.0,
+        "y": -526.5
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 603.0,
+        "h": 209.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 18.5,
+        "y": 702.0,
+        "w": 603.0,
+        "h": 209.0
+      },
+      "asset": "Res/UIPlay/1px.png",
+      "visible": "true",
+      "touchHandler": "idGuildWars_OnTouch"
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 10,
+    "inferred_anchor_count": 3,
+    "unknown_size_count": 1,
+    "visual_node_count": 6,
+    "visual_unknown_size_count": 0,
+    "visual_unknown_size_ratio": 0.0
+  }
+}

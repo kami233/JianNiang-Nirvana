@@ -1,0 +1,81 @@
+{
+  "version": "R0.7G",
+  "principle": "translated manifest = hardware; service/game brain attaches later",
+  "clusters": {
+    "shipgirl": {
+      "title": "舰娘 / CardList",
+      "layers": [
+        "UIWinBackBase.json",
+        "UIWinTitleBase.json",
+        "UIWinPageBase.json",
+        "UICardBase.json",
+        "CardList/UICardList.json"
+      ],
+      "source": "assets/Model/Play/CardList/UICardList.xml",
+      "ready": true,
+      "missing_layers": []
+    },
+    "formation": {
+      "title": "编队",
+      "layers": [
+        "FormBattle/UIFormBattle.json"
+      ],
+      "source": "assets/Model/Play/FormBattle/UIFormBattle.xml",
+      "ready": true,
+      "missing_layers": []
+    },
+    "mail": {
+      "title": "邮箱",
+      "layers": [
+        "UIWinBackBase.json",
+        "UIWinTitleBase.json",
+        "UIWinPageBase.json",
+        "MailList/UIMailList.json"
+      ],
+      "source": "assets/Model/Play/MailList/UIMailList.xml",
+      "ready": true,
+      "missing_layers": []
+    },
+    "guild": {
+      "title": "公会",
+      "layers": [
+        "UIFullWinBackBase.json",
+        "SociatyManage/UISociatyManage.json"
+      ],
+      "source": "assets/Model/Play/SociatyManage/UISociatyManage.xml",
+      "ready": true,
+      "missing_layers": []
+    },
+    "stage": {
+      "title": "关卡",
+      "layers": [
+        "UIWinBackBase.json",
+        "UIWinTitleBase.json",
+        "Battle/UIBattle.json"
+      ],
+      "source": "assets/Model/Play/Battle/UIBattle.xml",
+      "ready": true,
+      "missing_layers": []
+    },
+    "fight": {
+      "title": "战斗",
+      "layers": [
+        "_outside_play/Fight/UIFight.json"
+      ],
+      "source": "assets/Model/Fight/UIFight.xml",
+      "ready": true,
+      "missing_layers": []
+    },
+    "result": {
+      "title": "结算",
+      "layers": [
+        "_outside_play/Fight/Result/UIResult.json"
+      ],
+      "source": "assets/Model/Fight/Result/UIResult.xml",
+      "ready": true,
+      "missing_layers": []
+    }
+  },
+  "test_cycle_hotkey": "F7",
+  "timeline_runtime": "legacy_ui/timelines"
+}

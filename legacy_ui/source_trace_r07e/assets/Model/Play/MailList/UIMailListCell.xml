@@ -1,0 +1,56 @@
+<UI xmlns="http://tempuri.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://tempuri.org/
+C:\game\extensions\CCLReader\CCLReader.xsd">
+	<TableViewCell bind="UIMailListCell">
+		<Content w="640" h="128"></Content>
+		<Childs>
+			<Layer id="idLayer">
+				<Content w="640" h="128"></Content>
+				<Pos relative="LeftBottom" x="0" y="0"></Pos>
+				<Childs>
+					<Sprite id="idBack">
+						<Frame file="Res/UICellBack/cellBack_Style2_nor.png"></Frame> <!-- cell btn -->
+						<Pos relative="Center" x="0" y="0"></Pos>
+					</Sprite>
+				    <Sprite id="idBackgroundSel" visible="false" zOrder="3">
+						 <Pos relative="Center" x="0" y="0"></Pos>
+						 <Frame file="Res/UICellBack/cellBack_sel_hui.png"></Frame>
+				    </Sprite>
+				    
+					<Menu>
+						<Pos relative="LeftBottom" x="0" y="0"></Pos>
+						<Childs>
+							<MenuItem id="idSprite" inherit="/Model/Play/UISimpleItemBase">
+								<Pos relative="LeftBottom" x="92" y="65"></Pos>
+							</MenuItem>
+						</Childs>
+					</Menu>
+					<LabelTTF id="idName" fontSize="25" color="bdfff1">
+						<Anchor x="0" y="0.5"></Anchor>
+						<Pos relative="Left" x="156" y="40"></Pos>	
+						<!-- <Stroke color="000000" size="0.5" update="true"></Stroke>  -->
+					</LabelTTF>
+							
+					<LabelTTF id="idCaption" fontSize="20" color="f0fffc">
+						<Anchor x="0" y="1"></Anchor>
+						<Pos relative="LeftBottom" x="156" y="70"></Pos>
+						<Dim w="300" h="48"></Dim>
+					</LabelTTF>
+					<LabelTTF id="idDate" fontSize="20" color="ffd15f">
+						<Anchor x="0" y="1"></Anchor>
+						<Pos relative="LeftBottom" x="470" y="117"></Pos>
+					</LabelTTF>
+					<Sprite id="idUsed">
+						<Pos relative="LeftBottom" x="410" y="110"></Pos>
+					</Sprite>
+					<Button id="idLianGong" touchHandler="idLianGong_OnTouch">
+						<Pos relative="Center" x="210" y="20"></Pos>
+						<PreSize w="132" h="64"></PreSize>
+						<Normal fntFile="Res/UIFont/30haohan.fnt" text="删除" file="Res/UIPlay/btn-1-nor.png"></Normal>
+						<Active  file="Res/UIPlay/btn-1-sel.png"></Active>
+						<Disable file="Res/UIPlay/btn-1-dis.png"></Disable>						
+					</Button>
+				</Childs>
+			</Layer>
+		</Childs>
+	</TableViewCell>
+</UI>

@@ -1,0 +1,212 @@
+{
+  "source": "Model/Play/GuildMembers/UIGuildMembers.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIGuildMembers",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "0"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-280"
+      }
+    },
+    "children": [
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {
+          "id": "idScrollBack",
+          "zOrder": "5"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "26"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/beijing-mid.png"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-26"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {
+          "zOrder": "7"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "-291",
+            "y": "-50"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/di2.png"
+          },
+          "PreSize": {
+            "w": "583",
+            "h": "50"
+          }
+        },
+        "children": [
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idRestWorshipLabel",
+              "fontSize": "25",
+              "text": "剩余的膜拜次数:",
+              "color": "ffe38c"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "20",
+                "y": "27"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idRestWorship",
+              "fontSize": "25",
+              "text": "",
+              "color": "fefee9"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "220",
+                "y": "27"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idAthleticsLabel",
+              "fontSize": "25",
+              "text": "剩余的演习次数:",
+              "color": "F0E68C"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "320",
+                "y": "27"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idAthletics",
+              "fontSize": "25",
+              "text": "",
+              "color": "FFFFFF"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "520",
+                "y": "27"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "ScrollView",
+        "attrs": {
+          "id": "idView",
+          "direction": "1",
+          "touchHandler": "idView_OnTouch",
+          "zOrder": "6"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "-100%+76"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-130"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "100%-130"
+          }
+        },
+        "children": [
+          {
+            "tag": "LuaTableView",
+            "attrs": {
+              "id": "idItemView",
+              "direction": "1",
+              "cellTemplate": "UIGuildMembersCell",
+              "updateHandler": "View_Update",
+              "cellTouchHandler": "View_Touch",
+              "highlightHandler": "View_HighLight",
+              "bounces": "true",
+              "scrollHandler": "Item_Scroll"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "0"
+              },
+              "ViewSize": {
+                "w": "640",
+                "h": "100%"
+              },
+              "CellSize": {
+                "w": "640",
+                "h": "128"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

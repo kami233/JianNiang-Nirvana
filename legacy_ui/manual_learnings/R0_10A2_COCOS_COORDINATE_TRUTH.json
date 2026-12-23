@@ -1,0 +1,68 @@
+{
+  "phase": "R0.10A2",
+  "purpose": "Replace hand-tuned page coordinate conversion with source Cocos design-resolution semantics.",
+  "application_lua_truth": {
+    "SCREEN_DESIGN_WIDTH": 640,
+    "SCREEN_DESIGN_HEIGHT_initial": 960,
+    "SCREEN_ADJUST_RATIO_MIN": "960/640",
+    "SCREEN_ADJUST_RATIO_MAX": "1280/720",
+    "runtime_formula": "SCREEN_DESIGN_HEIGHT = 640 * clamp(frame_height/frame_width, 960/640, 1280/720)",
+    "current_godot_host": [
+      640,
+      1138
+    ],
+    "meaning": "640x1138 is a valid original Cocos design-height mode, not a foreign resolution."
+  },
+  "signin_truth_at_current_640x1138": {
+    "UISignIn_layer": {
+      "source": "Content w=\"640\" h=\"100%-316\"; Pos LeftBottom y=83",
+      "height": 822,
+      "godot_top": 233,
+      "godot_bottom": 1055
+    },
+    "UIWinBackBase_idMidSprite": {
+      "source": "Content w=\"640\" h=\"100%\" relative to UISignIn layer",
+      "height": 822,
+      "note": "R0.10A incorrectly made this 1138; R0.10A1 then over-corrected it to 644."
+    },
+    "inner_scale9": {
+      "source": "Content 590 x 100%-50 relative to UISignIn layer",
+      "size": [
+        590,
+        772
+      ]
+    },
+    "table_view": {
+      "source": "ViewSize 640 x 100%-70 relative to UISignIn layer",
+      "size": [
+        640,
+        752
+      ]
+    },
+    "cell": {
+      "CellSize": [
+        640,
+        116
+      ],
+      "TemplateContent": [
+        666,
+        116
+      ],
+      "policy": "DO NOT center the 666px template. Keep x=0 and let the 640px TableView viewport clip the 26px overflow, matching Cocos hierarchy.",
+      "item_centers": [
+        94,
+        210,
+        326,
+        442,
+        558
+      ]
+    }
+  },
+  "new_coordinate_policy": [
+    "Never substitute global stage size for an immediate parent Content size.",
+    "Never flatten inherited nodes before resolving their parent-local percentage dimensions.",
+    "Keep raw XML x/y/anchor/relative values; convert only through one Cocos compatibility function.",
+    "640x960 reference screenshots are the minimum-aspect original mode; 640x1138 is the maximum-aspect original mode.",
+    "Use a 640x960 isolated truth preview for pixel comparison, but keep runtime adaptive exactly like Application.lua."
+  ]
+}

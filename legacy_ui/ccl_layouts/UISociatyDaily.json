@@ -1,0 +1,325 @@
+{
+  "source": "Model/Play/SociatyDaily/UISociatyDaily.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISociatyDaily",
+      "passThrough": "false",
+      "zOrder": "10"
+    },
+    "props": {
+      "Anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "83"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-83"
+      }
+    },
+    "children": [
+      {
+        "tag": "Scale9Sprite",
+        "attrs": {
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/screencover.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%-216"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": [
+          {
+            "tag": "Layer",
+            "attrs": {
+              "zOrder": "-2"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "31"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0"
+              },
+              "Content": {
+                "w": "640",
+                "h": "194"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0"
+                  },
+                  "Pos": {
+                    "relative": "Bottom",
+                    "x": "0",
+                    "y": "30"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/FormMain/FormMain_diao.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0"
+                  },
+                  "Pos": {
+                    "relative": "Bottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIDec/zs_diaojia.png"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idBtn_close",
+              "touchHandler": "idBack_closeOnTouch",
+              "visible": "true"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "57",
+                "y": "100"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idTitleSprite"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "122"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "1"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/beijing-title.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idFullWinTitle",
+              "fntFile": "Res/UIFont/35haohan.fnt",
+              "text": "公会日志",
+              "visible": "true"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "90"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {},
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di2.png"
+              },
+              "Content": {
+                "w": "90%",
+                "h": "98%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "32",
+                "y": "55"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "visible": "true"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/Sociaty/kuang_1.png"
+              },
+              "Content": {
+                "w": "85%",
+                "h": "93%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "47",
+                "y": "75"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "ScrollView",
+            "attrs": {
+              "id": "idTitleScrollView",
+              "direction": "1",
+              "touchHandler": "idTitleScrollView_OnTouch"
+            },
+            "props": {
+              "Content": {
+                "w": "85%",
+                "h": "93%"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "47",
+                "y": "75"
+              },
+              "ViewSize": {
+                "w": "85%",
+                "h": "93%"
+              }
+            },
+            "children": [
+              {
+                "tag": "Layer",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Scale9Sprite",
+                    "attrs": {
+                      "id": "idBg",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Frame": {
+                        "file": "Res/UIPlay/Sociaty/kuang_1.png"
+                      },
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      },
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Node",
+                    "attrs": {
+                      "id": "idChildView"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      },
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

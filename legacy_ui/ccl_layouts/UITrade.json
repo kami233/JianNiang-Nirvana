@@ -1,0 +1,193 @@
+{
+  "source": "Model/Play/Trade/UITrade.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UITrade",
+      "passThrough": "false",
+      "touchEnabled": "true"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "110"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-340"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "-110"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/tradeBG.jpg"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idCardCon",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-50%",
+            "y": "-50%-45",
+            "zOrder": "1"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "0"
+              },
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Active/tradeShopBG.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "LuaTableView",
+                "attrs": {
+                  "id": "idChildView",
+                  "passThrough": "true",
+                  "direction": "0",
+                  "cellTemplate": "UITradeCell",
+                  "updateHandler": "View_Update",
+                  "cellTouchHandler": "View_Touch",
+                  "highlightHandler": "View_HighLight",
+                  "bounces": "false",
+                  "scrollHandler": "Item_Scroll"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "60",
+                    "y": "-260"
+                  },
+                  "ViewSize": {
+                    "w": "500",
+                    "h": "100%"
+                  },
+                  "CellSize": {
+                    "w": "500",
+                    "h": "122"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "idGril"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "-52%",
+                    "y": "20%"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/Trade/miniGril01.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idLeftBtn",
+                  "priority": "-1",
+                  "touchHandler": "idLeftBtn_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftTop",
+                    "x": "42",
+                    "y": "-530"
+                  },
+                  "PreSize": {
+                    "w": "85",
+                    "h": "120"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/Active/left_nor.png"
+                  },
+                  "Active": {
+                    "file": "Res/UIPlay/Active/left_sel.png"
+                  },
+                  "Disable": {
+                    "file": "Res/UIPlay/Active/left_dis.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idRightBtn",
+                  "priority": "-1",
+                  "touchHandler": "idRightBtn_OnTouch"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftTop",
+                    "x": "100%-45",
+                    "y": "-408"
+                  },
+                  "PreSize": {
+                    "w": "91",
+                    "h": "106"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/Active/trade_nor.png"
+                  },
+                  "Active": {
+                    "file": "Res/UIPlay/Active/trade_sel.png"
+                  },
+                  "Disable": {
+                    "file": "Res/UIPlay/Active/trade_dis.png"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

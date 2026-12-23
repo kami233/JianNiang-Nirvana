@@ -1,0 +1,260 @@
+{
+  "contract_version": "R0.10A8O.nested-first-level.v1",
+  "source_lua_sha256": "B68F7DA9ACB8F41720396A3360C8C0EC9266BBF77ABBE53E3E9C7093696AFFDE",
+  "root_count": 112,
+  "root_primitive_count": 85,
+  "root_nested_count": 27,
+  "deep_array_element_validation": "NOT_IMPLEMENTED",
+  "original_parser_first_level_nested": {
+    "m_card_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_cards": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_fabao_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_fabaos": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_form_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_forms": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_fight_counter_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_fight_counters": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_other_item_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_items": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_offline_item_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_items": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_task_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_tasks": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_card_book": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UCHAR",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    },
+    "m_fabao_book": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UCHAR",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    },
+    "m_mail_box": {
+      "kind": "object",
+      "direct_members": {
+        "m_mails": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_copy_map_stars": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UCHAR",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    },
+    "m_copy_map_rewards_taken_flags": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UCHAR",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    },
+    "m_level2_copy_map_stars": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UCHAR",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    },
+    "m_level2_copy_map_rewards_taken_flags": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UCHAR",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    },
+    "m_recipe_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_recipe_ids": {
+          "kind": "array",
+          "item_wire_type": "EMGNDT_UINT"
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_activity_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_activities": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_vip_gift_taken_set": {
+      "kind": "object",
+      "direct_members": {
+        "m_gift_ids": {
+          "kind": "array",
+          "item_wire_type": "EMGNDT_UINT"
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_maintain_data": {
+      "kind": "object",
+      "direct_members": {
+        "m_cards": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_waitmaintain_data": {
+      "kind": "object",
+      "direct_members": {
+        "m_cards": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_cardbook_damagestatus": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UCHAR",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    },
+    "m_continuecharge_info": {
+      "kind": "object",
+      "direct_members": {
+        "m_continuecharge_num": {
+          "kind": "primitive",
+          "wire_type": "EMGNDT_UINT"
+        },
+        "m_cur_day": {
+          "kind": "primitive",
+          "wire_type": "EMGNDT_UINT"
+        },
+        "m_chargeinfo": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_MyExplitionInfo": {
+      "kind": "object",
+      "direct_members": {
+        "m_info": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_country_fight_map_stars": {
+      "kind": "object",
+      "direct_members": {
+        "m_country_map_stars": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_trade_infos": {
+      "kind": "object",
+      "direct_members": {
+        "m_trade_info": {
+          "kind": "array",
+          "item_wire_type": null
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_hatch_info": {
+      "kind": "object",
+      "direct_members": {
+        "m_target_item_id": {
+          "kind": "primitive",
+          "wire_type": "EMGNDT_UINT"
+        },
+        "m_quantity": {
+          "kind": "primitive",
+          "wire_type": "EMGNDT_USHORT"
+        },
+        "m_begin_time": {
+          "kind": "primitive",
+          "wire_type": "EMGNDT_UINT"
+        }
+      },
+      "array_items": "DEEP_ELEMENT_SHAPE_UNVERIFIED"
+    },
+    "m_icon_list": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UINT",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    },
+    "m_christmas_mask": {
+      "kind": "array",
+      "item_wire_type": "EMGNDT_UINT",
+      "direct_members": {},
+      "item_structure": "primitive_wire_type"
+    }
+  }
+}

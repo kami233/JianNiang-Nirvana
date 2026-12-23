@@ -1,0 +1,474 @@
+{
+  "version": "R0.10A7V",
+  "native_relation_source_not_full_runtime": true,
+  "relation": {
+    "source_xml": "UIRelation.xml",
+    "sha256": "1C212FFDE597AB6EF9BFB83630CBF53AEA1D2FFF59EA820424EC31FE5EF57548",
+    "nodes": [
+      {
+        "uid": "relation_0000",
+        "parent_uid": null,
+        "source": "UIRelation.xml",
+        "tag": "Layer",
+        "id": "",
+        "attrs": {
+          "bind": "UIRelation",
+          "touchEnabled": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "400"
+          },
+          "Content": {
+            "w": "640",
+            "h": "170"
+          }
+        },
+        "depth": 0
+      },
+      {
+        "uid": "relation_0001",
+        "parent_uid": "relation_0000",
+        "source": "UIRelation.xml",
+        "tag": "LuaTableView",
+        "id": "idRelationView",
+        "attrs": {
+          "id": "idRelationView",
+          "touchEnabled": "false",
+          "direction": "1",
+          "fillOrder": "0",
+          "cellTemplate": "/Model/Play/Relation/UIRelationCell",
+          "updateHandler": "RelationView_Update",
+          "cellTouchHandler": "RelationView_Touch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "80%"
+          },
+          "CellSize": {
+            "w": "640",
+            "h": "22"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "uid": "relation_0002",
+        "parent_uid": "relation_0000",
+        "source": "UIRelation.xml",
+        "tag": "Node",
+        "id": "",
+        "attrs": {
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "30",
+            "y": "50"
+          },
+          "Content": {
+            "w": "570",
+            "h": "70"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "uid": "relation_0003",
+        "parent_uid": "relation_0002",
+        "source": "UIRelation.xml",
+        "tag": "Scale9Sprite",
+        "id": "",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/k-scale4.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "uid": "relation_0004",
+        "parent_uid": "relation_0002",
+        "source": "UIRelation.xml",
+        "tag": "LabelTTF",
+        "id": "",
+        "attrs": {
+          "fontSize": "25",
+          "text": "羁绊说明：",
+          "color": "ffd15f"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Left",
+            "x": "20",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "uid": "relation_0005",
+        "parent_uid": "relation_0004",
+        "source": "UIRelation.xml",
+        "tag": "LabelTTF",
+        "id": "idDesc",
+        "attrs": {
+          "id": "idDesc",
+          "fontSize": "20",
+          "text": "",
+          "color": "ffeabd"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Pos": {
+            "relative": "Left",
+            "x": "140",
+            "y": "-25"
+          },
+          "Dim": {
+            "w": "400",
+            "h": "0"
+          }
+        },
+        "depth": 3
+      }
+    ],
+    "node_count": 6,
+    "assets": [
+      "Res/UIPlay/k-scale4.png"
+    ],
+    "handlers": [
+      "RelationView_Touch",
+      "RelationView_Update"
+    ],
+    "duplicate_ids": [],
+    "table_contract": [
+      {
+        "uid": "relation_0001",
+        "parent_uid": "relation_0000",
+        "source": "UIRelation.xml",
+        "tag": "LuaTableView",
+        "id": "idRelationView",
+        "attrs": {
+          "id": "idRelationView",
+          "touchEnabled": "false",
+          "direction": "1",
+          "fillOrder": "0",
+          "cellTemplate": "/Model/Play/Relation/UIRelationCell",
+          "updateHandler": "RelationView_Update",
+          "cellTouchHandler": "RelationView_Touch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "80%"
+          },
+          "CellSize": {
+            "w": "640",
+            "h": "22"
+          }
+        },
+        "depth": 1
+      }
+    ]
+  },
+  "cell": {
+    "source_xml": "UIRelationCell.xml",
+    "sha256": "4A38FE8B4F73B0EBE0C7CAE7EAB823CA84CEBBD65868CD228F63B5C639162A55",
+    "nodes": [
+      {
+        "uid": "cell_0000",
+        "parent_uid": null,
+        "source": "UIRelationCell.xml",
+        "tag": "TableViewCell",
+        "id": "",
+        "attrs": {
+          "bind": "UIRelationCell"
+        },
+        "props": {
+          "Content": {
+            "w": "640",
+            "h": "50"
+          }
+        },
+        "depth": 0
+      },
+      {
+        "uid": "cell_0001",
+        "parent_uid": "cell_0000",
+        "source": "UIRelationCell.xml",
+        "tag": "Sprite",
+        "id": "idBack",
+        "attrs": {
+          "id": "idBack",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Frame": {
+            "file": "Res/UICellBack/cellBack_Style2_nor.png"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "uid": "cell_0002",
+        "parent_uid": "cell_0000",
+        "source": "UIRelationCell.xml",
+        "tag": "Menu",
+        "id": "",
+        "attrs": {
+          "touchEnabled": "true",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "uid": "cell_0003",
+        "parent_uid": "cell_0002",
+        "source": "UIRelationCell.xml",
+        "tag": "MenuItem",
+        "id": "idSprite1",
+        "attrs": {
+          "id": "idSprite1",
+          "inherit": "/Model/Play/UICardBase"
+        },
+        "props": {
+          "Scale": {
+            "x": "0.83",
+            "y": "0.83"
+          },
+          "Pos": {
+            "x": "100",
+            "y": "51"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "uid": "cell_0004",
+        "parent_uid": "cell_0002",
+        "source": "UIRelationCell.xml",
+        "tag": "MenuItem",
+        "id": "idSprite2",
+        "attrs": {
+          "id": "idSprite2",
+          "inherit": "/Model/Play/UICardBase"
+        },
+        "props": {
+          "Scale": {
+            "x": "0.83",
+            "y": "0.83"
+          },
+          "Pos": {
+            "x": "290",
+            "y": "51"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "uid": "cell_0005",
+        "parent_uid": "cell_0000",
+        "source": "UIRelationCell.xml",
+        "tag": "LabelTTF",
+        "id": "idSpriteName1",
+        "attrs": {
+          "id": "idSpriteName1",
+          "fontSize": "20",
+          "visible": "false"
+        },
+        "props": {
+          "Anchor": {
+            "x": "1",
+            "y": "1"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "415",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "uid": "cell_0006",
+        "parent_uid": "cell_0000",
+        "source": "UIRelationCell.xml",
+        "tag": "LabelTTF",
+        "id": "idSpriteName2",
+        "attrs": {
+          "id": "idSpriteName2",
+          "fontSize": "20"
+        },
+        "props": {
+          "Anchor": {
+            "x": "1",
+            "y": "1"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "560",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "uid": "cell_0007",
+        "parent_uid": "cell_0000",
+        "source": "UIRelationCell.xml",
+        "tag": "LabelTTF",
+        "id": "idName",
+        "attrs": {
+          "id": "idName",
+          "fontSize": "20",
+          "color": "1a2e35"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "30",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "uid": "cell_0008",
+        "parent_uid": "cell_0000",
+        "source": "UIRelationCell.xml",
+        "tag": "LabelTTF",
+        "id": "idDesc",
+        "attrs": {
+          "id": "idDesc",
+          "fontSize": "20",
+          "color": "1a2e35",
+          "visible": "true"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "170",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "uid": "cell_0009",
+        "parent_uid": "cell_0000",
+        "source": "UIRelationCell.xml",
+        "tag": "LabelTTF",
+        "id": "idDescCon",
+        "attrs": {
+          "id": "idDescCon",
+          "fontSize": "20",
+          "color": "1a2e35",
+          "visible": "true"
+        },
+        "props": {
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "260",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      }
+    ],
+    "node_count": 10,
+    "assets": [
+      "Res/UICellBack/cellBack_Style2_nor.png"
+    ],
+    "handlers": [],
+    "duplicate_ids": [],
+    "table_contract": []
+  },
+  "source_sha256": {
+    "Model/Play/Relation/UIRelation.xml": {
+      "sha256": "1C212FFDE597AB6EF9BFB83630CBF53AEA1D2FFF59EA820424EC31FE5EF57548",
+      "size": 1540
+    },
+    "Model/Play/Relation/UIRelationCell.xml": {
+      "sha256": "4A38FE8B4F73B0EBE0C7CAE7EAB823CA84CEBBD65868CD228F63B5C639162A55",
+      "size": 2371
+    },
+    "Model/Play/Relation/UIRelation.lua": {
+      "sha256": "6B170A29457D51860E05840735197DEFA12D03C3E3E2F7D15E39A061425C9774",
+      "size": 2766
+    },
+    "Model/Play/CardDesc/UICardDesc.lua": {
+      "sha256": "2A8A6324F665D6705350577E9C9BF7617F10B62B0794739AD50C92903BA9BED9",
+      "size": 46574
+    },
+    "Model/Play/CardDesc/UICardDesc.xml": {
+      "sha256": "08A4968A17649E9920E545641F3EE0B6ADC1845BAB8BB10A9B648DE234832E19",
+      "size": 14777
+    },
+    "Model/Play/Relation/UIRelationCell.lua": {
+      "sha256": "AFF1ED41500F5B5D20912FC9C2A2BF03607404DBE005CD1FCD726DCE69555C45",
+      "size": 1960
+    }
+  },
+  "runtime_data_proven": false,
+  "sample_rows_are_not_GCard_output": true,
+  "sample_text_bindings": {
+    "SetName": "idName",
+    "SetDescCon": "idDescCon",
+    "SetDesc": "idDesc"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "source": "Model/Play/DailyTask/UIDailyTaskCell.xml",
+  "root": {
+    "tag": "TableViewCell",
+    "attrs": {
+      "bind": "UIDailyTaskCell"
+    },
+    "props": {
+      "Content": {
+        "w": "640",
+        "h": "77"
+      }
+    },
+    "children": [
+      {
+        "tag": "Layer",
+        "attrs": {
+          "id": "idLayer"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "14"
+          },
+          "Content": {
+            "w": "640",
+            "h": "77"
+          }
+        },
+        "children": [
+          {
+            "tag": "Scale9Sprite",
+            "attrs": {
+              "id": "idBack"
+            },
+            "props": {
+              "Frame": {
+                "file": "Res/UIPlay/di2.png"
+              },
+              "Content": {
+                "w": "581",
+                "h": "62"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "0",
+                "y": "-40"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idName",
+              "fontSize": "25",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "3%",
+                "y": "-9"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idProgress",
+              "fontSize": "24"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "50%",
+                "y": "-9"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "LabelTTF",
+            "attrs": {
+              "id": "idScore",
+              "fontSize": "25",
+              "color": "fffbf0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Left",
+                "x": "72%",
+                "y": "-9"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Sprite",
+            "attrs": {
+              "id": "idFinished"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "520",
+                "y": "28"
+              },
+              "Scale": {
+                "x": "0.8",
+                "y": "0.8"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/DailyTask/check.png"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idLianGong",
+              "touchEnabled": "true",
+              "swallowsTouches": "false",
+              "touchHandler": "idLianGong_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Center",
+                "x": "214",
+                "y": "-11"
+              },
+              "PreSize": {
+                "w": "105",
+                "h": "55"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/DailyTask/go.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/DailyTask/go_sel.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

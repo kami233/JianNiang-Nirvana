@@ -1,0 +1,84 @@
+{
+  "stage": "R0.10A8W",
+  "source_root": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign",
+  "source_path": "assets/Model/Play/Master/SCBaseInfo.lua",
+  "source_file_sha256": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+  "function_name": "UpdateTimer",
+  "function_start_line": 113,
+  "function_end_line": 204,
+  "function_source_sha256": "F470912D1FD3216EA35B90876453D53D8A1395A1F854504B2C9ED9EB74083DAB",
+  "function_source": "function UpdateTimer(self)\n\tif self.m_info then\n\t\tif self.m_info.m_level2_roll_card_cd and self.m_info.m_level2_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level2_roll_card_cd = self.m_info.m_level2_roll_card_cd - 1\n\t\t\tif self.m_info.m_level2_roll_card_cd == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_level3_roll_card_cd and self.m_info.m_level3_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level3_roll_card_cd = self.m_info.m_level3_roll_card_cd - 1\n\t\t\tif self.m_info.m_level3_roll_card_cd == 0 then\t\t\t\t\t\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_timed_shop_seconds_left and self.m_info.m_timed_shop_seconds_left > 0 then\n\t\t\tself.m_info.m_timed_shop_seconds_left = self.m_info.m_timed_shop_seconds_left - 1\n\t\t\tif self.m_info.m_timed_shop_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_TimedShop_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_ju_bao_pen_seconds_left and self.m_info.m_ju_bao_pen_seconds_left > 0 then\n\t\t\tself.m_info.m_ju_bao_pen_seconds_left = self.m_info.m_ju_bao_pen_seconds_left - 1\n\t\t\tif self.m_info.m_ju_bao_pen_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_JuBaoPen_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_charge_ranking_list_seconds_left and self.m_info.m_charge_ranking_list_seconds_left > 0 then\n\t\t\tself.m_info.m_charge_ranking_list_seconds_left = self.m_info.m_charge_ranking_list_seconds_left - 1\n\t\t\tif self.m_info.m_charge_ranking_list_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_RankingCharge_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pve_restore_seconds_left and self.m_info.m_camp_war_pve_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = self.m_info.m_camp_war_pve_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pve_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVEPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVEPoints() < GBaseInfo:GetCampWarMaxPVEPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = GBaseInfo:GetCampWarMaxPVERestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left and self.m_info.m_camp_war_pvp_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = self.m_info.m_camp_war_pvp_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVPPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVPPoints() < GBaseInfo:GetCampWarMaxPVPPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = GBaseInfo:GetCampWarMaxPVPRestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\n\t\tif self.m_rob_times_restore_left ~= nil then\n\n\t\t\tif self.m_rob_times_restore_left > 0  then\n\t\t\t\tself.m_rob_times_restore_left = self.m_rob_times_restore_left - 1;\n\t\t\telse\n\t\t\t\tself.m_rob_times_restore_left = LUEDUO_LEFTTIME;\t--恢复\n\t\t\t\tself.m_rob_times = self.m_rob_times + 1;\n\t\t\tend\n\n\t\t\tif self.m_rob_times >= LUEDUO_COUNT then\n\t\t\t\tself.m_rob_times = LUEDUO_COUNT;\n\t\t\t\tself.m_rob_times_restore_left = 0;\n\t\t\tend\n\n\t\t\tself:DispatchEvent(\"Event_PlunderTimes_Changed\")\n\t\tend\n\t\t\n\t\t\n\t\tif self.m_info.m_onlineTime then\n\t\t\tself.m_info.m_onlineTime = self.m_info.m_onlineTime + 1\n\t\t\tlocal flag = math.mod(self.m_info.m_onlineTime,15*60)\n\t\t\tif flag == 0 then\n\t\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\t\tShowAntiAddiction()\n\t\t\t\tend\n\t\t\tend\n\t\telse\n\t\t\tself.m_info.m_onlineTime = 0\n\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\tlocal str = \"由于你是未成年人，将被纳入防沉迷系统，请合理安排游戏时间。\"\n\t\t\t\tModel.Play.Chat.UIChat.AddMessage(str,\"world\",\"系统\",GBaseInfo:GetServerOsTime())\n\t\t\tend\n\t\tend\n\tend\nend",
+  "source_interval_seconds": 1,
+  "rehearsal_safe_countdowns": [
+    {
+      "field": "m_level2_roll_card_cd",
+      "zero_event": "Event_CardRoll_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    },
+    {
+      "field": "m_level3_roll_card_cd",
+      "zero_event": "Event_CardRoll_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    },
+    {
+      "field": "m_timed_shop_seconds_left",
+      "zero_event": "Event_TimedShop_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    },
+    {
+      "field": "m_ju_bao_pen_seconds_left",
+      "zero_event": "Event_JuBaoPen_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    },
+    {
+      "field": "m_charge_ranking_list_seconds_left",
+      "zero_event": "Event_RankingCharge_Changed",
+      "decrement": 1,
+      "condition": "non_nil_and_gt_zero",
+      "fires_event_only_at_exact_zero": true
+    }
+  ],
+  "online_time": {
+    "field": "m_onlineTime",
+    "nil_branch_calls_chat_and_option_manager": true,
+    "non_nil_branch_increments": 1,
+    "anti_addiction_option_check_period_seconds": 900,
+    "safe_rehearsal_only_when_non_nil_and_not_entering_900_second_boundary": true,
+    "note": "Lua 0 is truthy; m_onlineTime=0 increments to 1"
+  },
+  "source_order_labels": [
+    "roll_level2",
+    "roll_level3",
+    "timed_shop",
+    "ju_bao_pen",
+    "charge_ranking",
+    "camp_war_pve",
+    "camp_war_pvp",
+    "plunder",
+    "online_time"
+  ],
+  "blocked_original_dependencies": {
+    "camp_war_pve": "GBaseInfo:AddCampWarPVEPoints and max/restore getters",
+    "camp_war_pvp": "GBaseInfo:AddCampWarPVPPoints and max/restore getters",
+    "plunder": "SCBaseInfo private m_rob_times_restore_left, LUEDUO_LEFTTIME, LUEDUO_COUNT",
+    "online_time_milestone": "Model.Option.OptionManager.GetOption(ANTI_ADDICTION), GBaseInfo:GetAntAddiction, ShowAntiAddiction",
+    "online_time_nil": "OptionManager and UIChat.AddMessage"
+  },
+  "safety": {
+    "requires_explicit_isolated_test_fixture": true,
+    "atomically_refuse_tick_when_blocked_branch_can_run": true,
+    "never_mount_A8V_heartbeat": true,
+    "never_change_formal_m_info_or_save": true,
+    "master_onloaded_blocked": 14,
+    "GM_no_write": true,
+    "no_UI_patch": true
+  }
+}

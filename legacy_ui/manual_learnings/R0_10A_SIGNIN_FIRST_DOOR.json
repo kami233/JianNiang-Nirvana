@@ -1,0 +1,105 @@
+{
+  "phase": "R0.10A",
+  "route": "MainMenu/签到 -> SignIn/UISignIn",
+  "construction_policy": "manual visible-door progression; no generic batch takeover",
+  "source_truth": [
+    "SignIn/UISignIn.xml",
+    "SignIn/UISignIn.lua",
+    "SignIn/UISignInCell.xml",
+    "SignIn/UISignInCell.lua",
+    "SignIn/UIMaterialItemBase.xml",
+    "SignIn/UIMaterialItemBase.lua",
+    "UIWinBackBase.xml",
+    "UIWinTitleBase.xml"
+  ],
+  "semantics": {
+    "outer_layer": {
+      "cocos_pos": [
+        0,
+        83
+      ],
+      "content": [
+        640,
+        822
+      ],
+      "godot_top": 233
+    },
+    "inner_scale9": {
+      "cocos_pos": [
+        26,
+        20
+      ],
+      "content": [
+        590,
+        772
+      ],
+      "godot_rect": [
+        26,
+        263,
+        590,
+        772
+      ]
+    },
+    "table_view": {
+      "direction": 1,
+      "fillOrder": 0,
+      "cocos_pos": [
+        -3,
+        30
+      ],
+      "view_size": [
+        640,
+        752
+      ],
+      "cell_size": [
+        640,
+        116
+      ],
+      "godot_rect": [
+        -3,
+        273,
+        640,
+        752
+      ]
+    },
+    "row_logic": "5 rewards per row; 31 days -> 7 rows, otherwise 6 rows",
+    "cell_item_centers": [
+      [
+        94,
+        62
+      ],
+      [
+        210,
+        62
+      ],
+      [
+        326,
+        62
+      ],
+      [
+        442,
+        62
+      ],
+      [
+        558,
+        62
+      ]
+    ],
+    "cell_item_scale": [
+      0.8,
+      0.8
+    ],
+    "runtime_title": "<month>月签到奖励",
+    "special_days": {
+      "3": "disantian.png",
+      "7": "diqitian.png"
+    },
+    "claim_glow": "enabled.png alpha pulse 0.5s out + 0.5s in in original Lua",
+    "deferred": [
+      "reward icon/data binding (idHeadImage / SignInRewards2)",
+      "true sign-in progress from new GameService",
+      "tap-to-claim / item detail routing",
+      "TLKuang_kapaitouxiangkuang_AEx reward effect"
+    ]
+  }
+}

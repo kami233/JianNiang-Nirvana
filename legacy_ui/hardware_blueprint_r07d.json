@@ -1,0 +1,96 @@
+{
+  "version": "R0.7D",
+  "canvas": [
+    640,
+    1138
+  ],
+  "sources": {
+    "head": "assets/Model/Play/HeadInfo/UIHeadInfo.xml",
+    "player_info": "assets/Model/Play/PlayerInfo/UIPlayerInfo.xml",
+    "bottom": "assets/Model/Play/BottomMenu/UIBottomMenu.xml",
+    "func": "assets/Model/Play/FuncMenu/UIFuncMenu.xml"
+  },
+  "top_hud": {
+    "background": "UIPlay/MainMenu/ding.png",
+    "avatar": "Cards/head/0.png",
+    "fields": [
+      "nickname",
+      "vip",
+      "diamonds",
+      "money",
+      "energy",
+      "level",
+      "exp"
+    ],
+    "plus_buttons": [
+      "idAddTiLi",
+      "idAddRanLiao",
+      "idAddZuanShi"
+    ]
+  },
+  "quick_row": [
+    [
+      "idJianJi",
+      "舰娘",
+      102,
+      89,
+      "UIPlay/MainMenu/btn-jianji-nor.png",
+      "UIPlay/MainMenu/btn_jianji_select.png"
+    ],
+    [
+      "idZhuangBei",
+      "装备",
+      193,
+      89,
+      "UIPlay/MainMenu/btn-zhuangbei-nor.png",
+      "UIPlay/MainMenu/btn_zhuangbei_select.png"
+    ],
+    [
+      "idZhuShou",
+      "助手",
+      284,
+      89,
+      "UIPlay/MainMenu/btn_zhushou_normal.png",
+      "UIPlay/MainMenu/btn_zhushou_select.png"
+    ],
+    [
+      "idFenJie",
+      "培养",
+      375,
+      89,
+      "UIPlay/MainMenu/btn_peiyang_normal.png",
+      "UIPlay/MainMenu/btn_peiyang_select.png"
+    ]
+  ],
+  "function_console": [
+    "分解",
+    "背包",
+    "任务",
+    "奖励",
+    "好友",
+    "图鉴",
+    "攻略"
+  ],
+  "player_popup": {
+    "panel": "UIPlay/PlayerInfo/xinxidiban.png",
+    "size": [
+      583,
+      589
+    ],
+    "fields": [
+      "昵称",
+      "资源",
+      "钻石",
+      "所属公会",
+      "经验",
+      "燃料",
+      "恢复时间",
+      "本机时间"
+    ],
+    "buttons": [
+      "更换昵称",
+      "更换头像",
+      "我知道了"
+    ]
+  }
+}

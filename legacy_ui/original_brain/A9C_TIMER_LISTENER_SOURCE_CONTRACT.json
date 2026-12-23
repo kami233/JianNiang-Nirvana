@@ -1,0 +1,500 @@
+{
+  "stage": "A9C",
+  "scope": "STATIC_ORIGINAL_LUA_LISTENER_SCAN_NO_DYNAMIC_COMPLETENESS_CLAIM",
+  "base_sign_hashes": {
+    "assets/Model/Play/Master/SCChip.lua": "4B6FF12DB7E5C7500008DA094A7652ABE627931C2788B4278993F1E3F41F5121",
+    "assets/Model/Play/Master/SCMaster.lua": "41ADCEBF3BD90C563EBFEDB5DC36CEE7115C5E0AA9F298F2231A88459CFD8D0E",
+    "assets/Model/Config/SoulCombinations.lua": "A0A4F125FEEC3A99B455B466622DC2955FE36FED926C5CEFBC5C88552F7452C1",
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+    "assets/Model/DBLogin.lua": "A6ED2C1BC18396526469C4A54D3F112206587229D526B8D79C97EF409F513898",
+    "assets/Model/Login/AccLogin/SDKLogin.lua": "9265D80182D6F5BC079C8595C59269CCB4039370EEC6F859F09EC99580C9ABF9",
+    "assets/Model/Base/EventDispatcher.lua": "5052CC97199D636A8AC7B48EDABB27ED13EFF294B62FC0AF6C42AAEA6F0F793E",
+    "assets/Model/Base/SCBase.lua": "BE3A46E5E07080350701181898CAC0E1CADB292CF84BADD1D22E5FFF9D85297C",
+    "assets/Model/Base/NTBase.lua": "D89F2F7CB9CC1C0B47A38F677CC9D95F06F1C7C78690525848B4F552FF00BF9E",
+    "assets/Model/Play/Master/NTEnterResetPointNotify.lua": "EC7B50FEC41019D3C101B994A27B823B030859B826246F34ED7A4CB19FA6B8DD",
+    "assets/Model/GameValues.lua": "402D5A2713ED1DEEC0E62C42C8B586F08EFC476CB77770B96102C73F406CED62",
+    "assets/Model/Fight/SCFight.lua": "C24B395CE6260BABB408D0DA6A7E41B68FF95B86777BBE99374DE22C8F19CA37",
+    "assets/Model/Play/Master/SSGetMyPlayer.lua": "B68F7DA9ACB8F41720396A3360C8C0EC9266BBF77ABBE53E3E9C7093696AFFDE",
+    "assets/Model/Option/OptionManager.lua": "596F24E1B66B0FF8B7DB4CAD3F0EFAE1DC6DCDC457ED794D68738429C1A2D6AC",
+    "assets/Model/GPlayHelper.lua": "453A3F512F3287097ACBE0B4A908ED7C6DC3A264CFB83A2CB2DFD2EAD33A0E24",
+    "assets/Model/Option/VersionOption.lua": "F1266CFD5F0504C34458A8C1B42B5AD59E91D6E009ABDBB930AAB804DC52CC41",
+    "assets/Model/Play/Chat/UIChat.lua": "7FD3FF3F73A777306C7D9FD9152E3F575BF428875E1D8E2E445198A07C4F4CED",
+    "assets/Model/Play/AntiAddiction/UIAntiAddiction.lua": "89C70744517A842F5A41C9EB8889B078CFD2EBDF6B2DD588AD5FB12AB73EE122",
+    "assets/Model/Option/SystemOption.lua": "2239AF36EB1210B07B1867B2E6DEFE47C9B2788CD0963256122E9882478E853F",
+    "assets/Model/Option/GameOption.lua": "FB11A2CD6BB116F955FC403F55D8BDE771B808DA46CF44B2E67F46A6CE3480B2",
+    "assets/Model/Play/BattleTabs/SCBattleTabs.lua": "CA256F043A4B0D394A2ACBF8043E2A52B515A4321AC6B91B536D0C3911AEABB0",
+    "assets/Model/Play/RankingTabs/SCRankingTabs.lua": "0FEE3475A2E7B67708E0D994C44570DA6947A1EB4C6E8123AB0574BED806554F",
+    "assets/Model/Play/BattleEnemyList/SCBattleEnemyList.lua": "8DD8120B4556A8AC6EA82CED1A2ECF522032FA05776201D0A4193961BC27D51C",
+    "assets/Model/Play/BottomMenu/SCBottomMenu.lua": "1D349B933929FF7723549F3B8F0C95F35F18D1CE9F1E69FBC3F694A35656E821",
+    "assets/Model/Play/MainMenu/SCMainMenu.lua": "9F0CC696F102DAEC17D0DED4998A14CDEBC9DCDC1B9176A6D13D8D2472960542",
+    "assets/Model/Play/TimedShop/SCTimedShop.lua": "E307532D19F7495C3171430A58B2BF6ED26C90916AA706B7E9075D8D05045525",
+    "assets/Model/Play/ActiveGetGold/SCActiveGetGold.lua": "8A82688813A9716CC00E5390EA85EE78693D0276F26990ABFDD6AE0705CE1DC6",
+    "assets/Model/Play/Plunder/UIPlunder.lua": "6EDC23FB334CCAD99EF03BFD633B7C8AF9971BA2D6498415E5D0A0850DC81BDC",
+    "assets/Model/Play/PlunderChallenge/UIPlunderChallenge.lua": "D777E081ACFF39B61E44183E57B766FAD0E6D2756EC8CE6669EA56F30EC828C4"
+  },
+  "formal_existing_hashes": {
+    "project.godot": "2200A6E199ABE545EDE9294E7E3057A412A197E064EBBBC55A911E65A87410D0",
+    "scripts/main.gd": "3B2D52A21D4D57C236BA9059F51B0577CF081AC5BD7202C9B08B4B2107592E5E",
+    "scripts/headinfo_source_bindings.gd": "B7C4A11619E8B6481C4C9AE5EB91355AA79F112CE4FDEC91FBDCED59D668F15B",
+    "legacy_ui/R0_10A8K_ORIGINAL_HEADINFO_DATA_CONTRACT.json": "D7851247EB792EED1490397D4E2940C2C4BA963ED7E4EE82B9A07F72F1BAD6B8",
+    "scripts/original_brain/original_event_dispatcher.gd": "69E4FE4CC5BAF21815AF0A1B858D5934AF43F89F37F8EDF06F0711CE65E76A06",
+    "scripts/original_brain/original_baseinfo_packet_record.gd": "9C88AF50169C25589E59439A22F64983027F55F926B3214F270B63CC322F1739",
+    "scripts/original_brain/original_packet_gate.gd": "4B40C7799C8496D63AA2680BE8E63AE8D1E14B2EE89E56496BA08EEC8D52E2B8",
+    "scripts/original_brain/a8m_kernel_smoke.gd": "67BE3BA6C9C554F58901A66D3B945AF8AF6A88F300FD5A35B955421D3C645D21",
+    "legacy_ui/original_brain/A8M_SOURCE_CONTRACT.json": "AE446CBDB8207FF71BD995BE4DF2E05B189E317721A12FFF600F84C82139B7E3",
+    "scripts/original_brain/original_baseinfo_api_stage2.gd": "1FC3415283270EF54DFEC1F24FA59EA80E2A645F98CFB4C6BA6DBC1781E97106",
+    "scripts/original_brain/a8n_api_smoke.gd": "DAF822D13163E54F671451D5DE85BA070987ED9CDC30DE921C4518643576FCA8",
+    "legacy_ui/original_brain/A8N_ORIGINAL_METHOD_EVIDENCE.json": "E7CAE9D29C581D3C5F0E86F11054EDA76DE2471C458E682B9F20EF2612D9F8D2",
+    "scripts/signin_a6_runtime.gd": "F3EDAA006F22B7E762DFA2A49A65D8FEA9F6ACA9A078271977F9B0EA31D60EA4",
+    "scripts/a7i_native_preview.gd": "D67CF3D57640991CB747CB722CEB5ECC1967941D255219BA8E8CEAC7C309AF50",
+    "legacy_ui/original_brain/A8O_NESTED_PACKET_CONTRACT.json": "5EE096EEB57AAADAB31AD0B16F68474C6862F20D3A7DC4A867B9BBEB5967D8FB",
+    "scripts/original_brain/original_nested_packet_gate_stage3.gd": "1E0660C6892E85E065C9A7AE108A2B13EE9173AF13202699B9B2D3F9E6B9C443",
+    "scripts/original_brain/original_player_intake_stage3.gd": "9B25820B194C8B9DE83795045B6A82C8BC840A1B19DCE39BA5F304384F5FA38B",
+    "scripts/original_brain/a8o_intake_smoke.gd": "6222042501C3E411E832C65D0C721FA981D875954DDF2DFEC5F0913C4D92C41E",
+    "legacy_ui/original_brain/A8P_DEEP_PACKET_CONTRACT.json": "47DDCDB09744D87DCC4A573EC3D6E1CEBFB6916B39BAA1206B81F291A63247D0",
+    "scripts/original_brain/original_deep_packet_gate_stage4.gd": "0899F5B7A27EBAADA4866C423B503BFFA58E11291B91337A89AEBA951934840C",
+    "scripts/original_brain/original_player_intake_stage4.gd": "27A136190DFEE5C5E10FC05D881D260527C4E03B67B835B4E60513C11D904745",
+    "scripts/original_brain/a8p_deep_intake_smoke.gd": "530137284E1E6C5CCF41A799E21830E1B4BACED604F070F7A524FBCA811E7915",
+    "legacy_ui/original_brain/A8Q_CROSS_MODEL_CONTRACT.json": "03E0BC7518961701BD13E3DB0D414D9A20D76DB1094303C07C13072956E230BA",
+    "scripts/original_brain/original_cross_model_gate_stage5.gd": "934084C0A23096F65DC75BB9BBA3982044706917F9E3F375E2B274FF988BBD51",
+    "scripts/original_brain/original_player_intake_stage5.gd": "45A458B9F63D96DA49A1C9FE13DCD516BF789558C92BC7699AEF993429C77690",
+    "scripts/original_brain/a8q_cross_model_smoke.gd": "4AFE9C8F81619127CB519091883BD6C9FDBCDD851892A6863D59FFBB7D831CFB",
+    "legacy_ui/original_brain/A8R_ORIGINAL_MODEL_LIFECYCLE_CONTRACT.json": "33FDDEAFFCC298D97F7E04133213C496C0EC5E2593E3E98450332A96D1AFE7A0",
+    "scripts/original_brain/original_model_lifecycle_gate_stage6.gd": "4EB7A72AC048117CE92F014BF9B5D75FFB7B6D97D2E88B342E3EE6FF1B79A4F4",
+    "scripts/original_brain/original_player_intake_stage6.gd": "26B0000E314E03F90F57830480CFBD72D075FF4C96D7470E1B104A56BACC8CDC",
+    "scripts/original_brain/a8r_lifecycle_smoke.gd": "9329F8CE6160C7703B07369FC72872DE5C08971A62900FAF5566067924B8AFCE",
+    "legacy_ui/original_brain/A8S_ORIGINAL_ITEM_RECIPE_CONTRACT.json": "9B4F43A11EFB19869DDAB8C22BC5EAB5EAA77CF6DE5046EB1E4BA40856EA2416",
+    "scripts/original_brain/a8s_model_ports_smoke.gd": "9A83D5A8252118BA1958AD1CF3BE1FB48BE1C9D629869FAB63BFC48ADAC60A67",
+    "scripts/original_brain/original_master_item_partition_stage7.gd": "F4850834C040A749EE04FBB9985571EFA46AFD689528771EFA01ED62318B741F",
+    "scripts/original_brain/original_model_port_readiness_stage7.gd": "EAB4B6A130E8EE97706BFAFD2DDAD436FA2F55AC5704D7E6D23D686A1D5CCABC",
+    "scripts/original_brain/original_scitem_port_stage7.gd": "2A97AF8E39ADDF7E7140976E8B27D259CA6A21955388969F617775733EBC9652",
+    "scripts/original_brain/original_screcipe_port_stage7.gd": "E0AFA301858E9CA67D37E832CC79BAD7A4314D95ED42FAD546B8C86F317840CA",
+    "legacy_ui/original_brain/A8T_ORIGINAL_SCCHIP_CONTRACT.json": "BC810DD761BE09D48B5266E39100A6CD4FD2D2A3F435BE75112EB99C1FBDD735",
+    "scripts/original_brain/original_scchip_port_stage8.gd": "CCC27E663A854E95F87BF4DE194301EAD936F3F1BA858966DAC8C845D38A4269",
+    "scripts/original_brain/original_model_port_readiness_stage8.gd": "EBE6D6206F189CDB5352F61370A2F8448A89FE9DD93638A1C3E2E7B2419CEB9F",
+    "scripts/original_brain/a8t_scchip_smoke.gd": "442F47DF5BF4F7AC14CE2FF86531ADBF17508B2711DD4F0030CD1840DA4229D1",
+    "legacy_ui/original_brain/A8U_SCBASEINFO_ONLOADED_SOURCE_CONTRACT.json": "545EA86D6843573937C952EC7302D143667415C010FC6BFB6B215020D350CC82",
+    "scripts/original_brain/original_scbaseinfo_onloaded_adapter_stage9.gd": "CF035761D86E69F4CF7AECEB0DB26C86CDE5E9792E7C30234887E5EE91ACA608",
+    "scripts/original_brain/original_scbaseinfo_stage9_readiness.gd": "7C7B40517670176FB81CADA55E962AB53C94C42D0D32EE38262393649216181B",
+    "scripts/original_brain/a8u_scbaseinfo_smoke.gd": "CD49210814E46030BD5D01126F01E1FEDAC7D3ABCF587C755E4C1D8052E51AFE",
+    "legacy_ui/original_brain/A8V_SCBASEINFO_LIFECYCLE_SOURCE_CONTRACT.json": "821D8BD78DE7D685E93DFB9A840FE1460F31CE6300E7EBE3FBA7EC06387B8BB7",
+    "scripts/original_brain/a8v_scbaseinfo_lifecycle_smoke.gd": "70BC4AD707EF75E105E1B96B0D4213DACF69DD129CEA1FDD1665C826442634CD",
+    "scripts/original_brain/original_scbaseinfo_lifecycle_readiness_stage10.gd": "0568916AC05400C8AAF5C528DF08E8E0704865511BE4EF1B01CAD17677251EE1",
+    "scripts/original_brain/original_scbaseinfo_lifecycle_stage10.gd": "691D771F73EADADE7C2388F065203EA4698F24BDC5C22A8562A24E6B9783E55A",
+    "legacy_ui/original_brain/A8W_SCBASEINFO_UPDATE_TIMER_SOURCE_CONTRACT.json": "DAC2855A421603AF76D3D7455F66268AF55DBCCE7791C9BA858673BD932DAE54",
+    "scripts/original_brain/original_scbaseinfo_update_timer_stage11.gd": "A1B4859EF36C5D0CA613B0252A4974CE2CC547F047DCADE259DBE86302779341",
+    "scripts/original_brain/original_scbaseinfo_timer_readiness_stage11.gd": "B4AF87BD2EFA588462BCE426FE27084F80A0117A4C25A7BAE22AD1AB4A6B310A",
+    "scripts/original_brain/a8w_scbaseinfo_timer_smoke.gd": "0D73B984248DB484E1087557C60F49B623BF5D83DD56F9E7A7869A8A2A573B63",
+    "legacy_ui/original_brain/A8X_SCBASEINFO_CAMP_PLUNDER_SOURCE_CONTRACT.json": "782D7741FDE08E83F6E9F6D75F6D37D5D08FC7C53DACBCBF9014D7E88441A014",
+    "scripts/original_brain/original_scbaseinfo_camp_plunder_stage12.gd": "4CC7BE1863DB8A8C34F4E2716EE8B108062D8201214D3FC954A4326E97BC42BF",
+    "scripts/original_brain/original_scbaseinfo_timer_readiness_stage12.gd": "133A34805175FF6E5320ACE1566AD88B0B7C56555E6C08C7DE71F435D8D347C1",
+    "scripts/original_brain/a8x_scbaseinfo_camp_plunder_smoke.gd": "1F06870369170E32BDAF0FCB8E9EA1C338289103E3753003E69C56CF44ECCF0F",
+    "scripts/original_brain/original_scbaseinfo_timer_readiness_stage13.gd": "CC579162B189B169BD3F283968F7CD9A85FC3B1E68F6A435F056C711216A3F20",
+    "scripts/original_brain/a8y_online_antiaddiction_smoke.gd": "1521CAC8BA53FBC8EE22C7D340D24B8E6DACCDE95EC01AB1CC493E5F15E6806A",
+    "scripts/original_brain/original_scbaseinfo_online_stage13.gd": "22AD8BE454A6A6EDA1659AAD2DEFFC82132DC2E7CC22541E16B8875A76F3BDDC",
+    "legacy_ui/original_brain/A8Y_SCBASEINFO_ONLINE_ANTIADDICTION_SOURCE_CONTRACT.json": "0D21DB8266F5F8298EBA75CB1AD7E4E5D93146203360175B02F9E5549984CE2F",
+    "legacy_ui/original_brain/A8Z_SCBASEINFO_FULL_UPDATE_TIMER_SOURCE_CONTRACT.json": "D14816B94E353092AE1159BF4F4799B38745F3545DA372BEFE994089AD4C3A57",
+    "scripts/original_brain/original_scbaseinfo_full_timer_stage14.gd": "5B7066A28F9BB8CB645E735FE8E184AAB40F04C8E3BDEA1D8B75A5F4FFC6838D",
+    "scripts/original_brain/original_scbaseinfo_timer_readiness_stage14.gd": "FE49C006DB8C18BAC9A98E558C40CF0B46B07C9DB28731CE45D1DEAB5980EC01",
+    "scripts/original_brain/a8z_full_timer_smoke.gd": "1FF25AF0671E9F643C5D8493F5164E20572BF0B20F29176DCF07A7ED7E3EA6F2",
+    "legacy_ui/original_brain/A9A_EVENT_TIMER_SOURCE_CONTRACT.json": "4C5A098CEFE0FE34F65E6AFC9326073E4E6F14EE0EC097262C51EDC559091234",
+    "scripts/original_brain/original_option_layer_rehearsal_stage15.gd": "2AE01E3EC859AE9A802B83C45B10975EE6A7812482E9805421C43E504686DF4C",
+    "scripts/original_brain/original_timer_event_boundary_stage15.gd": "F2561D888C08B930B5E2A960BFF988A320E66E4C81292FF2F6C6E16C6FA5A6CC",
+    "scripts/original_brain/a9a_event_option_owner_smoke.gd": "D86637E7DFC04FF52F42DBD6C2430AE4748614A6378E8AEBD0B6D6EC5683B4F0",
+    "legacy_ui/original_brain/A9B_SOURCE_CAUSAL_TIMER_CONTRACT.json": "D867B5459F8C164C427EEA0FE6D43A3BD08B62C16E5372DC064F757C57B4972D",
+    "scripts/original_brain/original_scbaseinfo_causal_timer_stage16.gd": "4973282EA3AA50C2DB97220805EFE8B00650065E92F5AFA3575218BC07B5BD4E",
+    "scripts/original_brain/original_scbaseinfo_timer_readiness_stage16.gd": "4B52646ED07670D1BF140D28ED67362A9B89AAC9EE1FE4B0B6AE30F7DC8C9A93",
+    "scripts/original_brain/a9b_causal_timer_smoke.gd": "BBF2DEFE4A5CDC5D5947309A0578539194A37F1FC0FF9992BEFC89A77EA48F8A"
+  },
+  "timer_events": [
+    "Event_CardRoll_Changed",
+    "Event_TimedShop_Changed",
+    "Event_JuBaoPen_Changed",
+    "Event_RankingCharge_Changed",
+    "Event_PVEPoints_Changed",
+    "Event_PVPPoints_Changed",
+    "Event_PlunderTimes_Changed"
+  ],
+  "registration_counts": {
+    "Event_CardRoll_Changed": 1,
+    "Event_TimedShop_Changed": 2,
+    "Event_JuBaoPen_Changed": 2,
+    "Event_RankingCharge_Changed": 1,
+    "Event_PVEPoints_Changed": 3,
+    "Event_PVPPoints_Changed": 4,
+    "Event_PlunderTimes_Changed": 3
+  },
+  "total_registrations": 16,
+  "owner_count": 9,
+  "registrations": [
+    {
+      "event": "Event_JuBaoPen_Changed",
+      "owner": "assets/Model/Play/ActiveGetGold/SCActiveGetGold.lua",
+      "line": 7,
+      "handle": "m_handlerEvent1",
+      "callback": "function () self.m_ui:UpdateActiveGetGold()\tend)",
+      "source_statement": "self.m_handlerEvent1 = GBaseInfo:AddListener(\"Event_JuBaoPen_Changed\",function () self.m_ui:UpdateActiveGetGold()\tend)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PVPPoints_Changed",
+      "owner": "assets/Model/Play/BattleEnemyList/SCBattleEnemyList.lua",
+      "line": 5,
+      "handle": "m_handlerEvent1",
+      "callback": "function () self.m_ui:UpdateBottom()\tend)",
+      "source_statement": "self.m_handlerEvent1 = GBaseInfo:AddListener(\"Event_PVPPoints_Changed\",function () self.m_ui:UpdateBottom()\tend)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PVEPoints_Changed",
+      "owner": "assets/Model/Play/BattleTabs/SCBattleTabs.lua",
+      "line": 11,
+      "handle": "m_handlerEvent2",
+      "callback": "function () self.m_ui:UpdateBottom()\tend)",
+      "source_statement": "self.m_handlerEvent2 = GBaseInfo:AddListener(\"Event_PVEPoints_Changed\",function () self.m_ui:UpdateBottom()\tend)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PVPPoints_Changed",
+      "owner": "assets/Model/Play/BattleTabs/SCBattleTabs.lua",
+      "line": 12,
+      "handle": "m_handlerEvent1",
+      "callback": "function () self.m_ui:UpdateBottom()\tend)",
+      "source_statement": "self.m_handlerEvent1 = GBaseInfo:AddListener(\"Event_PVPPoints_Changed\",function () self.m_ui:UpdateBottom()\tend)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PVPPoints_Changed",
+      "owner": "assets/Model/Play/BottomMenu/SCBottomMenu.lua",
+      "line": 13,
+      "handle": "m_handlerEvent1",
+      "callback": "function(args) UpdateBattleUIState(self) end)",
+      "source_statement": "self.m_handlerEvent1 = GBaseInfo:AddListener(\"Event_PVPPoints_Changed\",function(args) UpdateBattleUIState(self) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PVEPoints_Changed",
+      "owner": "assets/Model/Play/BottomMenu/SCBottomMenu.lua",
+      "line": 14,
+      "handle": "m_handlerEvent2",
+      "callback": "function(args) UpdateBattleUIState(self) end)",
+      "source_statement": "self.m_handlerEvent2 = GBaseInfo:AddListener(\"Event_PVEPoints_Changed\",function(args) UpdateBattleUIState(self) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_CardRoll_Changed",
+      "owner": "assets/Model/Play/BottomMenu/SCBottomMenu.lua",
+      "line": 20,
+      "handle": "m_handlerEvent5",
+      "callback": "function(args) MarketNotice(self,args) end)",
+      "source_statement": "self.m_handlerEvent5 = GBaseInfo:AddListener(\"Event_CardRoll_Changed\",function(args) MarketNotice(self,args) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PlunderTimes_Changed",
+      "owner": "assets/Model/Play/BottomMenu/SCBottomMenu.lua",
+      "line": 28,
+      "handle": "m_handlerEvent12",
+      "callback": "function() UpdateBattleUIState(self) end)",
+      "source_statement": "self.m_handlerEvent12 = GBaseInfo:AddListener(\"Event_PlunderTimes_Changed\",function() UpdateBattleUIState(self) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_TimedShop_Changed",
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "line": 29,
+      "handle": "m_handlerEvent12",
+      "callback": "function() UpdateMainBtnList(self) end)",
+      "source_statement": "self.m_handlerEvent12 = GBaseInfo:AddListener(\"Event_TimedShop_Changed\",function() UpdateMainBtnList(self) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_JuBaoPen_Changed",
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "line": 30,
+      "handle": "m_handlerEvent13",
+      "callback": "function() UpdateMainBtnList(self) end)",
+      "source_statement": "self.m_handlerEvent13 = GBaseInfo:AddListener(\"Event_JuBaoPen_Changed\",function() UpdateMainBtnList(self) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_RankingCharge_Changed",
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "line": 37,
+      "handle": "m_handlerEvent16",
+      "callback": "function() UpdateMainBtnList(self) end)",
+      "source_statement": "self.m_handlerEvent16 = GBaseInfo:AddListener(\"Event_RankingCharge_Changed\",function() UpdateMainBtnList(self) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PlunderTimes_Changed",
+      "owner": "assets/Model/Play/Plunder/UIPlunder.lua",
+      "line": 21,
+      "handle": "m_handlerEvent1",
+      "callback": "function() UpdateTimes(self) end)",
+      "source_statement": "self.m_handlerEvent1 = GBaseInfo:AddListener(\"Event_PlunderTimes_Changed\",function() UpdateTimes(self) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PlunderTimes_Changed",
+      "owner": "assets/Model/Play/PlunderChallenge/UIPlunderChallenge.lua",
+      "line": 10,
+      "handle": "m_handlerEvent1",
+      "callback": "function() UpdateTimes(self) end)",
+      "source_statement": "self.m_handlerEvent1 = GBaseInfo:AddListener(\"Event_PlunderTimes_Changed\",function() UpdateTimes(self) end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PVEPoints_Changed",
+      "owner": "assets/Model/Play/RankingTabs/SCRankingTabs.lua",
+      "line": 11,
+      "handle": "m_handlerEvent2",
+      "callback": "function () self.m_ui:UpdateBottom()\tend)",
+      "source_statement": "self.m_handlerEvent2 = GBaseInfo:AddListener(\"Event_PVEPoints_Changed\",function () self.m_ui:UpdateBottom()\tend)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_PVPPoints_Changed",
+      "owner": "assets/Model/Play/RankingTabs/SCRankingTabs.lua",
+      "line": 12,
+      "handle": "m_handlerEvent1",
+      "callback": "function () self.m_ui:UpdateBottom()\tend)",
+      "source_statement": "self.m_handlerEvent1 = GBaseInfo:AddListener(\"Event_PVPPoints_Changed\",function () self.m_ui:UpdateBottom()\tend)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    },
+    {
+      "event": "Event_TimedShop_Changed",
+      "owner": "assets/Model/Play/TimedShop/SCTimedShop.lua",
+      "line": 9,
+      "handle": "m_handlerEvent2",
+      "callback": "function() self.m_ui:UpdateTimedShopUI() end)",
+      "source_statement": "self.m_handlerEvent2 = GBaseInfo:AddListener(\"Event_TimedShop_Changed\",function() self.m_ui:UpdateTimedShopUI() end)",
+      "effect": "UI_OR_TRANSITIVE_UNVERIFIED",
+      "active_source_registration": true,
+      "has_matching_removal_statement": true
+    }
+  ],
+  "handle_slot_reuse": [
+    {
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "handle": "m_handlerEvent12",
+      "events": [
+        "Event_HasDailyRewards_Enter",
+        "Event_TimedShop_Changed"
+      ]
+    },
+    {
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "handle": "m_handlerEvent8",
+      "events": [
+        "Event_SignIn_Changed",
+        "Event_GainUseItem_Changed",
+        "Event_FriendEneryTimes_Changed"
+      ]
+    },
+    {
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "handle": "m_handlerEvent9",
+      "events": [
+        "Event_Level_Changed",
+        "Event_BaseInfo_Changed"
+      ]
+    }
+  ],
+  "source_inspection": {
+    "all_lua_sources_scanned": 6058,
+    "unparsed_literal_registrations": [],
+    "limits": [
+      "Static literal registration lines only; dynamic Lua registration and runtime active owner graph not attested",
+      "Matching RemoveListener source text does not prove cleanup executes or correct handle identity",
+      "Transitive UI callback, EventDispatcher arbitrary reentrancy, network and other side effects not certified"
+    ]
+  },
+  "production_boundary": {
+    "master_blocked": 14,
+    "A8V_Timer_connected": false,
+    "real_player_connected": false,
+    "real_callback_effects_rollback": false,
+    "live_OptionManager": false,
+    "production_ready": false
+  },
+  "callback_ui_effect_evidence": [
+    {
+      "event": "Event_JuBaoPen_Changed",
+      "owner": "assets/Model/Play/ActiveGetGold/SCActiveGetGold.lua",
+      "line": 7,
+      "kind": "DIRECT_UI_CALL",
+      "entry": "function () self.m_ui:UpdateActiveGetGold()\tend)",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PVPPoints_Changed",
+      "owner": "assets/Model/Play/BattleEnemyList/SCBattleEnemyList.lua",
+      "line": 5,
+      "kind": "DIRECT_UI_CALL",
+      "entry": "function () self.m_ui:UpdateBottom()\tend)",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PVEPoints_Changed",
+      "owner": "assets/Model/Play/BattleTabs/SCBattleTabs.lua",
+      "line": 11,
+      "kind": "DIRECT_UI_CALL",
+      "entry": "function () self.m_ui:UpdateBottom()\tend)",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PVPPoints_Changed",
+      "owner": "assets/Model/Play/BattleTabs/SCBattleTabs.lua",
+      "line": 12,
+      "kind": "DIRECT_UI_CALL",
+      "entry": "function () self.m_ui:UpdateBottom()\tend)",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PVPPoints_Changed",
+      "owner": "assets/Model/Play/BottomMenu/SCBottomMenu.lua",
+      "line": 13,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "UpdateBattleUIState",
+      "helper_source_line": 78,
+      "helper_sha256": "81A6622F823C7F12BCA552840938C36199B53AB6F83C24B73A2E4CAF8B233E5E",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PVEPoints_Changed",
+      "owner": "assets/Model/Play/BottomMenu/SCBottomMenu.lua",
+      "line": 14,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "UpdateBattleUIState",
+      "helper_source_line": 78,
+      "helper_sha256": "81A6622F823C7F12BCA552840938C36199B53AB6F83C24B73A2E4CAF8B233E5E",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_CardRoll_Changed",
+      "owner": "assets/Model/Play/BottomMenu/SCBottomMenu.lua",
+      "line": 20,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "MarketNotice",
+      "helper_source_line": 233,
+      "helper_sha256": "E87B050689C307DD8F0402D9B45C8121BE0ECF87D07FF14D8A9B9A4D6742B6E7",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PlunderTimes_Changed",
+      "owner": "assets/Model/Play/BottomMenu/SCBottomMenu.lua",
+      "line": 28,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "UpdateBattleUIState",
+      "helper_source_line": 78,
+      "helper_sha256": "81A6622F823C7F12BCA552840938C36199B53AB6F83C24B73A2E4CAF8B233E5E",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_TimedShop_Changed",
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "line": 29,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "UpdateMainBtnList",
+      "helper_source_line": 280,
+      "helper_sha256": "3DCAB6093B83B5F79548511D7852598972FF92F2042A16E0B0EB5840BC84832A",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_JuBaoPen_Changed",
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "line": 30,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "UpdateMainBtnList",
+      "helper_source_line": 280,
+      "helper_sha256": "3DCAB6093B83B5F79548511D7852598972FF92F2042A16E0B0EB5840BC84832A",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_RankingCharge_Changed",
+      "owner": "assets/Model/Play/MainMenu/SCMainMenu.lua",
+      "line": 37,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "UpdateMainBtnList",
+      "helper_source_line": 280,
+      "helper_sha256": "3DCAB6093B83B5F79548511D7852598972FF92F2042A16E0B0EB5840BC84832A",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PlunderTimes_Changed",
+      "owner": "assets/Model/Play/Plunder/UIPlunder.lua",
+      "line": 21,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "UpdateTimes",
+      "helper_source_line": 50,
+      "helper_sha256": "558736FE055FF6D299575487796C8F048B14D3823EF89D982625912BB52E1CC5",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PlunderTimes_Changed",
+      "owner": "assets/Model/Play/PlunderChallenge/UIPlunderChallenge.lua",
+      "line": 10,
+      "kind": "NAMED_HELPER_UI_CALL",
+      "entry": "UpdateTimes",
+      "helper_source_line": 98,
+      "helper_sha256": "9931D0FB097066E13212AFEAC57F16AC631F2FD1B71FE85E7698356E0D99E5EC",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PVEPoints_Changed",
+      "owner": "assets/Model/Play/RankingTabs/SCRankingTabs.lua",
+      "line": 11,
+      "kind": "DIRECT_UI_CALL",
+      "entry": "function () self.m_ui:UpdateBottom()\tend)",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_PVPPoints_Changed",
+      "owner": "assets/Model/Play/RankingTabs/SCRankingTabs.lua",
+      "line": 12,
+      "kind": "DIRECT_UI_CALL",
+      "entry": "function () self.m_ui:UpdateBottom()\tend)",
+      "ui_path_attested": true
+    },
+    {
+      "event": "Event_TimedShop_Changed",
+      "owner": "assets/Model/Play/TimedShop/SCTimedShop.lua",
+      "line": 9,
+      "kind": "DIRECT_UI_CALL",
+      "entry": "function() self.m_ui:UpdateTimedShopUI() end)",
+      "ui_path_attested": true
+    }
+  ],
+  "observed_ui_paths": 16
+}

@@ -1,0 +1,2949 @@
+{
+  "Model/Play/CardDesc/UICardDesc.xml": {
+    "nodes": [
+      {
+        "tag": "Layer",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "bind": "UICardDesc",
+          "passThrough": "false",
+          "touchEnabled": "true",
+          "zOrder": "10"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "100%"
+          }
+        },
+        "depth": 0
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/DeskTop/otherDi.jpg"
+          },
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "zOrder": "111",
+          "visible": "true"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/FormMain/FormMain_chilun.png"
+          },
+          "Pos": {
+            "relative": "RightTop",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "1",
+            "y": "1"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idLeftUpSpr",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idLeftUpSpr",
+          "zOrder": "111"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/FormMain/FormMain_chilun.png"
+          },
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "110",
+            "y": "-128"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Node",
+        "id": "idSelectUp",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idSelectUp",
+          "zOrder": "1",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "260"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "idSelectUp",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/FormMain/FormMain_up.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "230"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "idSelectUp",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/FormMain/FormMain_titile_bk.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "95"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelBMFont",
+        "id": "idTitleLabel",
+        "inherit": "",
+        "parent_id": "idSelectUp",
+        "attrs": {
+          "id": "idTitleLabel",
+          "fntFile": "Res/UIFont/30haohan.fnt",
+          "text": "舰 娘",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "1",
+            "y": "-35"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "Button",
+        "id": "idDiBtn",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idDiBtn",
+          "visible": "false",
+          "zoomEnabled": "false",
+          "zOrder": "-1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/1pxhui.png"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Button",
+        "id": "idDouDiBtn",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idDouDiBtn",
+          "visible": "false",
+          "zoomEnabled": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/1px.png"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idCardSpr1",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idCardSpr1"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/Cards/Alats/111101001_2.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "83"
+          },
+          "Scale": {
+            "x": "0.8",
+            "y": "0.8"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idMidName",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idMidName",
+          "text": "",
+          "fontSize": "30",
+          "color": "f3ffff"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightBottom",
+            "x": "-10",
+            "y": "450"
+          },
+          "Anchor": {
+            "x": "1",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idMidJPName",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idMidJPName",
+          "text": "",
+          "fontSize": "30",
+          "color": "f3ffff"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightBottom",
+            "x": "-10",
+            "y": "415"
+          },
+          "Anchor": {
+            "x": "1",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Button",
+        "id": "idScreenMidBtn",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idScreenMidBtn",
+          "touchHandler": "idScreenMidBtn_OnTouch",
+          "zoomEnabled": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightBottom",
+            "x": "0",
+            "y": "526"
+          },
+          "Anchor": {
+            "x": "1",
+            "y": "0.5"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/Lib/btn_laba_nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/Lib/btn_laba_sel.png"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Node",
+        "id": "idNodeDingHun",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idNodeDingHun"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "-100",
+            "y": "200"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idFlowerBg",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idFlowerBg",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/flower.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "165",
+            "y": "245"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idFlowerImg",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idFlowerImg",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/flower_hover.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "165",
+            "y": "245"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idRingBg",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idRingBg",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/ring.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "180",
+            "y": "240"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idRingImg",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idRingImg",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/ring_hover.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "180",
+            "y": "240"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartBg1",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartBg1",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "255",
+            "y": "255"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartBg2",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartBg2",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "255",
+            "y": "235"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartBg3",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartBg3",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "235",
+            "y": "255"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartBg4",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartBg4",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "235",
+            "y": "235"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartBg5",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartBg5",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "215",
+            "y": "255"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartBg6",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartBg6",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "215",
+            "y": "235"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartBg7",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartBg7",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "195",
+            "y": "255"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartBg8",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartBg8",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "195",
+            "y": "235"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartImg1",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartImg1",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart_over.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "255",
+            "y": "255"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartImg2",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartImg2",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart_over.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "255",
+            "y": "235"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartImg3",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartImg3",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart_over.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "235",
+            "y": "255"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartImg4",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartImg4",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart_over.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "235",
+            "y": "235"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartImg5",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartImg5",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart_over.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "215",
+            "y": "255"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartImg6",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartImg6",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart_over.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "215",
+            "y": "235"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartImg7",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartImg7",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart_over.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "195",
+            "y": "255"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeartImg8",
+        "inherit": "",
+        "parent_id": "idNodeDingHun",
+        "attrs": {
+          "id": "idHeartImg8",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/Marry/heart_over.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "195",
+            "y": "235"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Node",
+        "id": "idEquipContent",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idEquipContent",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "-3%"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Layer",
+        "id": "idFabaoCover",
+        "inherit": "",
+        "parent_id": "idEquipContent",
+        "attrs": {
+          "id": "idFabaoCover",
+          "passThrough": "false",
+          "touchHandler": "idFabaoCover_OnTouch",
+          "ignoreAnchor": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "320",
+            "y": "40%"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Content": {
+            "w": "640",
+            "h": "647"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Scale9Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "idFabaoCover",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "31",
+            "y": "-85"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          },
+          "Content": {
+            "w": "580",
+            "h": "41%"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "Sprite",
+        "id": "idScrollSprite",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idScrollSprite"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/XiangQingDi.png"
+          },
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "ScrollView",
+        "id": "idNewPathView",
+        "inherit": "",
+        "parent_id": "idScrollSprite",
+        "attrs": {
+          "id": "idNewPathView",
+          "direction": "1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "70"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "675"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "100%-92"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idScrollRoleActionBG",
+        "inherit": "",
+        "parent_id": "idNewPathView",
+        "attrs": {
+          "id": "idScrollRoleActionBG"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "735"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "Sprite",
+        "id": "idZhuangBeiSprite",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idZhuangBeiSprite"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "438"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Node",
+        "id": "idProtectBtnNode",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idProtectBtnNode"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Bottom",
+            "x": "0",
+            "y": "32"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Button",
+        "id": "idProtect",
+        "inherit": "",
+        "parent_id": "idProtectBtnNode",
+        "attrs": {
+          "id": "idProtect",
+          "touchHandler": "idProtect_OnTouch",
+          "visible": "false"
+        },
+        "props": {
+          "Normal": {
+            "fntFile": "Res/UIFont/25haohan.fnt",
+            "text": "保 护",
+            "file": "Res/UIPlay/btn-2-nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-2-sel.png"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Button",
+        "id": "idUnProtect",
+        "inherit": "",
+        "parent_id": "idProtectBtnNode",
+        "attrs": {
+          "id": "idUnProtect",
+          "touchHandler": "idUnProtect_OnTouch"
+        },
+        "props": {
+          "Normal": {
+            "fntFile": "Res/UIFont/25haohan.fnt",
+            "text": "解除保护",
+            "file": "Res/UIPlay/btn-2-nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-2-sel.png"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Button",
+        "id": "idMarry",
+        "inherit": "",
+        "parent_id": "idProtectBtnNode",
+        "attrs": {
+          "id": "idMarry",
+          "touchHandler": "idMarry_OnTouch",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "150",
+            "y": "0"
+          },
+          "Normal": {
+            "fntFile": "Res/UIFont/25haohan.fnt",
+            "text": "订 婚",
+            "file": "Res/UIPlay/btn-2-nor.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-2-sel.png"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Button",
+        "id": "idNewClose",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idNewClose",
+          "touchHandler": "idClose_OnTouch",
+          "zOrder": "111"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftTop",
+            "x": "40",
+            "y": "-52"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-back.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/btn-back.png"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idTopActionBG",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idTopActionBG",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "320",
+            "y": "40%+83"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Menu",
+        "id": "idSlots",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idSlots"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "40%+83"
+          },
+          "Content": {
+            "w": "640",
+            "h": "500"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot1",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot1",
+          "inherit": "/Model/Play/UIFabaoBase"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-220",
+            "y": "50"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot2",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot2",
+          "inherit": "/Model/Play/UIFabaoBase"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-220",
+            "y": "-80"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot3",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot3",
+          "inherit": "/Model/Play/UIFabaoBase"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-220",
+            "y": "-208"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot4",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot4",
+          "inherit": "/Model/Play/UIFabaoBase"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "220",
+            "y": "50"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot5",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot5",
+          "inherit": "/Model/Play/UIFabaoBase"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "220",
+            "y": "-80"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot6",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot6",
+          "inherit": "/Model/Play/UIFabaoBase"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "220",
+            "y": "-208"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Menu",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "zOrder": "10000"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightTop",
+            "x": "-64.5",
+            "y": "-55.5"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "MenuItemImage",
+        "id": "idPage1",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idPage1",
+          "norFile": "Res/UIPlay/CardDesc/btn_xiangqing_nor.png",
+          "selFile": "Res/UIPlay/CardDesc/btn_xiangqing_sel.png",
+          "tapHandler": "idPage1_OnTap"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItemImage",
+        "id": "idPage2",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idPage2",
+          "norFile": "Res/UIPlay/CardDesc/btn_zhuangbei_nor.png",
+          "selFile": "Res/UIPlay/CardDesc/btn_zhuangbei_sel.png",
+          "tapHandler": "idPage2_OnTap"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      }
+    ],
+    "named_count": 51
+  },
+  "Model/Play/UIFabaoBase.xml": {
+    "nodes": [
+      {
+        "tag": "MenuItem",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "bind": "UIFabaoBase",
+          "tapHandler": "UIFabaoBase_OnTap"
+        },
+        "props": {
+          "Content": {
+            "w": "110",
+            "h": "110"
+          }
+        },
+        "depth": 0
+      },
+      {
+        "tag": "Sprite",
+        "id": "idBack",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idBack"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/110x110card.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idGround",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idGround"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idHeadImage",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idHeadImage"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Scale": {
+            "x": "1",
+            "y": "1"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idOpenLevel",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idOpenLevel",
+          "fontSize": "20",
+          "color": "afafaf"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "-35"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idSelect",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idSelect",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/110x110cover.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idRound",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idRound",
+          "fontSize": "20",
+          "color": "bdfff1",
+          "zOrder": "2"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Left",
+            "x": "0",
+            "y": "-70"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idEffect",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idEffect",
+          "fontSize": "22",
+          "color": "FFCD93"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Left",
+            "x": "0",
+            "y": "-85"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idAdd",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idAdd",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/DeskTop/add.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idLock",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idLock",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIIcon/icon_protected.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idKaiFaLevelDi",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idKaiFaLevelDi",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIIcon/kf_level_di.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "5",
+            "y": "30"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idKaiFaLevel1",
+        "inherit": "",
+        "parent_id": "idKaiFaLevelDi",
+        "attrs": {
+          "id": "idKaiFaLevel1"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIIcon/kf_level_star.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idKaiFaLevel2",
+        "inherit": "",
+        "parent_id": "idKaiFaLevelDi",
+        "attrs": {
+          "id": "idKaiFaLevel2"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIIcon/kf_level_star.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "12"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idKaiFaLevel3",
+        "inherit": "",
+        "parent_id": "idKaiFaLevelDi",
+        "attrs": {
+          "id": "idKaiFaLevel3"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIIcon/kf_level_star.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "24"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idKaiFaLevel4",
+        "inherit": "",
+        "parent_id": "idKaiFaLevelDi",
+        "attrs": {
+          "id": "idKaiFaLevel4"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIIcon/kf_level_star.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "36"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idKaiFaLevel5",
+        "inherit": "",
+        "parent_id": "idKaiFaLevelDi",
+        "attrs": {
+          "id": "idKaiFaLevel5"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIIcon/kf_level_star.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "48"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idKaiFaLevel6",
+        "inherit": "",
+        "parent_id": "idKaiFaLevelDi",
+        "attrs": {
+          "id": "idKaiFaLevel6"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIIcon/kf_level_star.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "60"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "idColor",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idColor"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idType",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idType",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightTop",
+            "x": "-3",
+            "y": "-3"
+          },
+          "Anchor": {
+            "x": "1",
+            "y": "1"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idSpecial",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idSpecial",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/110x110special.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idSlotType",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idSlotType",
+          "zOrder": "1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "95",
+            "y": "93"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "LabelBMFont",
+        "id": "idLevel",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idLevel",
+          "fntFile": "Res/UIFont/20fangzheng.fnt",
+          "text": "99"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "18",
+            "y": "14"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "LabelBMFont",
+        "id": "idGaiZaoLevel",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idGaiZaoLevel",
+          "fntFile": "Res/UIFont/20fangzheng.fnt",
+          "text": "+9",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightBottom",
+            "x": "-5",
+            "y": "14"
+          },
+          "Anchor": {
+            "x": "1",
+            "y": "0.5"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idElemActive",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idElemActive",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "idCanDo",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idCanDo",
+          "visible": "false"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/num-tip.png"
+          },
+          "Pos": {
+            "relative": "RightTop",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 1
+      }
+    ],
+    "named_count": 24
+  },
+  "Model/Play/Compose/UICompose.xml": {
+    "nodes": [
+      {
+        "tag": "Layer",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "bind": "UICompose",
+          "passThrough": "false",
+          "touchEnabled": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "-320",
+            "y": "-520"
+          },
+          "Content": {
+            "w": "640",
+            "h": "760"
+          }
+        },
+        "depth": 0
+      },
+      {
+        "tag": "Node",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "10"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "Content": {
+            "w": "577",
+            "h": "508"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Scale9Sprite",
+        "id": "idBack",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idBack"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/FormMain/FormMain_scale.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "98%"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Menu",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idMainCard",
+        "inherit": "/Model/Play/UICardLargeBase",
+        "parent_id": "",
+        "attrs": {
+          "id": "idMainCard",
+          "tag": "100",
+          "inherit": "/Model/Play/UICardLargeBase"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "Menu",
+        "id": "idSlots",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idSlots"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "30"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot1",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot1",
+          "inherit": "/Model/Play/UIFabaoBase",
+          "tag": "1"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-180",
+            "y": "35%"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot2",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot2",
+          "inherit": "/Model/Play/UIFabaoBase",
+          "tag": "2"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-180",
+            "y": "5%"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot3",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot3",
+          "inherit": "/Model/Play/UIFabaoBase",
+          "tag": "3"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-180",
+            "y": "-25%"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot4",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot4",
+          "inherit": "/Model/Play/UIFabaoBase",
+          "tag": "4"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "180",
+            "y": "35%"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot5",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot5",
+          "inherit": "/Model/Play/UIFabaoBase",
+          "tag": "5"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "180",
+            "y": "5%"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idSlot6",
+        "inherit": "/Model/Play/UIFabaoBase",
+        "parent_id": "idSlots",
+        "attrs": {
+          "id": "idSlot6",
+          "inherit": "/Model/Play/UIFabaoBase",
+          "tag": "6"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "180",
+            "y": "-25%"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "Node",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "320",
+            "y": "90"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0"
+          },
+          "Content": {
+            "w": "575",
+            "h": "181"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Scale9Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/FormMain/FormMain_scale.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "90%"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "visible": "true"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/CardDesc/CardDesc_zhuangbei.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "115"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idRateLab",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idRateLab",
+          "fontSize": "24",
+          "text": "发动概率：",
+          "color": "FFD15F",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "20",
+            "y": "53%"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idRate",
+        "inherit": "",
+        "parent_id": "idRateLab",
+        "attrs": {
+          "id": "idRate",
+          "fontSize": "24",
+          "color": "00FF00",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "120",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "ProgressTimer",
+        "id": "idRateProgress",
+        "inherit": "",
+        "parent_id": "idRateLab",
+        "attrs": {
+          "id": "idRateProgress",
+          "progressType": "bar",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "215",
+            "y": "15"
+          },
+          "Scale": {
+            "x": "1",
+            "y": "1"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idExpText",
+        "inherit": "",
+        "parent_id": "idRateProgress",
+        "attrs": {
+          "id": "idExpText",
+          "fontSize": "18",
+          "color": "FECD93"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Left",
+            "x": "300",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 4
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "idRateProgress",
+        "attrs": {
+          "zOrder": "-1"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/exp-k.png"
+          },
+          "Pos": {
+            "relative": "Left",
+            "x": "-3",
+            "y": "-1"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 4
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idActivityLab",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idActivityLab",
+          "fontSize": "22",
+          "text": "穿戴对应装备激活：",
+          "color": "FFD15F",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "20",
+            "y": "36%"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idEffect",
+        "inherit": "",
+        "parent_id": "idActivityLab",
+        "attrs": {
+          "id": "idEffect",
+          "fontSize": "22",
+          "text": "",
+          "color": "c8c7c5"
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightBottom",
+            "x": "5",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idSpecialLab",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idSpecialLab",
+          "fontSize": "22",
+          "text": "专属装备：",
+          "color": "FFD15F",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "20",
+            "y": "18%"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idSpecialCard",
+        "inherit": "",
+        "parent_id": "idSpecialLab",
+        "attrs": {
+          "id": "idSpecialCard",
+          "fontSize": "22",
+          "text": ""
+        },
+        "props": {
+          "Pos": {
+            "relative": "RightBottom",
+            "x": "5",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 3
+      }
+    ],
+    "named_count": 17
+  },
+  "Model/Play/Relation/UIRelation.xml": {
+    "nodes": [
+      {
+        "tag": "Layer",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "bind": "UIRelation",
+          "touchEnabled": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "400"
+          },
+          "Content": {
+            "w": "640",
+            "h": "170"
+          }
+        },
+        "depth": 0
+      },
+      {
+        "tag": "LuaTableView",
+        "id": "idRelationView",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idRelationView",
+          "touchEnabled": "false",
+          "direction": "1",
+          "fillOrder": "0",
+          "cellTemplate": "/Model/Play/Relation/UIRelationCell",
+          "updateHandler": "RelationView_Update",
+          "cellTouchHandler": "RelationView_Touch"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "ViewSize": {
+            "w": "640",
+            "h": "80%"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Node",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "30",
+            "y": "50"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "570",
+            "h": "70"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Scale9Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/k-scale4.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "fontSize": "25",
+          "text": "羁绊说明：",
+          "color": "ffd15f"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Left",
+            "x": "20",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idDesc",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idDesc",
+          "fontSize": "20",
+          "text": "",
+          "color": "ffeabd"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Left",
+            "x": "140",
+            "y": "-25"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 3
+      }
+    ],
+    "named_count": 2
+  },
+  "Model/Play/Story/UIStory.xml": {
+    "nodes": [
+      {
+        "tag": "Layer",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "bind": "UIStory",
+          "touchEnabled": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "4"
+          },
+          "Content": {
+            "w": "640",
+            "h": "890"
+          }
+        },
+        "depth": 0
+      },
+      {
+        "tag": "Node",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "Content": {
+            "w": "570",
+            "h": "296"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/CardDesc/di-top.png"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Menu",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "touchEnabled": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "MenuItem",
+        "id": "idHeadImage",
+        "inherit": "/Model/Play/UICardLargeBase",
+        "parent_id": "",
+        "attrs": {
+          "id": "idHeadImage",
+          "inherit": "/Model/Play/UICardLargeBase"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "142",
+            "y": "124"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "Sprite",
+        "id": "idLevelSprite",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idLevelSprite"
+        },
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/EatCard/exp-k.png"
+          },
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "420",
+            "y": "250"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "ProgressTimer",
+        "id": "idExpProgress",
+        "inherit": "",
+        "parent_id": "idLevelSprite",
+        "attrs": {
+          "id": "idExpProgress",
+          "progressType": "bar",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "LabelBMFont",
+        "id": "idLevel",
+        "inherit": "",
+        "parent_id": "idLevelSprite",
+        "attrs": {
+          "id": "idLevel",
+          "fntFile": "Res/UIFont/lv.fnt"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "28",
+            "y": "11"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 3
+      },
+      {
+        "tag": "Node",
+        "id": "idHp",
+        "inherit": "/Model/Play/CardDesc/UIPropItem",
+        "parent_id": "",
+        "attrs": {
+          "id": "idHp",
+          "inherit": "/Model/Play/CardDesc/UIPropItem"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "318",
+            "y": "200"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Node",
+        "id": "idAtt",
+        "inherit": "/Model/Play/CardDesc/UIPropItem",
+        "parent_id": "",
+        "attrs": {
+          "id": "idAtt",
+          "inherit": "/Model/Play/CardDesc/UIPropItem"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "308",
+            "y": "145"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Node",
+        "id": "idDef",
+        "inherit": "/Model/Play/CardDesc/UIPropItem",
+        "parent_id": "",
+        "attrs": {
+          "id": "idDef",
+          "inherit": "/Model/Play/CardDesc/UIPropItem"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "298",
+            "y": "90"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Node",
+        "id": "idWei",
+        "inherit": "/Model/Play/CardDesc/UIPropItem",
+        "parent_id": "",
+        "attrs": {
+          "id": "idWei",
+          "inherit": "/Model/Play/CardDesc/UIPropItem"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "288",
+            "y": "35"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idAttachProp",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idAttachProp",
+          "text": "",
+          "fontSize": "26",
+          "color": "00FF00"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "100",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Node",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-296"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "1"
+          },
+          "Content": {
+            "w": "570",
+            "h": "456"
+          }
+        },
+        "depth": 1
+      },
+      {
+        "tag": "Scale9Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/k-scale.png"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/CardDesc/zhuangshi.png"
+          },
+          "Pos": {
+            "relative": "Top",
+            "x": "50",
+            "y": "-30"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "fontSize": "26",
+          "color": "FE8A01",
+          "text": "背景"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-30"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "Sprite",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {},
+        "props": {
+          "Frame": {
+            "file": "Res/UIPlay/CardDesc/zhuangshi.png"
+          },
+          "Pos": {
+            "relative": "Top",
+            "x": "-50",
+            "y": "-30"
+          },
+          "Scale": {
+            "x": "-1",
+            "y": "1"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "fontSize": "26",
+          "color": "FE8A01",
+          "text": "出处"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "20",
+            "y": "378"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "fontSize": "26",
+          "color": "FE8A01",
+          "text": "故事"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "20",
+            "y": "290"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idFrom",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idFrom",
+          "fontSize": "24",
+          "color": "FFCD93"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "20",
+            "y": "340"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "0.5"
+          }
+        },
+        "depth": 2
+      },
+      {
+        "tag": "LabelTTF",
+        "id": "idStory",
+        "inherit": "",
+        "parent_id": "",
+        "attrs": {
+          "id": "idStory",
+          "fontSize": "24",
+          "color": "FFCD93"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "20",
+            "y": "270"
+          },
+          "Anchor": {
+            "x": "0",
+            "y": "1"
+          }
+        },
+        "depth": 2
+      }
+    ],
+    "named_count": 11
+  }
+}

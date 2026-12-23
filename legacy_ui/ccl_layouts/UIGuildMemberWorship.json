@@ -1,0 +1,589 @@
+{
+  "source": "Model/Play/GuildMemberWorship/UIGuildMemberWorship.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIGuildMemberWorship",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Content": {
+        "w": "640",
+        "h": "100%"
+      },
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "0"
+      }
+    },
+    "children": [
+      {
+        "tag": "Button",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "PreSize": {
+            "w": "640",
+            "h": "2048"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/1pxhui.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idCloseGuildMemberWorship",
+          "touchHandler": "idCloseGuildMemberWorship_OnTouch",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "-265",
+            "y": "-40"
+          },
+          "PreSize": {
+            "w": "75",
+            "h": "77"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/btn-back.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idFreeGuildWorship",
+          "touchHandler": "idFreeGuildWorship_OnTouch",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-210",
+            "y": "20"
+          },
+          "PreSize": {
+            "w": "210",
+            "h": "343"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/GuildWorship/worship-free.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/GuildWorship/worship-free.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/GuildWorship/worship-free.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-210",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/bj-white.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-210",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIIcon/iconKuang/prop-white.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-210",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/big-energy.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idFree",
+          "fontSize": "25",
+          "text": "获得体力:",
+          "color": "ffd15f"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-220",
+            "y": "-40"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idFreeGetEnergy",
+          "fontSize": "25",
+          "color": "fefee9"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-150",
+            "y": "-40"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idFreeLabel",
+          "fontSize": "25",
+          "text": "免费",
+          "color": "fefee9"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-210",
+            "y": "-87"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idFreeMask",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-210",
+            "y": "20"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/GuildWorship/worship-back.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idMoneyGuildWorship",
+          "touchHandler": "idMoneyGuildWorship_OnTouch",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "20"
+          },
+          "PreSize": {
+            "w": "210",
+            "h": "343"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/GuildWorship/worship-money.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/GuildWorship/worship-money.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/GuildWorship/worship-money.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/bj-white.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIIcon/iconKuang/prop-white.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/big-energy.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idMoney",
+          "fontSize": "25",
+          "text": "获得体力:",
+          "color": "ffd15f"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "-10",
+            "y": "-40"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idMoneyGetEnergy",
+          "fontSize": "25",
+          "color": "fefee9"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "60",
+            "y": "-40"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "-25",
+            "y": "-87"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/prop-money.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idMoneyLabel",
+          "fontSize": "25",
+          "color": "fefee9"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "25",
+            "y": "-87"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idMoneyMask",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "20"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/GuildWorship/worship-back.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Button",
+        "attrs": {
+          "id": "idGoldGuildWorship",
+          "touchHandler": "idGoldGuildWorship_OnTouch",
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "210",
+            "y": "20"
+          },
+          "PreSize": {
+            "w": "210",
+            "h": "343"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Normal": {
+            "file": "Res/UIPlay/GuildWorship/worship-gold.png"
+          },
+          "Active": {
+            "file": "Res/UIPlay/GuildWorship/worship-gold.png"
+          },
+          "Disable": {
+            "file": "Res/UIPlay/GuildWorship/worship-gold.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "210",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/bj-white.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "210",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIIcon/iconKuang/prop-white.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "210",
+            "y": "45"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/big-energy.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idGold",
+          "fontSize": "25",
+          "text": "获得体力:",
+          "color": "ffd15f"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "200",
+            "y": "-40"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idGoldGetEnergy",
+          "fontSize": "25",
+          "color": "fefee9"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "270",
+            "y": "-40"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Pos": {
+            "relative": "Center",
+            "x": "185",
+            "y": "-87"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/gold.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idGoldLabel",
+          "fontSize": "25",
+          "color": "fefee9"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "235",
+            "y": "-87"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idGoldMask",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "210",
+            "y": "20"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/GuildWorship/worship-back.png"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}

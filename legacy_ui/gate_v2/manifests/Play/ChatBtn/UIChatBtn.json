@@ -1,0 +1,170 @@
+{
+  "file": "assets/Model/Play/ChatBtn/UIChatBtn.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer",
+      "id": "",
+      "tag": "Layer",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 605.0,
+        "y": 650.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 70.0,
+        "h": 88.0,
+        "source": "content"
+      },
+      "godot_rect": {
+        "x": 605.0,
+        "y": 400.0,
+        "w": 70.0,
+        "h": 88.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": "UIChatBtn_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Button#UIChatBtn",
+      "id": "UIChatBtn",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 70.0,
+        "h": 88.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 605.0,
+        "y": 400.0,
+        "w": 70.0,
+        "h": 88.0
+      },
+      "asset": "Res/UIPlay/DeskTop/chat_nor.png",
+      "visible": "true",
+      "touchHandler": "idBack_OnTouch"
+    },
+    {
+      "path": "UI/Layer/Sprite#idChatBack",
+      "id": "idChatBack",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": -12.0,
+        "y": -10.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 94.0,
+        "h": 110.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 593.0,
+        "y": 388.0,
+        "w": 94.0,
+        "h": 110.0
+      },
+      "asset": "Res/UIPlay/DeskTop/chat-di.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/Layer/Button#idDanMuBtn",
+      "id": "idDanMuBtn",
+      "tag": "Button",
+      "depth": 2,
+      "relative": "Center",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": "inferred"
+      },
+      "size": {
+        "w": 70.0,
+        "h": 88.0,
+        "source": "presize"
+      },
+      "godot_rect": {
+        "x": 605.0,
+        "y": 400.0,
+        "w": 70.0,
+        "h": 88.0
+      },
+      "asset": "Res/UIPlay/DeskTop/dmChat_nor.png",
+      "visible": "false",
+      "touchHandler": "idDanMu_OnTouch"
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 5,
+    "inferred_anchor_count": 3,
+    "unknown_size_count": 1,
+    "visual_node_count": 3,
+    "visual_unknown_size_count": 0,
+    "visual_unknown_size_ratio": 0.0
+  }
+}

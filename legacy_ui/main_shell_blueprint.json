@@ -1,0 +1,429 @@
+{
+  "canvas": {
+    "width": 640,
+    "height": 1138
+  },
+  "source": {
+    "main_xml": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign\\assets\\Model\\Play\\MainMenu\\UIMainMenu.xml",
+    "bottom_xml": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign\\assets\\Model\\Play\\BottomMenu\\UIBottomMenu.xml"
+  },
+  "nodes": [
+    {
+      "kind": "background",
+      "id": "main_background",
+      "z": -100,
+      "asset": "UIPlay/MainMenu/main_background.jpg"
+    },
+    {
+      "kind": "sprite",
+      "id": "sprite_000",
+      "visible": true,
+      "z": 0,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "0"
+      },
+      "anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "frame": "Res/UIPlay/MainMenu/di.png",
+      "asset": "UIPlay/MainMenu/di.png"
+    },
+    {
+      "kind": "button",
+      "id": "idChenkIn",
+      "handler": "idChenkIn_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftTop",
+        "x": "300",
+        "y": "-270"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "size": {
+        "w": "94",
+        "h": "94"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-checkin-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn-checkin-select.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-checkin-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn-checkin-select.png"
+    },
+    {
+      "kind": "sprite",
+      "id": "idChuJIChiLun",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "600",
+        "y": "47"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "frame": "Res/UIPlay/MainMenu/btn-chuji1-nor.png",
+      "asset": "UIPlay/MainMenu/btn-chuji1-nor.png"
+    },
+    {
+      "kind": "button",
+      "id": "idFB",
+      "handler": "idFB_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "600",
+        "y": "47"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "size": {
+        "w": "178",
+        "h": "178"
+      },
+      "normal": {
+        "file": "Res/UIPlay/1px.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn_chuji_select.png"
+      },
+      "asset_normal": "UIPlay/1px.png",
+      "asset_active": "UIPlay/MainMenu/btn_chuji_select.png"
+    },
+    {
+      "kind": "sprite",
+      "id": "idFBBack",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "600",
+        "y": "47"
+      },
+      "anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "frame": "Res/UIPlay/MainMenu/btn_chujisaomiao1_nor.png",
+      "asset": "UIPlay/MainMenu/btn_chujisaomiao1_nor.png"
+    },
+    {
+      "kind": "button",
+      "id": "idJingJi",
+      "handler": "idJingJi_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "211",
+        "y": "8"
+      },
+      "anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "size": {
+        "w": "98",
+        "h": "68"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-zhandou-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn_zhandou_select.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-zhandou-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn_zhandou_select.png"
+    },
+    {
+      "kind": "button",
+      "id": "idJuBaoPen",
+      "handler": "idJuBaoPen_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftTop",
+        "x": "300",
+        "y": "-370"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "size": {
+        "w": "94",
+        "h": "94"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-huodong-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn-huodong-select.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-huodong-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn-huodong-select.png"
+    },
+    {
+      "kind": "sprite",
+      "id": "idLeiDaLiangDian",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "600",
+        "y": "47"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "frame": "Res/UIPlay/MainMenu/btn_chujisaomiao3_nor.png",
+      "asset": "UIPlay/MainMenu/btn_chujisaomiao3_nor.png"
+    },
+    {
+      "kind": "sprite",
+      "id": "idLeiDaXian",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "600",
+        "y": "0"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "frame": "Res/UIPlay/MainMenu/btn_chujisaomiao2_nor.png",
+      "asset": "UIPlay/MainMenu/btn_chujisaomiao2_nor.png"
+    },
+    {
+      "kind": "button",
+      "id": "idLevelReward",
+      "handler": "idLevelReward_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftTop",
+        "x": "400",
+        "y": "-370"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "size": {
+        "w": "94",
+        "h": "104"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-levelReward-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn-levelReward-sel.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-levelReward-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn-levelReward-sel.png"
+    },
+    {
+      "kind": "button",
+      "id": "idMail",
+      "handler": "idMail_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftTop",
+        "x": "200",
+        "y": "-270"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "size": {
+        "w": "94",
+        "h": "94"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-mail-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn-mail-select.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-mail-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn-mail-select.png"
+    },
+    {
+      "kind": "button",
+      "id": "idShangDian",
+      "handler": "idShangDian_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "413",
+        "y": "8"
+      },
+      "anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "size": {
+        "w": "98",
+        "h": "68"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-shangcheng-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn_shangcheng_select.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-shangcheng-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn_shangcheng_select.png"
+    },
+    {
+      "kind": "button",
+      "id": "idShouYe",
+      "handler": "idShouYe_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "9",
+        "y": "8"
+      },
+      "anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "size": {
+        "w": "98",
+        "h": "68"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-mugang-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn_mugang_select.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-mugang-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn_mugang_select.png"
+    },
+    {
+      "kind": "button",
+      "id": "idXiuFu",
+      "handler": "idXiuFu_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "312",
+        "y": "8"
+      },
+      "anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "size": {
+        "w": "98",
+        "h": "68"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-xiufu-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn_xiufu_select.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-xiufu-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn_xiufu_select.png"
+    },
+    {
+      "kind": "button",
+      "id": "idZhenXing",
+      "handler": "idZhenXing_OnTouch",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "110",
+        "y": "8"
+      },
+      "anchor": {
+        "x": "0",
+        "y": "0"
+      },
+      "size": {
+        "w": "98",
+        "h": "68"
+      },
+      "normal": {
+        "file": "Res/UIPlay/MainMenu/btn-biandui-nor.png"
+      },
+      "active": {
+        "file": "Res/UIPlay/MainMenu/btn_biandui_select.png"
+      },
+      "asset_normal": "UIPlay/MainMenu/btn-biandui-nor.png",
+      "asset_active": "UIPlay/MainMenu/btn_biandui_select.png"
+    },
+    {
+      "kind": "sprite",
+      "id": "sprite_003",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "600",
+        "y": "47"
+      },
+      "anchor": {
+        "x": "0.5",
+        "y": "0.5"
+      },
+      "frame": "Res/UIPlay/MainMenu/btn-chuji2-nor.png",
+      "asset": "UIPlay/MainMenu/btn-chuji2-nor.png"
+    },
+    {
+      "kind": "sprite",
+      "id": "sprite_007",
+      "visible": true,
+      "z": 1,
+      "pos": {
+        "relative": "LeftBottom",
+        "x": "100%",
+        "y": "0"
+      },
+      "anchor": {
+        "x": "1",
+        "y": "0"
+      },
+      "frame": "Res/UIPlay/MainMenu/btn-chuji-nor.png",
+      "asset": "UIPlay/MainMenu/btn-chuji-nor.png"
+    }
+  ],
+  "routes": {
+    "idShouYe": "母港",
+    "idZhenXing": "编队",
+    "idJingJi": "战斗",
+    "idXiuFu": "维修",
+    "idShangDian": "商城",
+    "idFB": "出击",
+    "idMail": "邮件",
+    "idChenkIn": "签到",
+    "idJuBaoPen": "活动",
+    "idLevelReward": "等级奖励"
+  }
+}

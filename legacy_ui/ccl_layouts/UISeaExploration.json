@@ -1,0 +1,570 @@
+{
+  "source": "Model/Play/SeaExploration/UISeaExploration.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UISeaExploration",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "100"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "110"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%-340"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/bk5.jpg"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idBGAnimation"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idRobotAnimation"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "-55"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idRobotGoAnimation"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "-55"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idEffectAnimation"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idFlog"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/flog.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {},
+        "props": {
+          "Pos": {
+            "relative": "Top",
+            "x": "0",
+            "y": "-10"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/Active/titleBg.png"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "0",
+                "y": "-24"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Active/haishangtansuo.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idCloudAnimation"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Node",
+        "attrs": {
+          "visible": "true"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "500"
+          },
+          "Anchor": {
+            "x": "0.5",
+            "y": "0.5"
+          }
+        },
+        "children": [
+          {
+            "tag": "Sprite",
+            "attrs": {},
+            "props": {
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "30",
+                "y": "0"
+              },
+              "Frame": {
+                "file": "Res/UIPlay/Active/info_des.png"
+              }
+            },
+            "children": [
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idExporBtn",
+                  "touchHandler": "idExporBtn_OnTouch",
+                  "visible": "true"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "61",
+                    "y": "51%"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "PreSize": {
+                    "w": "124",
+                    "h": "124"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/Active/btn_tansuo_nor.png"
+                  },
+                  "Active": {
+                    "file": "Res/UIPlay/Active/btn_tansuo_sel.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "fontSize": "25",
+                  "text": "探索次数:",
+                  "color": "ffd15f"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "130",
+                    "y": "68%"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idSercount",
+                      "fontSize": "25",
+                      "color": "f0fffc",
+                      "text": "11/30"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Left",
+                        "x": "112",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "fontSize": "25",
+                  "text": "次数回复:",
+                  "color": "ffd15f"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "130",
+                    "y": "38%"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idTimeText",
+                      "fontSize": "25",
+                      "color": "f0fffc",
+                      "text": "00:00"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Left",
+                        "x": "112",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idCheckBox",
+                  "touchHandler": "idCheckBox_OnTouch",
+                  "visible": "true"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "62",
+                    "y": "0"
+                  },
+                  "PreSize": {
+                    "w": "36",
+                    "h": "37"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/CardList/check-k.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Sprite",
+                    "attrs": {
+                      "id": "idCheckBoxSelect",
+                      "zOrder": "1",
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "2"
+                      },
+                      "Frame": {
+                        "file": "Res/UIPlay/CardList/check.png"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "fontSize": "25",
+                  "text": "一键全探索",
+                  "color": "f0fffc"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "370",
+                    "y": "68%"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "fontSize": "25",
+                  "text": "VIP3可以使用",
+                  "color": "ffd15f"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "370",
+                    "y": "38%"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "NodeRGBA",
+            "attrs": {
+              "id": "expNode",
+              "opacity": "0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "70"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "expB",
+                  "opacity": "0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/Active/exp_bg.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "exp_txt",
+                  "text": "+24",
+                  "fontSize": "25",
+                  "opacity": "0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "30",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "critE_bg",
+                  "opacity": "0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "160",
+                    "y": "5"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "NodeRGBA",
+            "attrs": {
+              "id": "moneyNode",
+              "opacity": "0"
+            },
+            "props": {
+              "Anchor": {
+                "x": "0.5",
+                "y": "0.5"
+              },
+              "Pos": {
+                "relative": "Center",
+                "x": "0",
+                "y": "70"
+              }
+            },
+            "children": [
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "moneyB",
+                  "opacity": "0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/Active/money_bg.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "money_txt",
+                  "text": "+26",
+                  "fontSize": "25",
+                  "opacity": "0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "30",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "id": "critM_bg",
+                  "opacity": "0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "160",
+                    "y": "5"
+                  }
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,950 @@
+{
+  "file": "assets/Model/Play/Lib/UIHDItemCell.xml",
+  "design": [
+    640.0,
+    1138.0
+  ],
+  "nodes": [
+    {
+      "path": "UI",
+      "id": "",
+      "tag": "UI",
+      "depth": 0,
+      "relative": "ROOT_COORDINATE_SPACE",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0,
+        "source": "root_fixed"
+      },
+      "size": {
+        "w": 640.0,
+        "h": 1138.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 640.0,
+        "h": 1138.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell",
+      "id": "",
+      "tag": "TableViewCell",
+      "depth": 1,
+      "relative": "LeftBottom",
+      "xml_pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 0.0,
+        "y": 1138.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/LabelTTF",
+      "id": "",
+      "tag": "LabelTTF",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 330.0,
+        "y": 1200.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 330.0,
+        "y": -62.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Sprite#idColor1",
+      "id": "idColor1",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 30.0,
+        "y": 1200.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 586.0,
+        "h": 47.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 30.0,
+        "y": -62.0,
+        "w": 586.0,
+        "h": 47.0
+      },
+      "asset": "Res/UIPlay/Lib/biaoti_jinse.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin1",
+      "id": "idWin1",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 32.0,
+        "y": 1150.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": -12.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin2",
+      "id": "idWin2",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 148.0,
+        "y": 1150.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 148.0,
+        "y": -12.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin3",
+      "id": "idWin3",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 264.0,
+        "y": 1150.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 264.0,
+        "y": -12.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin4",
+      "id": "idWin4",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 380.0,
+        "y": 1150.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 380.0,
+        "y": -12.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin5",
+      "id": "idWin5",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 496.0,
+        "y": 1150.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 496.0,
+        "y": -12.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin6",
+      "id": "idWin6",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 32.0,
+        "y": 1040.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": 98.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Sprite#idColor2",
+      "id": "idColor2",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 30.0,
+        "y": 910.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 586.0,
+        "h": 47.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 30.0,
+        "y": 228.0,
+        "w": 586.0,
+        "h": 47.0
+      },
+      "asset": "Res/UIPlay/Lib/biaoti_zise.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin7",
+      "id": "idWin7",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 32.0,
+        "y": 860.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": 278.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin8",
+      "id": "idWin8",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 148.0,
+        "y": 860.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 148.0,
+        "y": 278.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin9",
+      "id": "idWin9",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 264.0,
+        "y": 860.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 264.0,
+        "y": 278.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin10",
+      "id": "idWin10",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 380.0,
+        "y": 860.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 380.0,
+        "y": 278.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin11",
+      "id": "idWin11",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 496.0,
+        "y": 860.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 496.0,
+        "y": 278.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin12",
+      "id": "idWin12",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 32.0,
+        "y": 750.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": 388.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Sprite#idColor3",
+      "id": "idColor3",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 30.0,
+        "y": 620.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 586.0,
+        "h": 47.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 30.0,
+        "y": 518.0,
+        "w": 586.0,
+        "h": 47.0
+      },
+      "asset": "Res/UIPlay/Lib/biaoti_lanse.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin13",
+      "id": "idWin13",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 32.0,
+        "y": 570.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": 568.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin14",
+      "id": "idWin14",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 148.0,
+        "y": 570.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 148.0,
+        "y": 568.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin15",
+      "id": "idWin15",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 264.0,
+        "y": 570.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 264.0,
+        "y": 568.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin16",
+      "id": "idWin16",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 380.0,
+        "y": 570.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 380.0,
+        "y": 568.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin17",
+      "id": "idWin17",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 496.0,
+        "y": 570.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 496.0,
+        "y": 568.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin18",
+      "id": "idWin18",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 32.0,
+        "y": 460.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": 678.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Sprite#idColor4",
+      "id": "idColor4",
+      "tag": "Sprite",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 30.0,
+        "y": 330.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 586.0,
+        "h": 47.0,
+        "source": "asset"
+      },
+      "godot_rect": {
+        "x": 30.0,
+        "y": 808.0,
+        "w": 586.0,
+        "h": 47.0
+      },
+      "asset": "Res/UIPlay/Lib/biaoti_lvse.png",
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin19",
+      "id": "idWin19",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 32.0,
+        "y": 280.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": 858.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin20",
+      "id": "idWin20",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 148.0,
+        "y": 280.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 148.0,
+        "y": 858.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin21",
+      "id": "idWin21",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 264.0,
+        "y": 280.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 264.0,
+        "y": 858.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin22",
+      "id": "idWin22",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 380.0,
+        "y": 280.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 380.0,
+        "y": 858.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin23",
+      "id": "idWin23",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 496.0,
+        "y": 280.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 496.0,
+        "y": 858.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    },
+    {
+      "path": "UI/TableViewCell/Win#idWin24",
+      "id": "idWin24",
+      "tag": "Win",
+      "depth": 2,
+      "relative": "Top",
+      "xml_pos": {
+        "x": 32.0,
+        "y": 170.0
+      },
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0,
+        "source": "explicit"
+      },
+      "size": {
+        "w": 0.0,
+        "h": 0.0,
+        "source": "unknown"
+      },
+      "godot_rect": {
+        "x": 32.0,
+        "y": 968.0,
+        "w": 0.0,
+        "h": 0.0
+      },
+      "asset": null,
+      "visible": "true",
+      "touchHandler": ""
+    }
+  ],
+  "translation": {
+    "ok": true,
+    "expression_errors": [],
+    "relative_on_unknown_parent": [],
+    "node_count": 31,
+    "inferred_anchor_count": 0,
+    "unknown_size_count": 27,
+    "visual_node_count": 5,
+    "visual_unknown_size_count": 1,
+    "visual_unknown_size_ratio": 0.2
+  }
+}

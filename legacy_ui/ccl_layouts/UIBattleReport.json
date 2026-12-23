@@ -1,0 +1,690 @@
+{
+  "source": "Model/Play/BattleReport/UIBattleReport.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIBattleReport",
+      "passThrough": "false",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "50%-425"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%"
+      }
+    },
+    "children": [
+      {
+        "tag": "Layer",
+        "attrs": {
+          "passThrough": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "792"
+          }
+        },
+        "children": [
+          {
+            "tag": "Node",
+            "attrs": {
+              "zOrder": "-1"
+            },
+            "props": {
+              "Content": {
+                "w": "100%",
+                "h": "100%"
+              }
+            },
+            "children": [
+              {
+                "tag": "Layer",
+                "attrs": {
+                  "passThrough": "false",
+                  "visible": "true"
+                },
+                "props": {
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  },
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Scale9Sprite",
+                    "attrs": {
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Frame": {
+                        "file": "Res/UIPlay/k-scale.png"
+                      },
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Layer",
+                "attrs": {
+                  "passThrough": "false",
+                  "visible": "true"
+                },
+                "props": {
+                  "Content": {
+                    "w": "100%",
+                    "h": "70"
+                  },
+                  "Pos": {
+                    "relative": "LeftTop",
+                    "x": "0",
+                    "y": "60"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "1"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Scale9Sprite",
+                    "attrs": {
+                      "visible": "false"
+                    },
+                    "props": {
+                      "Frame": {
+                        "file": "Res/UIPlay/k-scale.png"
+                      },
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "id": "idMidSprite"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/beijing-mid.png"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "1"
+                  },
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Content": {
+                    "w": "640",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "id": "idTitleSprite"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "59"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "1"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/beijing-title.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-12"
+                  },
+                  "Frame": {
+                    "file": "Res/UIDec/zs_diaojia.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Button",
+                "attrs": {
+                  "id": "idWinClose",
+                  "touchHandler": "idBack_OnTouch",
+                  "visible": "true"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "-265",
+                    "y": "30"
+                  },
+                  "PreSize": {
+                    "w": "65",
+                    "h": "72"
+                  },
+                  "Normal": {
+                    "file": "Res/UIPlay/btn-back.png"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "LabelBMFont",
+            "attrs": {
+              "id": "idMainTitle",
+              "fntFile": "Res/UIFont/30haohan.fnt",
+              "text": "战    况"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "5",
+                "y": "27"
+              }
+            },
+            "children": []
+          },
+          {
+            "tag": "Node",
+            "attrs": {},
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "0",
+                "y": "-365"
+              },
+              "Anchor": {
+                "x": "0",
+                "y": "0"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "342"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "visible": "true",
+                  "zOrder": "-1"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/k-scale.png"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "-10"
+                  },
+                  "Content": {
+                    "w": "572",
+                    "h": "100%"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {
+                  "zOrder": "1"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "Top",
+                    "x": "0",
+                    "y": "-4"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "1"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/shibiaoti_red.png"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "fontSize": "25",
+                      "color": "FFEABD",
+                      "text": "深渊之灾，海魔之厄"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Sprite",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "15"
+                  },
+                  "Frame": {
+                    "file": "Res/UIPlay/Battle/ditu.png"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idDesc",
+                  "fontSize": "24",
+                  "text": "超凶恶的海魔娘突然现身各大海域，请各位提督",
+                  "color": "FFFBF0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Bottom",
+                    "x": "-270",
+                    "y": "60"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "LabelTTF",
+                "attrs": {
+                  "id": "idDesc2",
+                  "fontSize": "24",
+                  "text": "务必同心协力将其铲除，祝愿各位旗开得胜！",
+                  "color": "FFFBF0"
+                },
+                "props": {
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Bottom",
+                    "x": "-270",
+                    "y": "30"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "id": "idReportScroll"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "0",
+                "y": "-290"
+              },
+              "Content": {
+                "w": "100%",
+                "h": "680"
+              }
+            },
+            "children": [
+              {
+                "tag": "Node",
+                "attrs": {},
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "35",
+                    "y": "610"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Content": {
+                    "w": "572",
+                    "h": "62"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Scale9Sprite",
+                    "attrs": {
+                      "visible": "true"
+                    },
+                    "props": {
+                      "Frame": {
+                        "file": "Res/UIPlay/k-scale.png"
+                      },
+                      "Anchor": {
+                        "x": "0.5",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Content": {
+                        "w": "100%",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idHelpText",
+                      "fontSize": "25",
+                      "color": "FFD15F",
+                      "text": "根据总伤害排行，玩家将获得奖励！"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Left",
+                        "x": "30",
+                        "y": "0"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Button",
+                    "attrs": {
+                      "id": "idHelpBtn",
+                      "touchHandler": "idHelpBtn_OnTouch"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Left",
+                        "x": "520",
+                        "y": "0"
+                      },
+                      "PreSize": {
+                        "w": "95",
+                        "h": "95"
+                      },
+                      "Normal": {
+                        "file": "Res/UIPlay/Battle/prize-box.png"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idSortNode2"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "0",
+                    "y": "315"
+                  },
+                  "Anchor": {
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Content": {
+                    "w": "100%",
+                    "h": "265"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "Scale9Sprite",
+                    "attrs": {
+                      "visible": "true"
+                    },
+                    "props": {
+                      "Frame": {
+                        "file": "Res/UIPlay/k-scale.png"
+                      },
+                      "Anchor": {
+                        "x": "0.5",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "0",
+                        "y": "0"
+                      },
+                      "Content": {
+                        "w": "572",
+                        "h": "100%"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "tag": "Node",
+                    "attrs": {},
+                    "props": {
+                      "Pos": {
+                        "relative": "Top",
+                        "x": "0",
+                        "y": "4"
+                      },
+                      "Anchor": {
+                        "x": "0.5",
+                        "y": "1"
+                      },
+                      "Content": {
+                        "w": "572",
+                        "h": "100%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "tag": "Sprite",
+                        "attrs": {
+                          "zOrder": "1"
+                        },
+                        "props": {
+                          "Pos": {
+                            "relative": "Top",
+                            "x": "0",
+                            "y": "0"
+                          },
+                          "Anchor": {
+                            "x": "0.5",
+                            "y": "1"
+                          },
+                          "Frame": {
+                            "file": "Res/UIPlay/shibiaoti_red.png"
+                          }
+                        },
+                        "children": [
+                          {
+                            "tag": "LabelTTF",
+                            "attrs": {
+                              "fontSize": "25",
+                              "color": "FFEABD",
+                              "text": "当前总伤害排行"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Center",
+                                "x": "0",
+                                "y": "0"
+                              }
+                            },
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "Sprite",
+                        "attrs": {
+                          "id": "idSortTitle",
+                          "zOrder": "3"
+                        },
+                        "props": {
+                          "Pos": {
+                            "relative": "Top",
+                            "x": "0",
+                            "y": "-85"
+                          },
+                          "Content": {
+                            "w": "572",
+                            "h": "80"
+                          }
+                        },
+                        "children": [
+                          {
+                            "tag": "LabelTTF",
+                            "attrs": {
+                              "color": "FFD15F",
+                              "text": "排名",
+                              "fontSize": "25"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Left",
+                                "x": "18%",
+                                "y": "10"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "LabelTTF",
+                            "attrs": {
+                              "color": "FFD15F",
+                              "text": "名称",
+                              "fontSize": "25"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Left",
+                                "x": "50%",
+                                "y": "10"
+                              }
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "LabelTTF",
+                            "attrs": {
+                              "color": "FFD15F",
+                              "text": "伤害",
+                              "fontSize": "25"
+                            },
+                            "props": {
+                              "Pos": {
+                                "relative": "Left",
+                                "x": "82%",
+                                "y": "10"
+                              }
+                            },
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "LuaTableView",
+                        "attrs": {
+                          "id": "idBattleReportView2",
+                          "touchEnabled": "false",
+                          "fillOrder": "0",
+                          "cellTemplate": "UIBattleReportCell",
+                          "updateHandler": "View_Update2",
+                          "cellTouchHandler": "View_Touch",
+                          "highlightHandler": "View_HighLight"
+                        },
+                        "props": {
+                          "Pos": {
+                            "relative": "LeftBottom",
+                            "x": "-6",
+                            "y": "0"
+                          },
+                          "ViewSize": {
+                            "w": "640",
+                            "h": "60%"
+                          },
+                          "CellSize": {
+                            "w": "640",
+                            "h": "50"
+                          }
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+<UI xmlns="http://tempuri.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://tempuri.org/
+C:\game\extensions\CCLReader\CCLReader.xsd">
+	<Layer bind="UIMailList" passThrough="false" touchEnabled="true" zOrder="10">
+		<Pos relative="LeftBottom" x="0" y="83"/>
+		<Content w="640" h="100%-316"></Content>
+		<Childs>
+			<Node inherit="/Model/Play/UIWinBackBase">				
+			</Node>
+			<LabelBMFont id="idTitleLab" inherit="/Model/Play/UIWinTitleBase" text="邮    件">
+			</LabelBMFont>
+			<ScrollView id="idView" direction="0" touchHandler="idView_OnTouch" bounces="false">
+				<Pos relative="LeftBottom" x="0" y="30"></Pos>
+				<Content w="640"  h="100%-54"></Content>
+				<ViewSize w="640" h="100%-54"></ViewSize>
+				<Childs>
+					<LuaTableView id="idMailView"  direction="1" cellTemplate="UIMailListCell" updateHandler="View_Update" cellTouchHandler="View_Touch" highlightHandler="View_HighLight" scrollHandler="Item_Scroll">			  
+						<Pos relative="LeftBottom" x="0" y="0"></Pos>
+						<ViewSize w="640" h="100%"></ViewSize>
+						<CellSize w="640" h="128"></CellSize>
+					</LuaTableView>			
+				</Childs>
+				
+			</ScrollView>
+			<Node inherit="/Model/Play/UIWinPageBase">
+			</Node>
+		</Childs>		
+	</Layer>
+</UI>

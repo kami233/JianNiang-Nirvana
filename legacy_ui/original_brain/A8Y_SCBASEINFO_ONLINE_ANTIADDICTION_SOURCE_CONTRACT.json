@@ -1,0 +1,102 @@
+{
+  "version": "A8Y_STAGE13",
+  "mode": "ISOLATED_ONLINE_BEHAVIOR_NOT_REAL_OPTION_SERVICE",
+  "source_root": "G:\\WD1TFate\\Games\\JN_BASE\\base_sign",
+  "source_file_sha256": {
+    "assets/Model/Play/Master/SCBaseInfo.lua": "AC98ACD3EC09ED04A3DCD3B0E56C6FF02A47E64A8D1D1BB5F5CABBB67FC4434D",
+    "assets/Model/Option/OptionManager.lua": "596F24E1B66B0FF8B7DB4CAD3F0EFAE1DC6DCDC457ED794D68738429C1A2D6AC",
+    "assets/Model/Option/VersionOption.lua": "F1266CFD5F0504C34458A8C1B42B5AD59E91D6E009ABDBB930AAB804DC52CC41",
+    "assets/Model/GPlayHelper.lua": "453A3F512F3287097ACBE0B4A908ED7C6DC3A264CFB83A2CB2DFD2EAD33A0E24",
+    "assets/Model/Play/Chat/UIChat.lua": "7FD3FF3F73A777306C7D9FD9152E3F575BF428875E1D8E2E445198A07C4F4CED",
+    "assets/Model/Play/AntiAddiction/UIAntiAddiction.lua": "89C70744517A842F5A41C9EB8889B078CFD2EBDF6B2DD588AD5FB12AB73EE122"
+  },
+  "exact_functions": {
+    "assets/Model/Play/Master/SCBaseInfo.lua": {
+      "UpdateTimer": {
+        "start": 113,
+        "end": 204,
+        "text": "function UpdateTimer(self)\n\tif self.m_info then\n\t\tif self.m_info.m_level2_roll_card_cd and self.m_info.m_level2_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level2_roll_card_cd = self.m_info.m_level2_roll_card_cd - 1\n\t\t\tif self.m_info.m_level2_roll_card_cd == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_level3_roll_card_cd and self.m_info.m_level3_roll_card_cd > 0 then\n\t\t\tself.m_info.m_level3_roll_card_cd = self.m_info.m_level3_roll_card_cd - 1\n\t\t\tif self.m_info.m_level3_roll_card_cd == 0 then\t\t\t\t\t\n\t\t\t\tself:DispatchEvent(\"Event_CardRoll_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_timed_shop_seconds_left and self.m_info.m_timed_shop_seconds_left > 0 then\n\t\t\tself.m_info.m_timed_shop_seconds_left = self.m_info.m_timed_shop_seconds_left - 1\n\t\t\tif self.m_info.m_timed_shop_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_TimedShop_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_ju_bao_pen_seconds_left and self.m_info.m_ju_bao_pen_seconds_left > 0 then\n\t\t\tself.m_info.m_ju_bao_pen_seconds_left = self.m_info.m_ju_bao_pen_seconds_left - 1\n\t\t\tif self.m_info.m_ju_bao_pen_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_JuBaoPen_Changed\")\n\t\t\tend\n\t\tend\n\t\tif self.m_info.m_charge_ranking_list_seconds_left and self.m_info.m_charge_ranking_list_seconds_left > 0 then\n\t\t\tself.m_info.m_charge_ranking_list_seconds_left = self.m_info.m_charge_ranking_list_seconds_left - 1\n\t\t\tif self.m_info.m_charge_ranking_list_seconds_left == 0 then\n\t\t\t\tself:DispatchEvent(\"Event_RankingCharge_Changed\")\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pve_restore_seconds_left and self.m_info.m_camp_war_pve_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = self.m_info.m_camp_war_pve_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pve_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVEPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVEPoints() < GBaseInfo:GetCampWarMaxPVEPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pve_restore_seconds_left = GBaseInfo:GetCampWarMaxPVERestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\t\t\n\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left and self.m_info.m_camp_war_pvp_restore_seconds_left > 0 then\n\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = self.m_info.m_camp_war_pvp_restore_seconds_left - 1\n\t\t\tif self.m_info.m_camp_war_pvp_restore_seconds_left == 0 then\n\t\t\t\tGBaseInfo:AddCampWarPVPPoints(1)\n\t\t\t\tif GBaseInfo:GetCampWarPVPPoints() < GBaseInfo:GetCampWarMaxPVPPoints() then\n\t\t\t\t\tself.m_info.m_camp_war_pvp_restore_seconds_left = GBaseInfo:GetCampWarMaxPVPRestoreTime()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\n\t\tif self.m_rob_times_restore_left ~= nil then\n\n\t\t\tif self.m_rob_times_restore_left > 0  then\n\t\t\t\tself.m_rob_times_restore_left = self.m_rob_times_restore_left - 1;\n\t\t\telse\n\t\t\t\tself.m_rob_times_restore_left = LUEDUO_LEFTTIME;\t--恢复\n\t\t\t\tself.m_rob_times = self.m_rob_times + 1;\n\t\t\tend\n\n\t\t\tif self.m_rob_times >= LUEDUO_COUNT then\n\t\t\t\tself.m_rob_times = LUEDUO_COUNT;\n\t\t\t\tself.m_rob_times_restore_left = 0;\n\t\t\tend\n\n\t\t\tself:DispatchEvent(\"Event_PlunderTimes_Changed\")\n\t\tend\n\t\t\n\t\t\n\t\tif self.m_info.m_onlineTime then\n\t\t\tself.m_info.m_onlineTime = self.m_info.m_onlineTime + 1\n\t\t\tlocal flag = math.mod(self.m_info.m_onlineTime,15*60)\n\t\t\tif flag == 0 then\n\t\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\t\tShowAntiAddiction()\n\t\t\t\tend\n\t\t\tend\n\t\telse\n\t\t\tself.m_info.m_onlineTime = 0\n\t\t\tlocal antiaddication = Model.Option.OptionManager.GetOption(\"ANTI_ADDICTION\")\n\t\t\tif antiaddication and GBaseInfo:GetAntAddiction() < 2 then\n\t\t\t\tlocal str = \"由于你是未成年人，将被纳入防沉迷系统，请合理安排游戏时间。\"\n\t\t\t\tModel.Play.Chat.UIChat.AddMessage(str,\"world\",\"系统\",GBaseInfo:GetServerOsTime())\n\t\t\tend\n\t\tend\n\tend\nend",
+        "sha256": "F470912D1FD3216EA35B90876453D53D8A1395A1F854504B2C9ED9EB74083DAB"
+      },
+      "GetAntAddiction": {
+        "start": 308,
+        "end": 314,
+        "text": "function GetAntAddiction(self)\n\tif self.m_info then\n\t\treturn self.m_info.m_antAddiction or 2\n\telse\n\t\treturn 2\n\tend\nend",
+        "sha256": "9FFCE077D6FB8B036D3779CC4C1E72F1D18938DDBEA7B1F74CD6E9F2BBCD3C73"
+      },
+      "GetOnlineTime": {
+        "start": 236,
+        "end": 242,
+        "text": "function GetOnlineTime(self)\n\tif self.m_info then\n\t\treturn self.m_info.m_onlineTime or 0\n\telse\n\t\treturn 0\n\tend\nend",
+        "sha256": "8D047B26F14E98E46B43099352932AABC7DB814448EC1B4FA32C0A9780F39462"
+      }
+    },
+    "assets/Model/Option/OptionManager.lua": {
+      "LoadOption": {
+        "start": 9,
+        "end": 29,
+        "text": "function \tLoadOption()\n\tm_options={};\n\tm_userOptionNames = {};\n\tm_optionChanged=false;\n\t\n\trequire(\"Model.Option.SystemOption\");\n\tLoadSubOption(Model.Option.SystemOption);\n\t\n\trequire(\"Model.Option.GameOption\");\n\tLoadSubOption(Model.Option.GameOption);\n\t\n\trequire(\"Model.Option.VersionOption\");\n\tLoadSubOption(Model.Option.VersionOption);\n\t\n\tlocal sdkAppName=AppDelegate:GetAppId();\n\trequire(\"Model.Sdk.\"..sdkAppName..\".SdkOption\");\n\tLoadSubOption(Model.Sdk[sdkAppName].SdkOption);\n\t\n\tLoadUserOption(WRITABLE_PATH..USER_OPTION_FILE_NAME);\nend\n",
+        "sha256": "4B9E02808392E019CDE1FF3DDB862C832E6637DED55FE3103DD17B94E81101B1"
+      },
+      "GetOption": {
+        "start": 39,
+        "end": 48,
+        "text": "function\tGetOption(name)\n\tif name == \"NEW_FB_FIGHT_FORM\" then\n\t\tlocal username = Model.Option.OptionManager.GetOption(\"RECENTLY_LOGIN_USERNAME\")\n\t\tlocal servername = GetRecentlyServerShortName()\n\t\tlocal newName = name..\"_\"..username..\"_\"..servername\n\t\tname = tostring(newName)\n\tend\n\treturn m_options[name];\nend\n",
+        "sha256": "CCA9EB7A09C451BEC74C0458174EFAB7C2DFA07B968DE749A6AEF8DE3B433825"
+      },
+      "LoadUserOption": {
+        "start": 73,
+        "end": 104,
+        "text": "function \tLoadUserOption(filePath)\n\tlocal file= io.open(filePath,\"r\");\n\tif not file then\n\t\treturn ;\n\tend\n\tfile:close();\n\t\n\tlocal f,err = loadfile(filePath);\n\tif not f then\n\t\tprint(\"Load User Option File Failed:\"..(err or \"\"));\n\t\treturn ;\n\tend\n\t\n\tlocal t = {};\n\tt._M = t;\n\tt._O = m_options;\n\tsetfenv(f,t);\n\t\n\tlocal ret,errMsg = pcall(f);\n\tif not ret then\n\t\tprint(\"Do User Option File Failed:\"..(errMsg or \"\"));\n\t\treturn ;\n\tend\n\t\n\tt._M = nil;\n\tt._O = nil;\n\tfor k,v in pairs(t) do\n\t\tm_options[k] = v;\n\t\tm_userOptionNames[k] = true;\n\tend\nend\n",
+        "sha256": "59D857506FDC4E4CF0DCDDB07183512C564B2FF7E966CED15DC60165AAFC6C09"
+      }
+    },
+    "assets/Model/GPlayHelper.lua": {
+      "ShowAntiAddiction": {
+        "start": 475,
+        "end": 532,
+        "text": "\tfunction ShowAntiAddiction()\n\t\tlocal onlinetime = GBaseInfo:GetOnlineTime()\n\t\tlocal str = \"\"\n\t\t-- 计算已在线的时间\n\t\tlocal onlineMinute =  math.floor(onlinetime/60);\n\t\tlocal onlineHour = math.floor(onlineMinute / 60);\n\t\n\t\t-- 计算状态\n\t\tlocal nAEState  = 0;\t-- 沉迷状态 = 0正常游戏时间\t=1 疲劳时间， =2 不健康游戏时间\n\t\n\t--\tlocal str = \"您累计在线时间已满X小时。\"--每小时一次\n\t--\tlocal str = \"您累计在线时间已满3小时，请您下线休息，做适当身体活动。\"--满三小时\n\t--\tlocal str = \"您已经进入疲劳游戏时间，您的游戏收益将降为正常值的50%，为了您的健康，请尽快下线休息，做适当身体活动，合理安排学习生活。\"--三十分钟一次\n\t--\tlocal str = \"您已进入不健康游戏时间，为了您的健康，请您立即下线休息，您在游戏中的收益已降为零，直到您的累计下线时间满5小时后，才能恢复正常。\"--满五小时\n\t--\tlocal str = \"您已进入不健康游戏时间，为了您的健康，请您立即下线休息，您在游戏中的收益已降为零，直到您的累计下线时间满5小时后，才能恢复正常。\"--十五分钟一次\n\t\t\n\t\tif onlineHour >= 5 then\n\t\t\tnAEState = 2;\n\t\t\tif onlineMinute == 5*60 then\n\t\t\t\tstr = \"您已进入不健康游戏时间，为了您的健康，请您立即下线休息，您在游戏中的收益已降为零，直到您的累计下线时间满5小时后，才能恢复正常。\"\n\t\t\tend\n\t\t\tif math.mod(onlineMinute,15) == 0 and onlineMinute ~= 5*60 then\t-- 周期性提示\n\t\t\t\tstr = \"您已进入不健康游戏时间，为了您的健康，请您立即下线休息，您在游戏中的收益已降为零，直到您的累计下线时间满5小时后，才能恢复正常。\"--十五分钟一次\n\t\t\tend\n\t\telseif onlineHour >= 3 then\n\t\t\tnAEState = 1;\n\t\t\tif onlineMinute == 3*60 then\n\t\t\t\tstr = \"您累计在线时间已满3小时，请您下线休息，做适当身体活动。\"\n\t\t\tend\n\t\t\tif math.mod(onlineMinute,30) == 0 and onlineMinute ~= 3*60 then\n\t\t\t\tstr = \"您已经进入疲劳游戏时间，您的游戏收益将降为正常值的50%，为了您的健康，请尽快下线休息，做适当身体活动，合理安排学习生活。\"\n\t\t\tend\n\t\telseif onlineHour >= 2 then\n\t\t\tif onlineMinute == 2*60 then\n\t\t\t\tstr = \"您累计在线时间已满2小时。\"\n\t\t\tend\n\t\telseif onlineHour >=  1 then\n\t\t\tif onlineMinute == 60 then\n\t\t\t\tstr = \"您累计在线时间已满1小时。\"\n\t\t\tend\n\t\telse\n\t\t\tnAEState = 0;\n\t\tend\n\t\t\n\t\t--如果未成年人的累计下线时间已满5小时，则累计在线时间清零，如再上线则重新累计在线时间。\n\t\tif str == \"\" then\n\t\t\treturn\n\t\tend\n\t\tlocal uicomp = CCModelManager:SharedManager():GetRootModel():FindModelComponent(\"/Play/AntiAddiction\",\"UI\")\n\t\tlocal ui\n\t\tif not uicomp then\n\t\t\tui = GPlay:AddUI(\"AntiAddiction\")\n\t\telse\n\t\t\tui = uicomp:GetRootNode()\n\t\tend\n\t\tui:Show(str)\n\tend\n\t",
+        "sha256": "07C9D51B30202C11FD6B0D04C38F52EA1645B92E56EC273777F2D8DC875663DC"
+      }
+    },
+    "assets/Model/Play/Chat/UIChat.lua": {
+      "AddMessage": {
+        "start": 22,
+        "end": 35,
+        "text": "function AddMessage(str,channel,name,time,...)--保存在静态变量中，打开时取出\n\tlocal tab = os.date(\"*t\")\n\tlocal time = string.format(\"%02d月%02d日 %02d:%02d:%02d\",tab.month,tab.day,tab.hour,tab.min,tab.sec)\n\tif channel == \"world\" then\t\n\t\ttable.insert(s_worldmessage,{str=str,channel= channel,name = name,time =time,playerid = arg[1], playerlevel = arg[2], playericon = arg[3],t_consortiaName = arg[4],servername = GetRecentlyServerShortName()})--李潮然\n\telseif channel == \"Private\" then\n\t\ttable.insert(s_private,{str=str,channel= channel,name = name,time =time,playerid = arg[1], playerlevel = arg[2], playericon = arg[3],t_consortiaName = arg[4],t_playerid = arg[5],t_playerlevel = arg[6],t_playericon = arg[7],t_playername = arg[8],servername = GetRecentlyServerShortName()})\n\telseif channel == \"Consortia\" then\n\t\ttable.insert(s_consortia,{str=str,channel= channel,name = name,time =time,playerid = arg[1], playerlevel = arg[2], playericon = arg[3],t_consortiaName = arg[4],servername = GetRecentlyServerShortName()})--李潮然\n\telse\n\t\ttable.insert(s_campmessage,{str=str,channel= channel,name = name,time =time,playerid = arg[1], playerlevel = arg[2], playericon = arg[3],t_consortiaName = arg[4],servername = GetRecentlyServerShortName()})\t\n\tend\nend\n",
+        "sha256": "EFE0B604DFD15F9414E093E4CBD76D3517CB9F54FB18805DD955E2234D0B4678"
+      }
+    },
+    "assets/Model/Play/AntiAddiction/UIAntiAddiction.lua": {
+      "Show": {
+        "start": 22,
+        "end": 44,
+        "text": "function Show(self,str)\n\tif GBaseInfo:GetAntAddiction() == 0 then--û�Ǽ�\n\t\tself.idOk:setVisible(true)\n\t\tSetRelativePos(self.idOk,-150,50,Bottom)\n\t\tSetRelativePos(self.idCancel,150,50,Bottom)\n\telseif GBaseInfo:GetAntAddiction() == 1 then--δ����\n\t\tself.idOk:setVisible(false)\n\t\tself.idCancel:setTitle(\"ȷ��\")\n\t\tSetRelativePos(self.idCancel,0,50,Bottom)\n\telse\n\t\tself.m_script:RemoveSelf()\n\tend\n\tModel.Base.Sound:PlayEffect(SOUND_OPENWIN);\n\tself.idContent:setDimensions(CCSizeMake(0,0))\n\tself.idContent:setString(str)\n\tif self.idContent:getContentSize().width >= 450 then\n\t\tself.idContent:setDimensions(CCSizeMake(450,130))\n\t\tSetRelativePos(self.idContent,8,30,Center)\n\telse\n\t\tself.idContent:setDimensions(CCSizeMake(0,0))\n\t\tSetRelativePos(self.idContent,8,30,Center)\n\tend\nend",
+        "sha256": "32437BAAA1FBA1302F18E204FEF9B537D255C221F7B6059384179830A95A16AB"
+      }
+    }
+  },
+  "source_rules": {
+    "online_initial_nil": "sets m_onlineTime to 0, NOT 1; GetOption(ANTI_ADDICTION); optional UIChat.AddMessage",
+    "online_integer_zero": "Lua numeric 0 is truthy: increment to 1",
+    "online_increment": "increase by 1 each second",
+    "milestone": "new onlineTime modulo 15*60 == 0 calls OptionManager.GetOption(ANTI_ADDICTION)",
+    "anti_addiction_option_default": "Model.Option.VersionOption.ANTI_ADDICTION=false, overridden by user options",
+    "anti_addiction_level": "SCBaseInfo.GetAntAddiction returns m_antAddiction or 2; Lua zero is truthy",
+    "minor_enabled_milestone": "requires real ShowAntiAddiction (UI dependency) before this isolated tick can proceed",
+    "minor_enabled_initial_nil": "requires real UIChat.AddMessage before this isolated tick can proceed",
+    "real_show_ui_source": "GPlayHelper.ShowAntiAddiction resolves /Play/AntiAddiction or creates UI via GPlay:AddUI",
+    "option_override": "OptionManager.LoadOption loads VersionOption before LoadUserOption; no permanent hardcoded false",
+    "other_update_timer_branches": "A8W/A8X remain isolated; no full UpdateTimer and no A8V Timer hook"
+  },
+  "boundaries": {
+    "source_exact": true,
+    "no_master_activation": true,
+    "master_blocked": 14,
+    "no_real_OptionManager_or_UIChat_or_AntiAddiction_UI": true,
+    "A8V_Timer_connected": false,
+    "no_player_instantiation": true,
+    "no_GM_save_main_signin_carddesc_mutation": true,
+    "no_full_UpdateTimer_combination": true
+  }
+}

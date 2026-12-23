@@ -1,0 +1,490 @@
+{
+  "source": "Model/Play/BattleTabs/UIBattleTabs.xml",
+  "root": {
+    "tag": "Layer",
+    "attrs": {
+      "bind": "UIBattleTabs",
+      "passThrough": "false",
+      "touchEnabled": "true",
+      "zOrder": "10"
+    },
+    "props": {
+      "Pos": {
+        "relative": "LeftBottom",
+        "x": "0",
+        "y": "50%-426.5"
+      },
+      "Content": {
+        "w": "640",
+        "h": "100%"
+      }
+    },
+    "children": [
+      {
+        "tag": "LayerColor",
+        "attrs": {
+          "color": "FFFFFF"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "100%",
+            "h": "100%"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Layer",
+        "attrs": {
+          "passThrough": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "LeftBottom",
+            "x": "0",
+            "y": "0"
+          },
+          "Content": {
+            "w": "640",
+            "h": "792"
+          }
+        },
+        "children": [
+          {
+            "tag": "Node",
+            "attrs": {
+              "id": "idDescView"
+            },
+            "props": {},
+            "children": []
+          },
+          {
+            "tag": "Menu",
+            "attrs": {
+              "zOrder": "-1"
+            },
+            "props": {
+              "Pos": {
+                "relative": "LeftTop",
+                "x": "90",
+                "y": "33"
+              }
+            },
+            "children": [
+              {
+                "tag": "MenuItemImage",
+                "attrs": {
+                  "id": "idPage1",
+                  "norFile": "Res/UIPlay/tab-nor4.png",
+                  "selFile": "Res/UIPlay/tab-sel4.png",
+                  "tapHandler": "idPage1_OnTap"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "118",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelBMFont",
+                    "attrs": {
+                      "fntFile": "Res/UIFont/35haohan.fnt",
+                      "text": "军 情"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "5",
+                        "y": "-3"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "MenuItemImage",
+                "attrs": {
+                  "id": "idPage2",
+                  "norFile": "Res/UIPlay/tab-nor4.png",
+                  "selFile": "Res/UIPlay/tab-sel4.png",
+                  "tapHandler": "idPage2_OnTap"
+                },
+                "props": {
+                  "Pos": {
+                    "relative": "LeftBottom",
+                    "x": "348",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelBMFont",
+                    "attrs": {
+                      "fntFile": "Res/UIFont/35haohan.fnt",
+                      "text": "排行榜"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Center",
+                        "x": "5",
+                        "y": "-3"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "Layer",
+            "attrs": {
+              "id": "idBottom",
+              "zOrder": "1",
+              "visible": "true",
+              "passThrough": "false"
+            },
+            "props": {
+              "Content": {
+                "w": "579",
+                "h": "129"
+              },
+              "Pos": {
+                "relative": "LeftBottom",
+                "x": "30",
+                "y": "10"
+              }
+            },
+            "children": [
+              {
+                "tag": "Scale9Sprite",
+                "attrs": {
+                  "id": "idBottomBack",
+                  "visible": "false"
+                },
+                "props": {
+                  "Frame": {
+                    "file": "Res/UIPlay/kc-scale.png"
+                  },
+                  "PreSize": {
+                    "w": "579",
+                    "h": "129"
+                  },
+                  "Pos": {
+                    "relative": "Bottom",
+                    "x": "0",
+                    "y": "0"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0"
+                  }
+                },
+                "children": []
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idPVENode"
+                },
+                "props": {
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "fontSize": "25",
+                      "text": "剩余次数：",
+                      "color": "ffe083"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "210",
+                        "y": "78"
+                      }
+                    },
+                    "children": [
+                      {
+                        "tag": "LabelTTF",
+                        "attrs": {
+                          "id": "idPVEPoints",
+                          "fontSize": "25",
+                          "color": "7eff14"
+                        },
+                        "props": {
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0.5"
+                          },
+                          "Pos": {
+                            "relative": "Left",
+                            "x": "120",
+                            "y": "0"
+                          }
+                        },
+                        "children": []
+                      },
+                      {
+                        "tag": "LabelTTF",
+                        "attrs": {
+                          "id": "idPVETimes",
+                          "fontSize": "25",
+                          "color": "7eff14",
+                          "visible": "false"
+                        },
+                        "props": {
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0.5"
+                          },
+                          "Pos": {
+                            "relative": "Left",
+                            "x": "180",
+                            "y": "0"
+                          }
+                        },
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "id": "idLeftTimeNode",
+                      "fontSize": "25",
+                      "text": "后开启",
+                      "color": "ffffff"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "288",
+                        "y": "33"
+                      }
+                    },
+                    "children": [
+                      {
+                        "tag": "LabelTTF",
+                        "attrs": {
+                          "id": "idLeftTimes",
+                          "fontSize": "25",
+                          "color": "00FF00"
+                        },
+                        "props": {
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0.5"
+                          },
+                          "Pos": {
+                            "relative": "Left",
+                            "x": "-72",
+                            "y": "0"
+                          }
+                        },
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "Button",
+                    "attrs": {
+                      "id": "idFightPVE",
+                      "touchHandler": "idFightPVE_OnTouch"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Bottom",
+                        "x": "0",
+                        "y": "33"
+                      },
+                      "PreSize": {
+                        "w": "174",
+                        "h": "68"
+                      },
+                      "Normal": {
+                        "fntFile": "Res/UIFont/30haohan.fnt",
+                        "text": "出 击",
+                        "file": "Res/UIPlay/btn-1-nor.png"
+                      },
+                      "Active": {
+                        "file": "Res/UIPlay/btn-1-sel.png"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "Node",
+                "attrs": {
+                  "id": "idPVPNode"
+                },
+                "props": {
+                  "Content": {
+                    "w": "100%",
+                    "h": "100%"
+                  },
+                  "Anchor": {
+                    "x": "0.5",
+                    "y": "0.5"
+                  },
+                  "Pos": {
+                    "relative": "Center",
+                    "x": "0",
+                    "y": "0"
+                  }
+                },
+                "children": [
+                  {
+                    "tag": "LabelTTF",
+                    "attrs": {
+                      "fontSize": "24",
+                      "text": "剩余次数：",
+                      "color": "FE8A01"
+                    },
+                    "props": {
+                      "Anchor": {
+                        "x": "0",
+                        "y": "0.5"
+                      },
+                      "Pos": {
+                        "relative": "LeftBottom",
+                        "x": "210",
+                        "y": "34"
+                      }
+                    },
+                    "children": [
+                      {
+                        "tag": "LabelTTF",
+                        "attrs": {
+                          "id": "idPVPPoints",
+                          "fontSize": "24",
+                          "color": "00FF00"
+                        },
+                        "props": {
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0.5"
+                          },
+                          "Pos": {
+                            "relative": "Left",
+                            "x": "120",
+                            "y": "0"
+                          }
+                        },
+                        "children": []
+                      },
+                      {
+                        "tag": "LabelTTF",
+                        "attrs": {
+                          "id": "idPVPTimes",
+                          "fontSize": "24",
+                          "color": "FFCD93",
+                          "visible": "false"
+                        },
+                        "props": {
+                          "Anchor": {
+                            "x": "0",
+                            "y": "0.5"
+                          },
+                          "Pos": {
+                            "relative": "Left",
+                            "x": "180",
+                            "y": "0"
+                          }
+                        },
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "Button",
+                    "attrs": {
+                      "id": "idFightPVP",
+                      "touchHandler": "idFightPVP_OnTouch"
+                    },
+                    "props": {
+                      "Pos": {
+                        "relative": "Bottom",
+                        "x": "0",
+                        "y": "80"
+                      },
+                      "PreSize": {
+                        "w": "132",
+                        "h": "64"
+                      },
+                      "Normal": {
+                        "fntFile": "Res/UIFont/30haohan.fnt",
+                        "text": "阻击",
+                        "file": "Res/UIPlay/btn-1-nor.png"
+                      }
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "Button",
+            "attrs": {
+              "id": "idClose",
+              "touchHandler": "idClose_OnTouch"
+            },
+            "props": {
+              "Pos": {
+                "relative": "Top",
+                "x": "-265",
+                "y": "30"
+              },
+              "PreSize": {
+                "w": "65",
+                "h": "72"
+              },
+              "Normal": {
+                "file": "Res/UIPlay/btn-back.png"
+              },
+              "Active": {
+                "file": "Res/UIPlay/btn-back.png"
+              },
+              "Disable": {
+                "file": "Res/UIPlay/btn-back.png"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "source": "Model/Play/Trade/UIBigTradeBase.xml",
+  "root": {
+    "tag": "MenuItem",
+    "attrs": {
+      "bind": "UIBigTradeBase",
+      "tapHandler": "UIItemBase_OnTap"
+    },
+    "props": {
+      "Content": {
+        "w": "110",
+        "h": "110"
+      }
+    },
+    "children": [
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idBack",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          },
+          "Frame": {
+            "file": "Res/UIPlay/110x110card.png"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idHeadImage"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "Sprite",
+        "attrs": {
+          "id": "idColor",
+          "visible": "false"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "children": []
+      },
+      {
+        "tag": "LabelTTF",
+        "attrs": {
+          "id": "idName",
+          "fontSize": "24",
+          "color": "4b2306"
+        },
+        "props": {
+          "Pos": {
+            "relative": "Center",
+            "x": "0",
+            "y": "-74"
+          }
+        },
+        "children": []
+      }
+    ]
+  }
+}
